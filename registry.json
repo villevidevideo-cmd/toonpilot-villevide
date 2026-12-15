@@ -35,7 +35,7 @@
    "state": "posted",
    "posted": {
     "youtube": {
-     "url": null,
+     "url": "https://www.youtube.com/watch?v=aVcAdxT9Rc8",
      "date": "2026-12-15",
      "privacy": "public",
      "scheduled": "2026-12-15T17:00:00.000Z",
@@ -47,7 +47,7 @@
    "part": 2,
    "title": "Tu te caches. Mais ils t'ont entendu",
    "updated": "2026-12-15",
-   "seconds": 63.5,
+   "seconds": 63.6,
    "video": "episodes/jour-1-te-cacher/out/jour-1-te-cacher.mp4"
   }
  }
