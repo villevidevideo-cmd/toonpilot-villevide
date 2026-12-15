@@ -49,6 +49,16 @@
    "updated": "2026-12-15",
    "seconds": 63.6,
    "video": "episodes/jour-1-te-cacher/out/jour-1-te-cacher.mp4"
+  },
+  "repondre-voix": {
+   "state": "rendered",
+   "posted": {},
+   "series": "villevide",
+   "part": 3,
+   "title": "Tu réponds à la voix. C'était une erreur ?",
+   "updated": "2026-12-15",
+   "seconds": 65.0,
+   "video": "episodes/repondre-voix/out/repondre-voix.mp4"
   }
  }
 }

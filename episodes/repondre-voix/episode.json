@@ -1,0 +1,567 @@
+{
+ "series_slug": "villevide",
+ "title": "Tu réponds à la voix. C'était une erreur ?",
+ "part": 3,
+ "accroche": {
+  "haut": "Un seul mot",
+  "bas": "et la poignée s'arrête",
+  "sous": "Tu as répondu à la voix"
+ },
+ "acteurs": {
+  "toi": {
+   "look": "heros"
+  },
+  "inconnue": {
+   "look": {
+    "peau": "#e8b890",
+    "cheveux": "#2a1a12",
+    "coiffure": "long",
+    "tenue": "veste",
+    "haut": "#3a5a3a",
+    "bas": "#222a38",
+    "sac": "#7a5a30"
+   }
+  }
+ },
+ "choix": {
+  "options": [
+   {
+    "titre": "La suivre dehors",
+    "sous": "Elle sait trop de choses"
+   },
+   {
+    "titre": "Aller au sous-sol",
+    "sous": "Léa t'attend, peut-être"
+   },
+   {
+    "titre": "La questionner",
+    "sous": "Les pas se rapprochent"
+   }
+  ]
+ },
+ "jaune": [
+  "Léa",
+  "Salle 14",
+  "sous-sol"
+ ],
+ "rouge": [
+  "poignée s'arrête",
+  "piège",
+  "coups"
+ ],
+ "scenes": [
+  {
+   "text": "Tu dis un seul mot. Et la poignée s'arrête.",
+   "plans": [
+    {
+     "insert": "poignee"
+    },
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "on": "Et",
+     "cam": "tremble",
+     "flash": true,
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 300,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "bouche",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Dix secondes plus tôt. La voix chuchote encore. Tu hésites.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "carton": "10 secondes plus tôt",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "6:41",
+      "lieu": "Ta chambre"
+     },
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 300,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "bouche",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "Tu",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 300,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "assis",
+       "expr": "surpris"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Si c'est Léa, tu ne peux pas la laisser dehors. Et si c'est un piège ?",
+   "plans": [
+    {
+     "insert": "note:Reste caché/Je viens te chercher/Léa"
+    },
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "on": "piège",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 300,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "assis",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tu retiens ton souffle. Tu murmures : Léa ?",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 300,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "bouche",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "Léa",
+     "cam": "pousse",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 300,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "assis",
+       "expr": "surpris"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Silence. Puis un souffle de l'autre côté. Oui. C'est moi. Ouvre doucement.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "vide": true,
+     "cam": "pousse"
+    },
+    {
+     "on": "Oui",
+     "insert": "poignee"
+    }
+   ]
+  },
+  {
+   "text": "Ton cœur cogne. Tu rampes jusqu'à la porte. Tu tournes la poignée.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "large",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 300,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "marche",
+       "expr": "peur",
+       "vue": "dos"
+      }
+     ]
+    },
+    {
+     "on": "Tu#2",
+     "insert": "poignee"
+    }
+   ]
+  },
+  {
+   "text": "Une silhouette glisse dans la chambre. Un capuchon. Un sac sur l'épaule.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "surpris"
+      },
+      {
+       "qui": "inconnue",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    },
+    {
+     "on": "Un#2",
+     "cam": "serre:1",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "surpris"
+      },
+      {
+       "qui": "inconnue",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Elle referme la porte. Un doigt sur les lèvres.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "inconnue",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "bouche",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Ce n'est pas Léa. Tu ne l'as jamais vue. Mais elle connaît Léa.",
+   "plans": [
+    {
+     "insert": "feuille:ELLE CONNAÎT/LÉA"
+    },
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "on": "Mais",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "surpris"
+      },
+      {
+       "qui": "inconnue",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Elle sort une photo. Toi et Léa, côte à côte. Au dos, un numéro.",
+   "plans": [
+    {
+     "insert": "note:Léa/Salle 14/Sous-sol"
+    },
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "on": "Au",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Léa m'envoie, chuchote-t-elle. Elle est blessée.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "serre:1",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      },
+      {
+       "qui": "inconnue",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Puis les pas reviennent dans le couloir. Plus nombreux. Plus vite.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "vide": true,
+     "cam": "tremble",
+     "foule": {
+      "n": 6,
+      "de": 0.5,
+      "a": 0.1,
+      "avance": 0.2
+     }
+    },
+    {
+     "on": "Plus",
+     "cam": "tremble",
+     "foule": {
+      "n": 10,
+      "de": 0.5,
+      "a": 0.1,
+      "avance": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "text": "L'inconnue te saisit le bras. Elle montre la fenêtre. Puis le sous-sol.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "inconnue",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "bras",
+       "expr": "peur"
+      }
+     ],
+     "regle": "Règle n°3 · Ne fais confiance à personne"
+    },
+    {
+     "on": "Puis",
+     "cam": "tremble",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tu regardes la photo. C'est bien ton sourire. C'est bien Léa. Mais qui est cette fille ?",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    },
+    {
+     "on": "Mais",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Dehors, quelque chose hurle. Un cri long. Tu n'as plus le temps.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "vide": true,
+     "cam": "tremble",
+     "foule": 8
+    },
+    {
+     "on": "Tu",
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "tremble",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Dans ta main, la photo. Sur la porte, des coups. Tu dois choisir. Maintenant.",
+   "plans": [
+    {
+     "insert": "porte:ne pas ouvrir"
+    },
+    {
+     "on": "Sur",
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "tremble",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "colere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Un seul mot. Et la poignée s'arrête.",
+   "plans": [
+    {
+     "insert": "poignee"
+    },
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "on": "Et",
+     "cam": "tremble",
+     "flash": true,
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 300,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "bouche",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "Tu réponds à la voix. C'était une erreur ? (partie 3)",
+  "description": "Tu fais quoi ? 1, 2 ou 3 ?",
+  "hashtags": [
+   "#histoire",
+   "#survie",
+   "#zombie",
+   "#tufaisquoi"
+  ]
+ }
+}

@@ -1,2 +1,2 @@
-<!-- partie 1 · jour-1-de-l-histoire-un -->
-Partie 1 : pas assez de votes (1), tirage au sort : choix 2 « Te cacher ».
+<!-- partie 2 · jour-1-te-cacher -->
+Partie 2 : pas assez de votes (0), tirage au sort : choix 3 « Répondre à la voix ».

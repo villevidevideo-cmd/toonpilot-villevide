@@ -12,6 +12,10 @@ Choix : 1. Forcer les chaînes · 2. Te cacher · 3. Fuir par l'escalier.
 Jour 1, 6 h 24. Tu recules devant la double porte qui cogne, tu te caches derrière le lit de ta chambre. Des silhouettes passent dans le couloir : elles réagissent au bruit. Une voix de femme chuchote « Reste caché » derrière la porte, la poignée tourne. Est-ce Léa ? Tu ne te souviens pas de sa voix.
 **Règle n°2** · Aucun bruit.
 Choix : 1. Rester immobile · 2. Fuir par la fenêtre · 3. Répondre à la voix.
+## Partie 3 : Tu réponds à la voix (choix 3 de la partie 2, tirage au sort)
+Jour 1, 6 h 41. Tu murmures « Léa ? » ; une inconnue (capuchon, sac, veste verte) entre et te montre la photo de toi et Léa, avec au dos « Salle 14 · Sous-sol ». Elle dit que Léa l'envoie, qu'elle est blessée, en bas. Des pas reviennent dans le couloir.
+**Règle n°3** · Ne fais confiance à personne.
+Choix : 1. La suivre dehors · 2. Aller au sous-sol · 3. La questionner.
 
 ---
 *Ancienne histoire (abandonnée) : partie 1 « Le téléphone sonne dans l'immeuble vide », jour 14, immeuble de 12 étages, chien roux, règle n°3 · Ne parle jamais le premier.*
