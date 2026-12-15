@@ -1,0 +1,6 @@
+16:04  [essai] le-telephone-sonne-dans-l-immeuble : serait monté puis programmé le 15/12 18:00.
+16:04  Tournée finie : 1 vidéo(s) traitée(s), 1 encore en attente.
+16:04  [essai] le-telephone-sonne-dans-l-immeuble : serait monté puis programmé le 15/12 18:00.
+16:04  Tournée finie : 1 vidéo(s) traitée(s), 1 encore en attente.
+16:09  le-telephone-sonne-dans-l-immeuble : bloqué par le contrôle, pas envoyé.
+16:09  Tournée finie : 0 vidéo(s) traitée(s), 1 encore en attente.
