@@ -54,10 +54,12 @@
    "state": "posted",
    "posted": {
     "youtube": {
-     "url": "",
+     "url": "https://www.youtube.com/watch?v=N7Pz66LhqkU",
      "date": "2026-12-15",
      "privacy": "public",
-     "via": "manuel"
+     "scheduled": null,
+     "via": "upload-post",
+     "job_id": "fc273966d58d4290be10db5c774848f9"
     }
    },
    "series": "villevide",
