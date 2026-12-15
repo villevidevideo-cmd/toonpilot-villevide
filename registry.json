@@ -11,13 +11,22 @@
    "video": "episodes\\le-telephone-sonne-dans-l-immeuble\\out\\le-telephone-sonne-dans-l-immeuble.mp4"
   },
   "jour-1-de-l-histoire-un": {
-   "state": "rendered",
-   "posted": {},
+   "state": "posted",
+   "posted": {
+    "youtube": {
+     "url": "https://www.youtube.com/watch?v=__IdCEAutOI",
+     "date": "2026-12-15",
+     "privacy": "public",
+     "scheduled": null,
+     "via": "upload-post",
+     "job_id": "4aa934f25b184e11aff34b990d113c37"
+    }
+   },
    "series": "villevide",
    "part": 1,
    "title": "Tu te réveilles sans mémoire",
    "updated": "2026-12-15",
-   "seconds": 59.2,
+   "seconds": 63.6,
    "video": "episodes\\jour-1-de-l-histoire-un\\out\\jour-1-de-l-histoire-un.mp4"
   }
  }

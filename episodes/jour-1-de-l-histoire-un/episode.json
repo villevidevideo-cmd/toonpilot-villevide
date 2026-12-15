@@ -36,6 +36,9 @@
 {"text":"Tu pousses la porte. Le couloir est vide. Des lits renversés. Des portes arrachées.","plans":[
 {"lieu":"couloir","hud":{"jour":"JOUR 1","heure":"6:21","lieu":"Couloir, 2e étage"},"cam":"large","persos":[{"qui":"toi","u":0.5,"d":0.03,"vue":"dos","vers":[0.5,0.2],"pose":"marche","expr":"peur"}]},
 {"on":"Des#2","cam":"pousse"}]},
+{"text":"Sur le mur, des traces de mains. Elles descendent jusqu'au sol.","plans":[
+{"lieu":"couloir","cam":"moyen","persos":[{"qui":"toi","u":0.25,"d":0.06,"vue":"gauche","expr":"surpris"}]},
+{"on":"Elles","cam":"serre","persos":[{"qui":"toi","u":0.25,"d":0.06,"vue":"face","expr":"peur"}]}]},
 {"text":"Au fond, une double porte enchaînée.","plans":[
 {"fond":"chaines","cam":"moyen","persos":[{"qui":"toi","u":0.5,"d":0.04,"vue":"dos","expr":"surpris"}]}]},
 {"text":"Tu appelles Léa. Personne ne répond. Juste le silence. Même pas un oiseau. Tu avances quand même, pas à pas, le dos collé au mur.","plans":[
