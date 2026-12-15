@@ -11,13 +11,14 @@
    "video": "episodes\\le-telephone-sonne-dans-l-immeuble\\out\\le-telephone-sonne-dans-l-immeuble.mp4"
   },
   "ton-chien-a-fait-les-courses": {
-   "state": "voiced",
+   "state": "rendered",
    "posted": {},
    "series": "en-vrille",
    "part": null,
    "title": "Ton chien a fait les courses avec ta carte",
    "updated": "2026-12-15",
-   "seconds": 64.9
+   "seconds": 64.9,
+   "video": "episodes/ton-chien-a-fait-les-courses/out/ton-chien-a-fait-les-courses.mp4"
   }
  }
 }
