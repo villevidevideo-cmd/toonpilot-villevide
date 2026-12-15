@@ -1,0 +1,619 @@
+{
+ "series_slug": "en-vrille",
+ "title": "Ton chien a fait les courses avec ta carte",
+ "accroche": {
+  "haut": "Ton chien a fait",
+  "bas": "les courses",
+  "sous": "Avec ta carte bancaire"
+ },
+ "acteurs": {
+  "toi": {
+   "look": {
+    "peau": "#f0c39b",
+    "cheveux": "#3b2a1e",
+    "coiffure": "court",
+    "tenue": "tshirt",
+    "haut": "#5b8def",
+    "bas": "#5b8def",
+    "motif": "pois",
+    "bandage": false
+   }
+  },
+  "chien": {
+   "chien": true
+  },
+  "vigile": {
+   "look": "policier"
+  },
+  "petit": {
+   "look": "enfant"
+  }
+ },
+ "jaune": [
+  "9 h 12",
+  "pyjama à pois",
+  "Allée quatre",
+  "Quarante sacs",
+  "trois ans"
+ ],
+ "rouge": [
+  "Avec ta carte",
+  "disparu",
+  "Un vigile"
+ ],
+ "post": {
+  "title": "Ton chien a fait les courses avec ta carte",
+  "description": "Identifie quelqu'un dont le chien ferait ça.",
+  "hashtags": [
+   "#humour",
+   "#chien",
+   "#drole",
+   "#absurde"
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Ton chien vient de faire les courses. Avec ta carte.",
+   "plans": [
+    {
+     "insert": "feuille:TICKET/Croquettes x40/Total 212 €",
+     "cam": "pousse",
+     "texteY": "bas"
+    },
+    {
+     "on": "Avec",
+     "lieu": "magasin",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.03,
+       "vue": "face",
+       "expr": "surpris"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Samedi, 9 h 12. Tu te réveilles sur le canapé. Il fait beau.",
+   "plans": [
+    {
+     "lieu": "maison",
+     "cam": "moyen",
+     "carton": "10 minutes plus tôt",
+     "hud": {
+      "jour": "SAMEDI",
+      "heure": "9:12",
+      "lieu": "Chez toi"
+     },
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 330,
+       "y": 1500,
+       "s": 1.1,
+       "pose": "assis",
+       "expr": "neutre"
+      }
+     ]
+    },
+    {
+     "on": "Il",
+     "cam": "large"
+    }
+   ]
+  },
+  {
+   "text": "Ton chien n'est pas là. Tes clés non plus.",
+   "plans": [
+    {
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 330,
+       "y": 1500,
+       "s": 1.1,
+       "pose": "assis",
+       "expr": "surpris"
+      }
+     ]
+    },
+    {
+     "on": "Tes",
+     "insert": "cles"
+    }
+   ]
+  },
+  {
+   "text": "Devant la porte, tes chaussures ont disparu.",
+   "plans": [
+    {
+     "insert": "chaussures:vide"
+    }
+   ]
+  },
+  {
+   "text": "Ton téléphone vibre. Ta voisine t'écrit : ton chien vient de prendre le bus.",
+   "plans": [
+    {
+     "insert": "telephone:Mme Roux|Ton chien a pris le bus",
+     "cam": "tremble"
+    },
+    {
+     "on": "Ta",
+     "insert": "telephone:Mme Roux|Ton chien a pris le bus",
+     "cam": "pousse"
+    }
+   ]
+  },
+  {
+   "text": "Le bus. Tout seul. Avec tes clés.",
+   "plans": [
+    {
+     "lieu": "rue",
+     "cam": "large",
+     "hud": {
+      "jour": "SAMEDI",
+      "heure": "9:20",
+      "lieu": "Ta rue"
+     },
+     "persos": [
+      {
+       "qui": "chien",
+       "u": 0.35,
+       "d": 0.25,
+       "vue": "droite",
+       "vers": [
+        0.75,
+        0.45
+       ]
+      }
+     ]
+    },
+    {
+     "on": "clés",
+     "insert": "cles"
+    }
+   ]
+  },
+  {
+   "text": "Tu sors en courant. Huss. Huss. Huss. En pyjama à pois. Pieds nus.",
+   "plans": [
+    {
+     "lieu": "rue",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.4,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "court",
+       "expr": "colere",
+       "vers": [
+        0.6,
+        0.05
+       ]
+      }
+     ]
+    },
+    {
+     "on": "Huss#3",
+     "cam": "tremble",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.6,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "court",
+       "expr": "colere",
+       "vers": [
+        0.4,
+        0.05
+       ]
+      }
+     ]
+    },
+    {
+     "on": "Pieds",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.04,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Deuxième message. Le boulanger. Ton chien a payé son croissant.",
+   "plans": [
+    {
+     "insert": "telephone:Boulanger|Il a payé son croissant"
+    },
+    {
+     "on": "Ton",
+     "lieu": "rue",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.03,
+       "vue": "face",
+       "expr": "colere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tu cours jusqu'au supermarché. Huss. Huss. Les portes s'ouvrent.",
+   "plans": [
+    {
+     "lieu": "magasin",
+     "cam": "pousse",
+     "hud": {
+      "jour": "SAMEDI",
+      "heure": "9:31",
+      "lieu": "Supermarché"
+     },
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.45,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "court",
+       "vers": [
+        0.5,
+        0.2
+       ]
+      }
+     ]
+    },
+    {
+     "on": "Les",
+     "cam": "large",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.15,
+       "vue": "dos",
+       "pose": "court",
+       "vers": [
+        0.5,
+        0.35
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Allée quatre. Il est là. Assis. Il t'attend.",
+   "plans": [
+    {
+     "cam": "large",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.35,
+       "d": 0.04,
+       "vue": "dos",
+       "expr": "colere"
+      },
+      {
+       "qui": "chien",
+       "u": 0.6,
+       "d": 0.3,
+       "vue": "face"
+      }
+     ]
+    },
+    {
+     "on": "attend",
+     "cam": "serre:1",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.35,
+       "d": 0.04,
+       "vue": "dos"
+      },
+      {
+       "qui": "chien",
+       "u": 0.6,
+       "d": 0.3,
+       "vue": "face"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Règle numéro un. Ne donne jamais ton code au chien.",
+   "plans": [
+    {
+     "cam": "serre",
+     "regle": "Règle n°1 · Ne donne jamais ton code au chien",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.03,
+       "vue": "face",
+       "pose": "bouche",
+       "expr": "colere"
+      }
+     ]
+    },
+    {
+     "on": "Ne",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.4,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "bras",
+       "expr": "colere"
+      },
+      {
+       "qui": "chien",
+       "u": 0.7,
+       "d": 0.1,
+       "vue": "gauche"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "À la caisse, le ticket sort. Il ne s'arrête plus.",
+   "plans": [
+    {
+     "insert": "feuille:TICKET/Croquettes x40/Total 212 €",
+     "cam": "pousse",
+     "texteY": "bas"
+    },
+    {
+     "on": "Il",
+     "insert": "feuille:TICKET/Croquettes x40/Total 212 €",
+     "cam": "tremble",
+     "texteY": "bas"
+    }
+   ]
+  },
+  {
+   "text": "Quarante sacs de croquettes. Deux cent douze euros.",
+   "plans": [
+    {
+     "insert": "feuille:TICKET/Croquettes x40/Total 212 €",
+     "texteY": "bas"
+    },
+    {
+     "on": "Deux",
+     "lieu": "magasin",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.03,
+       "vue": "face",
+       "expr": "surpris"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Les gens s'écartent. Un enfant applaudit. Très fort.",
+   "plans": [
+    {
+     "lieu": "magasin",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "petit",
+       "u": 0.5,
+       "d": 0.15,
+       "vue": "face",
+       "pose": "bras",
+       "expr": "surpris"
+      },
+      {
+       "qui": "chien",
+       "u": 0.75,
+       "d": 0.2,
+       "vue": "gauche"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Un vigile arrive. Il te regarde. Toi. En pyjama.",
+   "plans": [
+    {
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.05,
+       "vue": "droite",
+       "expr": "peur"
+      },
+      {
+       "qui": "vigile",
+       "u": 0.7,
+       "d": 0.12,
+       "vue": "gauche",
+       "vers": [
+        0.6,
+        0.1
+       ],
+       "expr": "colere"
+      }
+     ]
+    },
+    {
+     "on": "Toi",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.03,
+       "vue": "face",
+       "pose": "bouche",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Ton chien te regarde. Il a l'air très fier.",
+   "plans": [
+    {
+     "cam": "serre:1",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.05,
+       "vue": "dos"
+      },
+      {
+       "qui": "chien",
+       "u": 0.6,
+       "d": 0.1,
+       "vue": "face"
+      }
+     ]
+    },
+    {
+     "on": "Il",
+     "cam": "pousse"
+    }
+   ]
+  },
+  {
+   "text": "Le vigile regarde ton chien. Et il sourit.",
+   "plans": [
+    {
+     "lieu": "magasin",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "vigile",
+       "u": 0.4,
+       "d": 0.12,
+       "vue": "droite",
+       "expr": "neutre"
+      },
+      {
+       "qui": "chien",
+       "u": 0.65,
+       "d": 0.15,
+       "vue": "gauche"
+      }
+     ]
+    },
+    {
+     "on": "sourit",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "vigile",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "expr": "neutre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Il te dit : il est client ici depuis trois ans.",
+   "plans": [
+    {
+     "cam": "serre",
+     "flash": true,
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.03,
+       "vue": "face",
+       "expr": "surpris"
+      }
+     ]
+    },
+    {
+     "on": "client",
+     "insert": "feuille:CARTE FIDÉLITÉ/Nom  Le Chien/Client depuis 3 ans",
+     "texteY": "bas"
+    }
+   ]
+  },
+  {
+   "text": "Trois ans. Et toi, tu n'as jamais eu la carte.",
+   "plans": [
+    {
+     "lieu": "magasin",
+     "cam": "tremble",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.35,
+       "d": 0.04,
+       "vue": "face",
+       "expr": "colere"
+      },
+      {
+       "qui": "chien",
+       "u": 0.65,
+       "d": 0.08,
+       "vue": "gauche"
+      }
+     ]
+    },
+    {
+     "on": "jamais",
+     "cam": "serre:1",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.35,
+       "d": 0.04,
+       "vue": "face",
+       "expr": "triste"
+      },
+      {
+       "qui": "chien",
+       "u": 0.65,
+       "d": 0.08,
+       "vue": "face"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
