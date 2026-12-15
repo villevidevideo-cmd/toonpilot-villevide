@@ -20,6 +20,18 @@
      "scheduled": null,
      "via": "upload-post",
      "job_id": "4aa934f25b184e11aff34b990d113c37"
+    },
+    "tiktok": {
+     "url": "https://www.tiktok.com/@villevide/video/7719530465262144790",
+     "date": "2026-12-15",
+     "privacy": "public",
+     "via": "manuel"
+    },
+    "instagram": {
+     "url": "https://www.instagram.com/reel/Dg-MP5RqWF7/",
+     "date": "2026-12-15",
+     "privacy": "public",
+     "via": "manuel"
     }
    },
    "series": "villevide",
