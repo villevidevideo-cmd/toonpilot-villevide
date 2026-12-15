@@ -2,11 +2,16 @@
 
 **Héros** : toi (look heros, blouse et bandage), amnésique, réveillé seul à l'hôpital Saint-Roch après un mois de coma. **Objets** : une photo de toi avec ta sœur Léa, et un mot de sa main : « Reste caché. Je viens te chercher. » **Menace** : des silhouettes derrière la double porte enchaînée, la ville vide. **Fin prévue** : partie 6 à 10 (retrouver Léa, retrouver la mémoire).
 
-**Règles apprises** : n°1 · Reste caché.
+**Règles apprises** : n°1 · Reste caché. n°2 · Aucun bruit.
 
 ## Partie 1 : Tu te réveilles sans mémoire
 Jour 1. Tu te réveilles amnésique dans une chambre d'hôpital, le calendrier barré depuis un mois. Une photo avec ta sœur Léa et un mot t'ordonnent de rester caché. Dans le couloir, la double porte enchaînée tremble : quelque chose cogne derrière.
 Choix : 1. Forcer les chaînes · 2. Te cacher · 3. Fuir par l'escalier.
+
+## Partie 2 : Tu te caches (choix 2 de la partie 1, tirage au sort)
+Jour 1, 6 h 24. Tu recules devant la double porte qui cogne, tu te caches derrière le lit de ta chambre. Des silhouettes passent dans le couloir : elles réagissent au bruit. Une voix de femme chuchote « Reste caché » derrière la porte, la poignée tourne. Est-ce Léa ? Tu ne te souviens pas de sa voix.
+**Règle n°2** · Aucun bruit.
+Choix : 1. Rester immobile · 2. Fuir par la fenêtre · 3. Répondre à la voix.
 
 ---
 *Ancienne histoire (abandonnée) : partie 1 « Le téléphone sonne dans l'immeuble vide », jour 14, immeuble de 12 étages, chien roux, règle n°3 · Ne parle jamais le premier.*

@@ -30,6 +30,25 @@
    "updated": "2026-12-15",
    "seconds": 63.6,
    "video": "episodes\\jour-1-de-l-histoire-un\\out\\jour-1-de-l-histoire-un.mp4"
+  },
+  "jour-1-te-cacher": {
+   "state": "posted",
+   "posted": {
+    "youtube": {
+     "url": null,
+     "date": "2026-12-15",
+     "privacy": "public",
+     "scheduled": "2026-12-15T17:00:00.000Z",
+     "via": "upload-post",
+     "job_id": "5adc33a93a2844ed94c1de9f7957479e"
+    }
+   },
+   "series": "villevide",
+   "part": 2,
+   "title": "Tu te caches. Mais ils t'ont entendu",
+   "updated": "2026-12-15",
+   "seconds": 63.5,
+   "video": "episodes/jour-1-te-cacher/out/jour-1-te-cacher.mp4"
   }
  }
 }
