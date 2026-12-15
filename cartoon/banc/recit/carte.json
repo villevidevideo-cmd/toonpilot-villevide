@@ -1,0 +1,4 @@
+{"plans":[
+ {"dur":2,"lieu":"couloir","fond":"chaines","hud":{"jour":"JOUR 12","heure":"7:42","lieu":"Hôpital Saint-Roch"},"part":"PARTIE 1","persos":[{"look":"heros","u":0.55,"d":0.03,"vue":"dos"},{"chien":true,"u":0.38,"d":0.3,"vue":"face"}],"texte":"Derrière la porte,|quelque chose !gratte!."},
+ {"dur":2,"lieu":"rue","hud":{"jour":"JOUR 12","heure":"7:51","lieu":"Grand-Rue"},"part":"PARTIE 1","regles":["Règle n°1 · Zéro bruit"],"persos":[{"look":"heros","u":0.3,"d":0.03,"vue":"dos"},{"chien":true,"u":0.7,"d":0.05,"vue":"gauche"}],"foule":9,"texte":"Un seul bruit.|Et ils se !retournent!."}
+]}

@@ -1,0 +1,1 @@
+{"plans":[{"dur":2,"lieu":"vitrine","hud":{"jour":"JOUR 1","heure":"23:40","lieu":"Supermarché"},"part":"PARTIE 1","persos":[{"look":"homme","u":0.45,"d":0.62,"vue":"face","expr":"peur","pose":"bras"},{"look":"heros","u":0.6,"d":0.05,"vue":"dos"}],"foule":{"n":6,"de":0.75,"a":0.95,"avance":0.05},"texte":"Un homme frappe|contre la *vitre*."}]}

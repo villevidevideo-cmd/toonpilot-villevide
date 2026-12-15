@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.6" stop-color="#FFF1E8"/><stop offset="1" stop-color="#FFD9C2"/></linearGradient>
+<filter id="s" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#B4461A" flood-opacity="0.28"/></filter></defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#g)" filter="url(#s)"/>
+<g transform="translate(152 150) scale(7.2)">
+<rect x="14" y="18" width="72" height="66" rx="16" fill="#E8743B"/><rect x="14" y="18" width="72" height="30" rx="16" fill="#F28A52"/><rect x="14" y="36" width="72" height="12" fill="#F28A52"/>
+<ellipse cx="38" cy="50" rx="9" ry="11" fill="#fff"/><ellipse cx="62" cy="50" rx="9" ry="11" fill="#fff"/><circle cx="40" cy="52" r="5" fill="#1A1A1A"/><circle cx="64" cy="52" r="5" fill="#1A1A1A"/>
+<circle cx="42" cy="50" r="1.6" fill="#fff"/><circle cx="66" cy="50" r="1.6" fill="#fff"/><path d="M42 68 Q50 74 58 68" stroke="#7A2F0C" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<rect x="4" y="52" width="12" height="7" rx="3.5" fill="#D9652E"/><rect x="84" y="46" width="12" height="7" rx="3.5" fill="#D9652E" transform="rotate(-25 90 50)"/></g>
+</svg>

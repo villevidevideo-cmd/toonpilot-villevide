@@ -1,0 +1,599 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Que se passerait-il si tu ne dormais plus du tout ?",
+ "cta_last": "Et toi, ton record sans dormir, c'est combien d'heures ? Envoie ça à l'ami qui ne dort jamais.",
+ "cta_shot": {
+  "bg": "citynight",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 340,
+    "face": "neutral",
+    "lookDir": 1,
+    "faces": [
+     {
+      "on": "envoie",
+      "face": "happy"
+     }
+    ]
+   },
+   {
+    "look": "friend",
+    "x": 780,
+    "face": "shock",
+    "flip": true,
+    "lookDir": 1,
+    "on": "ami",
+    "from": "right"
+   }
+  ],
+  "items": [
+   {
+    "type": "clock",
+    "x": 540,
+    "y": 420,
+    "scale": 1.2
+   },
+   {
+    "type": "phone",
+    "x": 560,
+    "y": 780,
+    "scale": 0.8,
+    "on": "envoie"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Que se passerait-il si tu ne dormais plus du tout ?",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 760,
+      "face": "neutral",
+      "scale": 1.35,
+      "flip": true,
+      "faces": [
+       {
+        "on": "plus",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "zzz",
+      "x": 300,
+      "y": 940,
+      "scale": 1.1
+     },
+     {
+      "type": "cross",
+      "x": 355,
+      "y": 874,
+      "scale": 0.9,
+      "on": "plus"
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'abord, tu te sentirais bien. Vraiment bien. Après une nuit blanche, ton cerveau libère plus de dopamine.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "happy",
+      "scale": 1.35,
+      "armUp": true
+     }
+    ],
+    "items": [
+     {
+      "type": "brain",
+      "x": 220,
+      "y": 560,
+      "scale": 1.1,
+      "on": "cerveau"
+     }
+    ],
+    "titles": [
+     {
+      "text": "EN FORME",
+      "on": "bien",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "C'est un piège. Au bout de vingt-quatre heures sans dormir, tu réagis aussi mal qu'avec un gramme d'alcool dans le sang. Le double de la limite pour conduire en France.",
+   "shot": {
+    "bg": "citynight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 300,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "mal",
+        "face": "disgust"
+       },
+       {
+        "on": "double",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 540,
+      "y": 300,
+      "text": "24 H",
+      "on": "vingt"
+     },
+     {
+      "type": "beer",
+      "x": 780,
+      "y": 640,
+      "scale": 1.4,
+      "on": "alcool"
+     },
+     {
+      "type": "car",
+      "x": 760,
+      "y": 1130,
+      "scale": 1.3,
+      "on": "conduire"
+     },
+     {
+      "type": "cross",
+      "x": 760,
+      "y": 1110,
+      "scale": 1.3,
+      "on": "conduire"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Au deuxième jour, ton cerveau commence à s'éteindre tout seul. Quelques secondes à la fois, les yeux ouverts. On appelle ça des micro-sommeils.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "éteindre",
+        "face": "sleep"
+       },
+       {
+        "on": "yeux",
+        "face": "neutral"
+       },
+       {
+        "on": "micro",
+        "face": "sleep"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "laptop",
+      "x": 780,
+      "y": 1081,
+      "scale": 1.2
+     },
+     {
+      "type": "zzz",
+      "x": 700,
+      "y": 560,
+      "scale": 0.9,
+      "on": "éteindre",
+      "off": "yeux"
+     },
+     {
+      "type": "zzz",
+      "x": 700,
+      "y": 560,
+      "scale": 0.9,
+      "on": "micro"
+     }
+    ],
+    "titles": [
+     {
+      "text": "JOUR 2",
+      "on": "deuxième",
+      "y": 240
+     }
+    ]
+   }
+  },
+  {
+   "text": "Au troisième jour, tu vois des choses qui n'existent pas. Des ombres qui bougent. Comme si ton cerveau rêvait alors que tu es debout.",
+   "shot": {
+    "bg": "citynight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 400,
+      "face": "scared",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "ombres",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "ghost",
+      "x": 820,
+      "y": 700,
+      "scale": 1.3,
+      "on": "choses"
+     },
+     {
+      "type": "ghost",
+      "x": 170,
+      "y": 560,
+      "scale": 0.8,
+      "on": "ombres"
+     },
+     {
+      "type": "question",
+      "x": 560,
+      "y": 480,
+      "on": "rêvait"
+     }
+    ],
+    "titles": [
+     {
+      "text": "JOUR 3",
+      "on": "troisième",
+      "y": 240,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Le record connu appartient à un lycéen américain, Randy Gardner. En 1964, il a tenu onze jours sans dormir, suivi de près par des médecins.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "friend",
+      "x": 360,
+      "face": "neutral",
+      "lookDir": 1,
+      "scale": 1.3,
+      "faces": [
+       {
+        "on": "onze",
+        "face": "sleep"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "trophy",
+      "x": 800,
+      "y": 1065,
+      "scale": 1.2,
+      "on": "record"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 200,
+      "text": "11 JOURS",
+      "on": "onze"
+     }
+    ]
+   }
+  },
+  {
+   "text": "À la fin, il n'arrivait plus à finir une phrase, ni à faire un calcul simple. Depuis, le livre des records refuse ce genre de tentative. Trop dangereux.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "friend",
+      "x": 360,
+      "face": "sad",
+      "lookDir": 1,
+      "scale": 1.3,
+      "faces": [
+       {
+        "on": "calcul",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "bubble",
+      "x": 600,
+      "y": 560,
+      "text": "100 - 7 = ...",
+      "on": "calcul",
+      "off": "depuis"
+     },
+     {
+      "type": "trophy",
+      "x": 800,
+      "y": 1065,
+      "scale": 1.2,
+      "on": "records"
+     },
+     {
+      "type": "cross",
+      "x": 800,
+      "y": 1065,
+      "scale": 1.3,
+      "on": "refuse"
+     }
+    ],
+    "titles": [
+     {
+      "text": "TROP DANGEREUX",
+      "on": "trop",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et après ? Personne ne sait vraiment. Mais des rats de laboratoire privés de sommeil sont tous morts en quelques semaines.",
+   "shot": {
+    "bg": "citynight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 300,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "morts",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "question",
+      "x": 540,
+      "y": 420,
+      "on": "personne",
+      "off": "mais"
+     },
+     {
+      "type": "rat",
+      "x": 760,
+      "y": 1230,
+      "scale": 1.3,
+      "on": "rats"
+     },
+     {
+      "type": "skull",
+      "x": 780,
+      "y": 780,
+      "scale": 1.1,
+      "on": "morts"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Bon. Respire. Voilà la bonne nouvelle. Ton corps ne te laissera jamais aller jusque-là. Il t'endort de force, n'importe où.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 480,
+      "face": "scared",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "respire",
+        "face": "sad"
+       },
+       {
+        "on": "bonne",
+        "face": "happy"
+       },
+       {
+        "on": "endort",
+        "face": "sleep"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "x": 860,
+      "y": 300,
+      "scale": 0.8
+     },
+     {
+      "type": "check",
+      "x": 250,
+      "y": 560,
+      "scale": 0.9,
+      "on": "bonne",
+      "off": "endort"
+     },
+     {
+      "type": "zzz",
+      "x": 760,
+      "y": 640,
+      "scale": 1.0,
+      "on": "endort"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et le sommeil se rattrape en partie. Randy Gardner a dormi plus de quatorze heures d'affilée, puis il a repris une vie normale.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "friend",
+      "x": 760,
+      "face": "sleep",
+      "flip": true,
+      "scale": 1.3,
+      "faces": [
+       {
+        "on": "repris",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "zzz",
+      "x": 320,
+      "y": 560,
+      "scale": 1.0,
+      "off": "repris"
+     },
+     {
+      "type": "label",
+      "x": 430,
+      "y": 300,
+      "text": "14 H",
+      "on": "quatorze"
+     }
+    ]
+   }
+  },
+  {
+   "text": "La vraie menace, ce n'est pas la nuit blanche. Dans une étude, deux semaines à six heures par nuit ont abîmé l'attention autant que deux nuits blanches.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "abîmé",
+        "face": "sad"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "calendar",
+      "x": 790,
+      "y": 620,
+      "scale": 1.2,
+      "text": "14",
+      "on": "semaines"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 200,
+      "text": "6 H",
+      "on": "six"
+     },
+     {
+      "type": "brain",
+      "x": 790,
+      "y": 1060,
+      "scale": 1.0,
+      "on": "attention"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et les participants ne s'en rendaient même pas compte. Alors ce soir, pose ce téléphone. Ton cerveau t'attend.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 760,
+      "face": "neutral",
+      "flip": true,
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "pose",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 300,
+      "y": 600,
+      "scale": 1.4
+     },
+     {
+      "type": "cross",
+      "x": 300,
+      "y": 600,
+      "scale": 1.4,
+      "on": "pose"
+     },
+     {
+      "type": "brain",
+      "x": 300,
+      "y": 1020,
+      "scale": 1.0,
+      "on": "cerveau"
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Que se passerait-il si tu ne dormais plus du tout ?",
+  "tiktok": "Si tu ne dormais plus du tout ? Ton record sans dormir, c'est combien d'heures ?",
+  "description": "Le record connu est de onze jours. Voilà ce qui arrive à ton cerveau, jour après jour. Et toi, ton record sans dormir, c'est combien d'heures ?",
+  "hashtags": [
+   "sommeil",
+   "cerveau",
+   "science",
+   "lesavaistu",
+   "insomnie"
+  ]
+ },
+ "music": "banque/Synthwave goose - Blade Runner 2049.mp3",
+ "youtube_music": "libre/tension-1.mp3"
+}

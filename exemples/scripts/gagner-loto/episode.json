@@ -1,0 +1,613 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Que se passerait-il vraiment si tu gagnais au loto ?",
+ "cta_last": "Et toi, tu ferais quoi en premier avec dix millions ? Envoie ça à la personne avec qui tu partagerais.",
+ "cta_shot": {
+  "bg": "park",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 330,
+    "face": "happy",
+    "lookDir": 1
+   },
+   {
+    "look": "ex",
+    "x": 780,
+    "face": "happy",
+    "flip": true,
+    "lookDir": 1,
+    "on": "personne",
+    "from": "right"
+   }
+  ],
+  "items": [
+   {
+    "type": "bills",
+    "x": 540,
+    "y": 520,
+    "scale": 1.0,
+    "on": "dix"
+   },
+   {
+    "type": "heart",
+    "x": 560,
+    "y": 280,
+    "scale": 0.6,
+    "on": "partagerais"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Que se passerait-il vraiment si tu gagnais au loto demain ?",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "gagnais",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "ticket",
+      "x": 780,
+      "y": 620,
+      "scale": 1.3,
+      "on": "loto"
+     }
+    ],
+    "titles": [
+     {
+      "text": "GAGNÉ ?",
+      "on": "gagnais",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'abord, calme-toi. Tu as une chance sur dix-neuf millions au Loto français. Mais admettons. Tes numéros sortent.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "smug",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "sortent",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 680,
+      "y": 560,
+      "text": "1 / 19 M",
+      "scale": 0.8,
+      "on": "chance"
+     },
+     {
+      "type": "ticket",
+      "x": 760,
+      "y": 880,
+      "scale": 1.1,
+      "on": "numéros"
+     },
+     {
+      "type": "check",
+      "x": 930,
+      "y": 720,
+      "scale": 0.5,
+      "on": "sortent"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Première surprise : tu as soixante jours pour réclamer ton gain. Et en France, il n'est pas imposé au moment où tu le touches.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "happy",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "calendar",
+      "x": 760,
+      "y": 560,
+      "scale": 1.3,
+      "text": "60",
+      "on": "soixante"
+     },
+     {
+      "type": "bills",
+      "x": 760,
+      "y": 960,
+      "scale": 0.9,
+      "on": "gain"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Deuxième surprise : à partir d'un million, tu ne repars pas seul avec ton chèque. L'organisateur propose un accompagnement aux grands gagnants.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 300,
+      "face": "neutral",
+      "lookDir": 1
+     },
+     {
+      "look": "passerby",
+      "x": 800,
+      "face": "happy",
+      "flip": true,
+      "lookDir": 1,
+      "on": "organisateur",
+      "from": "right"
+     }
+    ],
+    "items": [
+     {
+      "type": "bills",
+      "x": 550,
+      "y": 560,
+      "scale": 0.9,
+      "on": "million"
+     },
+     {
+      "type": "list",
+      "x": 550,
+      "y": 560,
+      "scale": 1.0,
+      "on": "accompagnement"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Leur premier conseil : ne rien dire. Ni aux collègues, ni sur les réseaux. Parce que dès que ça se sait, tout le monde a un projet pour ton argent.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "neutral",
+      "scale": 1.2,
+      "faces": [
+       {
+        "on": "sait",
+        "face": "scared"
+       }
+      ]
+     },
+     {
+      "look": "friend",
+      "x": 180,
+      "face": "happy",
+      "lookDir": 1,
+      "scale": 1.05,
+      "on": "monde",
+      "from": "left"
+     },
+     {
+      "look": "passerby",
+      "x": 900,
+      "face": "happy",
+      "flip": true,
+      "lookDir": 1,
+      "scale": 1.05,
+      "on": "monde",
+      "from": "right"
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 540,
+      "y": 520,
+      "scale": 0.9,
+      "on": "réseaux",
+      "off": "parce"
+     },
+     {
+      "type": "cross",
+      "x": 540,
+      "y": 520,
+      "scale": 1.0,
+      "on": "réseaux",
+      "off": "parce"
+     },
+     {
+      "type": "bubble",
+      "x": 300,
+      "y": 560,
+      "text": "Un prêt ?",
+      "scale": 0.9,
+      "on": "projet"
+     },
+     {
+      "type": "bubble",
+      "x": 800,
+      "y": 460,
+      "text": "J'ai une idée !",
+      "scale": 0.8,
+      "on": "projet"
+     }
+    ],
+    "titles": [
+     {
+      "text": "CHUT",
+      "on": "rien",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "On raconte que la plupart des gagnants finissent ruinés. C'est exagéré. Mais il y a du vrai.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "ruinés",
+        "face": "sad"
+       },
+       {
+        "on": "exagéré",
+        "face": "neutral"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "bills",
+      "x": 780,
+      "y": 560,
+      "scale": 1.0,
+      "off": "ruinés"
+     },
+     {
+      "type": "coin",
+      "x": 780,
+      "y": 560,
+      "scale": 0.6,
+      "on": "ruinés"
+     },
+     {
+      "type": "question",
+      "x": 780,
+      "y": 900,
+      "on": "vrai"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Aux États-Unis, des chercheurs ont suivi des gagnants de sommes moyennes. Quelques années plus tard, ils faisaient faillite aussi souvent que les autres. L'argent avait juste repoussé le problème.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "passerby",
+      "x": 360,
+      "face": "happy",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "faillite",
+        "face": "cry"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "bills",
+      "x": 780,
+      "y": 560,
+      "scale": 1.0,
+      "off": "faillite"
+     },
+     {
+      "type": "calendar",
+      "x": 780,
+      "y": 940,
+      "scale": 0.9,
+      "text": "+5",
+      "on": "années"
+     },
+     {
+      "type": "down",
+      "x": 780,
+      "y": 560,
+      "scale": 0.9,
+      "on": "faillite"
+     }
+    ],
+    "titles": [
+     {
+      "text": "FAILLITE",
+      "on": "faillite",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Pourquoi ? Souvent, parce qu'une grosse somme ne change pas tes habitudes. Si tu dépensais tout avant, tu dépenses tout après. Juste plus vite.",
+   "shot": {
+    "bg": "cafe",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "smug",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "vite",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "bills",
+      "x": 760,
+      "y": 560,
+      "scale": 1.0,
+      "off": "après"
+     },
+     {
+      "type": "car",
+      "x": 760,
+      "y": 1080,
+      "scale": 0.9,
+      "on": "dépenses"
+     },
+     {
+      "type": "coin",
+      "x": 760,
+      "y": 560,
+      "scale": 0.5,
+      "on": "après"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et le bonheur, alors ? Bonne nouvelle. En Suède, une étude sur des milliers de gagnants montre qu'ils restent plus satisfaits de leur vie, même dix ans après.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "happy",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "calendar",
+      "x": 780,
+      "y": 700,
+      "scale": 1.2,
+      "text": "+10",
+      "on": "dix"
+     },
+     {
+      "type": "up",
+      "x": 560,
+      "y": 560,
+      "scale": 0.6,
+      "on": "satisfaits"
+     }
+    ],
+    "titles": [
+     {
+      "text": "PLUS HEUREUX ?",
+      "on": "bonheur",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mais attention. Satisfaits, pas euphoriques. Leur humeur de tous les jours, elle, ne bouge presque pas.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "neutral",
+      "scale": 1.35
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 540,
+      "y": 400,
+      "text": "=",
+      "on": "bouge"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et la plupart ne claquent pas leur démission. Ils continuent à travailler, un peu moins.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "continuent",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "laptop",
+      "x": 740,
+      "y": 1030,
+      "scale": 1.2
+     },
+     {
+      "type": "clock",
+      "x": 780,
+      "y": 560,
+      "scale": 1.0,
+      "on": "travailler"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Donc l'argent ne te transforme pas. Il t'amplifie. Prudent, tu deviens tranquille. Dépensier, tu deviens ruiné.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 300,
+      "face": "happy",
+      "lookDir": 1,
+      "off": "dépensier"
+     },
+     {
+      "look": "hero",
+      "x": 760,
+      "face": "cry",
+      "flip": true,
+      "on": "dépensier"
+     }
+    ],
+    "items": [
+     {
+      "type": "house",
+      "x": 760,
+      "y": 620,
+      "scale": 1.2,
+      "on": "tranquille",
+      "off": "dépensier"
+     },
+     {
+      "type": "coin",
+      "x": 300,
+      "y": 620,
+      "scale": 0.6,
+      "on": "ruiné"
+     }
+    ],
+    "titles": [
+     {
+      "text": "IL T'AMPLIFIE",
+      "on": "amplifie",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "La vraie question, ce n'est pas combien tu gagnes. C'est qui tu es déjà.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "neutral",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "qui",
+        "face": "smug"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "bills",
+      "x": 250,
+      "y": 520,
+      "scale": 0.7,
+      "on": "combien"
+     },
+     {
+      "type": "cross",
+      "x": 250,
+      "y": 520,
+      "scale": 0.8,
+      "on": "combien"
+     },
+     {
+      "type": "question",
+      "x": 830,
+      "y": 520,
+      "on": "qui"
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Que se passerait-il vraiment si tu gagnais au loto ?",
+  "tiktok": "Ce qui se passerait vraiment si tu gagnais au loto. Tu ferais quoi en premier ?",
+  "description": "Soixante jours pour réclamer, un conseil : ne rien dire. Et ce que disent les études sur les gagnants. Tu ferais quoi en premier ?",
+  "hashtags": [
+   "loto",
+   "argent",
+   "psychologie",
+   "etsi",
+   "lesavaistu"
+  ]
+ },
+ "music": "banque/VØJ x Narvent Memory Reboot (Slowed).mp3",
+ "youtube_music": "libre/elan-2.mp3"
+}

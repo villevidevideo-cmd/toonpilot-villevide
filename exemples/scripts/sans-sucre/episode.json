@@ -1,0 +1,644 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Qu'arrive-t-il à ton corps si tu arrêtes le sucre pendant 30 jours ?",
+ "cta_last": "Et toi, tu tiendrais combien de jours sans sucre ? Envoie ça à l'ami qui ne finit jamais un repas sans dessert.",
+ "cta_shot": {
+  "bg": "cafe",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 330,
+    "face": "happy",
+    "lookDir": 1
+   },
+   {
+    "look": "friend",
+    "x": 780,
+    "face": "happy",
+    "flip": true,
+    "lookDir": 1,
+    "on": "ami",
+    "from": "right"
+   }
+  ],
+  "items": [
+   {
+    "type": "calendar",
+    "x": 540,
+    "y": 520,
+    "scale": 1.1,
+    "text": "?",
+    "on": "combien"
+   },
+   {
+    "type": "donut",
+    "x": 560,
+    "y": 1130,
+    "scale": 0.8,
+    "on": "dessert"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Qu'arrive-t-il à ton corps si tu arrêtes le sucre pendant trente jours ?",
+   "shot": {
+    "bg": "kitchen",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "arrêtes",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "sugar",
+      "x": 560,
+      "y": 560,
+      "scale": 1.3,
+      "on": "sucre"
+     },
+     {
+      "type": "cross",
+      "x": 560,
+      "y": 560,
+      "scale": 1.3,
+      "on": "sucre"
+     },
+     {
+      "type": "calendar",
+      "x": 860,
+      "y": 330,
+      "scale": 0.9,
+      "text": "30",
+      "on": "trente"
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'abord, tu te sens moins bien. Les premiers jours, beaucoup de gens décrivent des envies fortes, de la fatigue et une humeur de chien.",
+   "shot": {
+    "bg": "kitchen",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "sad",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "fatigue",
+        "face": "sleep"
+       },
+       {
+        "on": "humeur",
+        "face": "angry"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "donut",
+      "x": 720,
+      "y": 540,
+      "scale": 0.9,
+      "on": "envies"
+     },
+     {
+      "type": "battery",
+      "x": 770,
+      "y": 900,
+      "scale": 0.8,
+      "on": "fatigue"
+     }
+    ],
+    "titles": [
+     {
+      "text": "JOUR 1",
+      "on": "premiers",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "C'est logique. Le sucre active dans ton cerveau le circuit de la récompense. Tu lui retires sa dose, il réclame.",
+   "shot": {
+    "bg": "kitchen",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "réclame",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "brain",
+      "x": 620,
+      "y": 540,
+      "scale": 1.4,
+      "on": "cerveau"
+     },
+     {
+      "type": "sugar",
+      "x": 880,
+      "y": 330,
+      "scale": 0.6,
+      "on": "sucre",
+      "off": "retires"
+     },
+     {
+      "type": "bolt",
+      "x": 860,
+      "y": 620,
+      "scale": 0.7,
+      "on": "récompense"
+     },
+     {
+      "type": "bubble",
+      "x": 740,
+      "y": 900,
+      "text": "ENCORE !",
+      "on": "réclame"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Précision importante : on parle du sucre ajouté. Sodas, gâteaux, sauces, céréales. Pas des fruits entiers. Eux, tu les gardes.",
+   "shot": {
+    "bg": "kitchen",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 250,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "gardes",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "soda",
+      "x": 520,
+      "y": 480,
+      "scale": 0.9,
+      "on": "sodas",
+      "off": "fruits"
+     },
+     {
+      "type": "donut",
+      "x": 760,
+      "y": 480,
+      "scale": 0.9,
+      "on": "gâteaux",
+      "off": "fruits"
+     },
+     {
+      "type": "cross",
+      "x": 640,
+      "y": 480,
+      "scale": 1.4,
+      "on": "sauces",
+      "off": "fruits"
+     },
+     {
+      "type": "apple",
+      "x": 560,
+      "y": 520,
+      "scale": 1.1,
+      "on": "fruits"
+     },
+     {
+      "type": "strawberry",
+      "x": 800,
+      "y": 520,
+      "scale": 1.0,
+      "on": "fruits"
+     },
+     {
+      "type": "check",
+      "x": 680,
+      "y": 860,
+      "scale": 0.8,
+      "on": "gardes"
+     }
+    ],
+    "titles": [
+     {
+      "text": "SUCRE AJOUTÉ",
+      "on": "ajouté",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et il y en a partout. Une seule canette de soda contient environ sept morceaux de sucre. Plus que ce que l'OMS conseille dans l'idéal pour une journée entière.",
+   "shot": {
+    "bg": "kitchen",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 250,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "sept",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "soda",
+      "x": 600,
+      "y": 560,
+      "scale": 1.3,
+      "on": "canette"
+     },
+     {
+      "type": "sugar",
+      "x": 860,
+      "y": 380,
+      "scale": 0.8,
+      "on": "sept"
+     },
+     {
+      "type": "label",
+      "x": 600,
+      "y": 900,
+      "text": "x7",
+      "on": "sept"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Vers la fin de la première semaine, les envies se calment. Beaucoup sentent leur énergie faire moins le yoyo : moins de pics, moins de coups de barre.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "calment",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "calendar",
+      "x": 780,
+      "y": 560,
+      "scale": 1.2,
+      "text": "7",
+      "on": "semaine"
+     },
+     {
+      "type": "batteryfull",
+      "x": 780,
+      "y": 920,
+      "scale": 0.9,
+      "on": "énergie"
+     }
+    ],
+    "titles": [
+     {
+      "text": "JOUR 7",
+      "on": "semaine",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ensuite, ton goût change. Des chercheurs l'ont mesuré : après quelques semaines avec moins de sucre, les mêmes aliments paraissent plus sucrés.",
+   "shot": {
+    "bg": "cafe",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "paraissent",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "apple",
+      "x": 760,
+      "y": 600,
+      "scale": 1.1,
+      "on": "aliments"
+     },
+     {
+      "type": "up",
+      "x": 760,
+      "y": 930,
+      "scale": 0.7,
+      "on": "plus"
+     }
+    ],
+    "titles": [
+     {
+      "text": "TON GOÛT",
+      "on": "goût",
+      "y": 230
+     }
+    ]
+   }
+  },
+  {
+   "text": "Résultat, une simple fraise devient un dessert. Et ton ancien soda te semble presque écœurant.",
+   "shot": {
+    "bg": "cafe",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "happy",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "soda",
+        "face": "disgust"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "strawberry",
+      "x": 760,
+      "y": 600,
+      "scale": 1.5,
+      "on": "fraise",
+      "off": "ancien"
+     },
+     {
+      "type": "heart",
+      "x": 880,
+      "y": 360,
+      "scale": 0.5,
+      "on": "dessert",
+      "off": "ancien"
+     },
+     {
+      "type": "soda",
+      "x": 760,
+      "y": 620,
+      "scale": 1.3,
+      "on": "soda"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dans ta bouche, les bactéries qui causent les caries ont moins à manger. Tes dents te disent merci.",
+   "shot": {
+    "bg": "kitchen",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "merci",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "tooth",
+      "x": 700,
+      "y": 560,
+      "scale": 1.4,
+      "on": "bouche"
+     },
+     {
+      "type": "bug",
+      "x": 900,
+      "y": 400,
+      "scale": 0.5,
+      "on": "bactéries",
+      "off": "dents"
+     },
+     {
+      "type": "check",
+      "x": 900,
+      "y": 820,
+      "scale": 0.6,
+      "on": "merci"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et ton foie aussi. Dans une étude sur des jeunes en surpoids, neuf jours avec moins de sucre ont suffi à faire baisser la graisse du foie.",
+   "shot": {
+    "bg": "kitchen",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "suffi",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "liver",
+      "x": 720,
+      "y": 560,
+      "scale": 1.3,
+      "on": "foie"
+     },
+     {
+      "type": "calendar",
+      "x": 860,
+      "y": 900,
+      "scale": 0.8,
+      "text": "9",
+      "on": "neuf"
+     },
+     {
+      "type": "down",
+      "x": 600,
+      "y": 900,
+      "scale": 0.6,
+      "on": "baisser"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Bon. Soyons honnêtes. Tu ne vas pas te transformer en trente jours. Le poids peut baisser, ou pas. Ça dépend de ce que tu manges à la place.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "neutral",
+      "scale": 1.3,
+      "faces": [
+       {
+        "on": "pas#2",
+        "face": "sad"
+       },
+       {
+        "on": "dépend",
+        "face": "neutral"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "question",
+      "x": 270,
+      "y": 560,
+      "on": "poids"
+     },
+     {
+      "type": "donut",
+      "x": 820,
+      "y": 560,
+      "scale": 0.8,
+      "on": "manges"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mais tu auras appris un truc précieux. L'envie de sucre n'est pas un besoin. C'est une habitude.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "happy",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "sugar",
+      "x": 780,
+      "y": 560,
+      "scale": 1.0,
+      "on": "sucre"
+     },
+     {
+      "type": "cross",
+      "x": 780,
+      "y": 560,
+      "scale": 1.0,
+      "on": "besoin"
+     }
+    ],
+    "titles": [
+     {
+      "text": "UNE HABITUDE",
+      "on": "habitude",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et une habitude, ça se reprogramme.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "smug",
+      "scale": 1.35
+     }
+    ],
+    "items": [
+     {
+      "type": "brain",
+      "x": 540,
+      "y": 400,
+      "scale": 1.0,
+      "on": "habitude"
+     },
+     {
+      "type": "check",
+      "x": 800,
+      "y": 400,
+      "scale": 0.6,
+      "on": "reprogramme"
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Qu'arrive-t-il à ton corps si tu arrêtes le sucre pendant 30 jours ?",
+  "tiktok": "Ce qui arrive à ton corps si tu arrêtes le sucre 30 jours. Tu tiendrais combien de jours ?",
+  "description": "Les premiers jours piquent. Ensuite ton goût change, et une fraise devient un dessert. Tu tiendrais combien de jours, toi ?",
+  "hashtags": [
+   "sucre",
+   "sante",
+   "habitudes",
+   "corps",
+   "lesavaistu"
+  ]
+ },
+ "music": "banque/Flawed Mangoes - Dramamine (Visualizer).mp3",
+ "youtube_music": "libre/elan-1.mp3"
+}

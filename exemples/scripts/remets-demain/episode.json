@@ -1,0 +1,679 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Pourquoi tu remets toujours tout à demain ?",
+ "cta_last": "C'est quoi, la chose que tu repousses depuis des semaines ? Envoie cette vidéo à celui qui dit toujours demain.",
+ "cta_shot": {
+  "bg": "park",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 340,
+    "face": "happy",
+    "lookDir": 1
+   },
+   {
+    "look": "friend",
+    "x": 780,
+    "face": "neutral",
+    "flip": true,
+    "lookDir": 1,
+    "on": "celui",
+    "faces": [
+     {
+      "on": "demain",
+      "face": "smug"
+     }
+    ],
+    "from": "right"
+   }
+  ],
+  "items": [
+   {
+    "type": "list",
+    "x": 540,
+    "y": 560,
+    "scale": 1.1
+   },
+   {
+    "type": "phone",
+    "x": 560,
+    "y": 960,
+    "scale": 0.9,
+    "on": "envoie"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Pourquoi tu remets toujours tout à demain ?",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "sad",
+      "scale": 1.35,
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "list",
+      "x": 790,
+      "y": 620,
+      "scale": 1.3
+     },
+     {
+      "type": "laptop",
+      "x": 790,
+      "y": 1091,
+      "scale": 1.1
+     }
+    ],
+    "titles": [
+     {
+      "text": "DEMAIN",
+      "on": "demain",
+      "y": 230
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'abord, non, tu n'es pas paresseux. Un paresseux ne fait rien et s'en fiche. Toi, tu culpabilises toute la journée.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "friend",
+      "x": 880,
+      "face": "happy",
+      "flip": true,
+      "on": "fiche",
+      "off": "toi",
+      "from": "right"
+     },
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "culpabilises",
+        "face": "cry"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "laptop",
+      "x": 690,
+      "y": 1100,
+      "scale": 1.0
+     }
+    ],
+    "titles": [
+     {
+      "text": "PAS PARESSEUX",
+      "on": "paresseux",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'après les chercheurs, remettre à plus tard n'est pas un problème d'organisation. C'est un problème d'émotion.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "émotion",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "clock",
+      "x": 790,
+      "y": 640,
+      "scale": 1.2,
+      "on": "organisation"
+     },
+     {
+      "type": "cross",
+      "x": 790,
+      "y": 640,
+      "scale": 1.3,
+      "on": "organisation",
+      "off": "problème#2"
+     },
+     {
+      "type": "brain",
+      "x": 790,
+      "y": 640,
+      "scale": 1.4,
+      "on": "émotion"
+     }
+    ],
+    "titles": [
+     {
+      "text": "ÉMOTION",
+      "on": "émotion",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "La tâche te fait ressentir quelque chose de désagréable. De l'ennui, du doute, la peur de rater. Alors ton cerveau fuit vers ce qui soulage tout de suite.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "disgust",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "doute",
+        "face": "sad"
+       },
+       {
+        "on": "peur",
+        "face": "scared"
+       },
+       {
+        "on": "soulage",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "laptop",
+      "x": 790,
+      "y": 1081,
+      "scale": 1.2,
+      "off": "fuit"
+     },
+     {
+      "type": "question",
+      "x": 790,
+      "y": 600,
+      "on": "doute",
+      "off": "fuit"
+     },
+     {
+      "type": "phone",
+      "x": 790,
+      "y": 700,
+      "scale": 1.5,
+      "on": "fuit"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ton téléphone, une vidéo, le frigo. Le soulagement est immédiat. La facture arrive plus tard, avec les intérêts.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 760,
+      "face": "happy",
+      "flip": true,
+      "scale": 1.3,
+      "faces": [
+       {
+        "on": "facture",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 330,
+      "y": 880,
+      "scale": 1.3,
+      "off": "facture"
+     },
+     {
+      "type": "list",
+      "x": 330,
+      "y": 880,
+      "scale": 1.3,
+      "on": "facture"
+     },
+     {
+      "type": "clock",
+      "x": 540,
+      "y": 300,
+      "scale": 0.8,
+      "on": "tard"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et il y a plus étrange. Dans une étude d'imagerie, quand les gens pensaient à leur futur, leur cerveau réagissait presque comme pour un inconnu.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 320,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "inconnu",
+        "face": "shock"
+       }
+      ]
+     },
+     {
+      "look": "passerby",
+      "x": 800,
+      "face": "neutral",
+      "flip": true,
+      "on": "futur",
+      "from": "right"
+     }
+    ],
+    "items": [
+     {
+      "type": "brain",
+      "x": 320,
+      "y": 520,
+      "scale": 1.0,
+      "on": "cerveau"
+     },
+     {
+      "type": "question",
+      "x": 800,
+      "y": 600,
+      "on": "inconnu"
+     }
+    ],
+    "titles": [
+     {
+      "text": "UN INCONNU",
+      "on": "inconnu",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Donc demain, ce n'est plus ton problème. C'est celui d'un autre. Sauf que cet autre, c'est toi, en plus fatigué.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 320,
+      "face": "smug",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "sauf",
+        "face": "shock"
+       }
+      ]
+     },
+     {
+      "look": "hero",
+      "x": 800,
+      "face": "sad",
+      "flip": true,
+      "on": "autre",
+      "from": "right"
+     }
+    ],
+    "items": [
+     {
+      "type": "list",
+      "x": 560,
+      "y": 600,
+      "scale": 1.1,
+      "anim": "drop",
+      "on": "celui"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape une : rends la tâche ridicule. Pas écrire le rapport. Ouvrir le fichier, et écrire une seule phrase.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "ouvrir",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "list",
+      "x": 790,
+      "y": 620,
+      "scale": 1.2,
+      "off": "ouvrir"
+     },
+     {
+      "type": "cross",
+      "x": 790,
+      "y": 620,
+      "scale": 1.3,
+      "on": "rapport",
+      "off": "ouvrir"
+     },
+     {
+      "type": "laptop",
+      "x": 790,
+      "y": 1081,
+      "scale": 1.2,
+      "on": "ouvrir"
+     },
+     {
+      "type": "check",
+      "x": 790,
+      "y": 620,
+      "scale": 0.9,
+      "on": "phrase"
+     }
+    ],
+    "titles": [
+     {
+      "text": "1. RIDICULE",
+      "on": "ridicule",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Deux minutes, pas plus. Le plus dur n'est jamais de faire. C'est de commencer.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "happy",
+      "lookDir": 1,
+      "scale": 1.3
+     }
+    ],
+    "items": [
+     {
+      "type": "clock",
+      "x": 790,
+      "y": 700,
+      "scale": 1.3
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 300,
+      "text": "2 MIN",
+      "on": "@start"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape deux : décide à l'avance du moment exact. Pas ce week-end. Samedi, dix heures. Dans les études, ce genre de plan précis augmente nettement les chances de s'y mettre.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 320,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "samedi",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "question",
+      "x": 790,
+      "y": 640,
+      "on": "week-end",
+      "off": "samedi"
+     },
+     {
+      "type": "label",
+      "x": 740,
+      "y": 640,
+      "text": "SAMEDI",
+      "on": "samedi"
+     },
+     {
+      "type": "label",
+      "x": 740,
+      "y": 1000,
+      "text": "10:00",
+      "on": "dix"
+     },
+     {
+      "type": "check",
+      "x": 540,
+      "y": 420,
+      "scale": 0.7,
+      "on": "chances"
+     }
+    ],
+    "titles": [
+     {
+      "text": "2. QUAND",
+      "on": "moment",
+      "y": 230
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape trois : éloigne la tentation. Le téléphone dans une autre pièce, pas juste retourné sur la table.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "autre",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 790,
+      "y": 700,
+      "scale": 1.4,
+      "on": "téléphone",
+      "off": "autre"
+     },
+     {
+      "type": "laptop",
+      "x": 790,
+      "y": 1081,
+      "scale": 1.2,
+      "on": "autre"
+     }
+    ],
+    "titles": [
+     {
+      "text": "3. LOIN",
+      "on": "tentation",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dernière chose, la plus surprenante. Arrête de t'en vouloir. Dans une étude, les étudiants qui se pardonnaient d'avoir trop attendu remettaient moins la fois suivante.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 400,
+      "face": "sad",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "arrête",
+        "face": "neutral"
+       },
+       {
+        "on": "pardonnaient",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "heart",
+      "x": 800,
+      "y": 600,
+      "scale": 1.1,
+      "on": "pardonnaient"
+     },
+     {
+      "type": "check",
+      "x": 800,
+      "y": 960,
+      "scale": 0.7,
+      "on": "moins"
+     }
+    ]
+   }
+  },
+  {
+   "text": "La culpabilité, c'est une émotion désagréable de plus. Et tu sais maintenant ce que ton cerveau en fait.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 400,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "sais",
+        "face": "smug"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "brain",
+      "x": 800,
+      "y": 620,
+      "scale": 1.3,
+      "on": "cerveau"
+     },
+     {
+      "type": "phone",
+      "x": 800,
+      "y": 1030,
+      "scale": 0.9,
+      "on": "fait"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Alors choisis une seule chose. Et donne-lui deux minutes, maintenant.",
+   "shot": {
+    "bg": "desk",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "happy",
+      "lookDir": 1,
+      "scale": 1.35
+     }
+    ],
+    "items": [
+     {
+      "type": "laptop",
+      "x": 790,
+      "y": 1081,
+      "scale": 1.2
+     },
+     {
+      "type": "clock",
+      "x": 790,
+      "y": 620,
+      "scale": 1.2,
+      "on": "deux"
+     }
+    ],
+    "titles": [
+     {
+      "text": "MAINTENANT",
+      "on": "maintenant",
+      "y": 250
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Pourquoi tu remets toujours tout à demain ?",
+  "tiktok": "Pourquoi tu remets toujours tout à demain ? Tu repousses quoi, toi, en ce moment ?",
+  "description": "Non, tu n'es pas paresseux. Voilà ce qui se passe vraiment, et trois étapes pour s'y mettre. C'est quoi, la chose que tu repousses depuis des semaines ?",
+  "hashtags": [
+   "procrastination",
+   "psychologie",
+   "motivation",
+   "cerveau",
+   "habitudes"
+  ]
+ },
+ "music": "banque/Caleb Arredondo - Echo Sax End.mp3",
+ "youtube_music": "libre/elan-1.mp3"
+}

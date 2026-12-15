@@ -1,0 +1,686 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Pourquoi tu ne tiendrais pas 24 heures sur un bateau pirate",
+ "cta_last": "Alors toi, tu aurais tenu combien de jours ? Envoie ça à l'ami qui se prend pour un pirate.",
+ "cta_shot": {
+  "bg": "ship",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 340,
+    "face": "scared",
+    "lookDir": 1,
+    "faces": [
+     {
+      "on": "envoie",
+      "face": "happy"
+     }
+    ]
+   },
+   {
+    "look": "captain",
+    "x": 780,
+    "face": "smug",
+    "flip": true,
+    "lookDir": 1
+   }
+  ],
+  "items": [
+   {
+    "type": "question",
+    "x": 540,
+    "y": 520,
+    "on": "combien"
+   },
+   {
+    "type": "sabre",
+    "x": 540,
+    "y": 860,
+    "scale": 0.9,
+    "on": "pirate"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Pourquoi tu ne tiendrais pas vingt-quatre heures sur un bateau pirate ?",
+   "shot": {
+    "bg": "ship",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "scared",
+      "scale": 1.3,
+      "lookDir": 1
+     },
+     {
+      "look": "captain",
+      "x": 790,
+      "face": "smug",
+      "flip": true,
+      "lookDir": 1,
+      "on": "pirate",
+      "from": "right"
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 330,
+      "y": 560,
+      "text": "24 H",
+      "on": "vingt"
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'abord, oublie les combats au sabre. Ce qui t'achève en premier, c'est l'odeur. Parfois quatre-vingts hommes entassés sur un petit navire, qui ne se lavent presque jamais.",
+   "shot": {
+    "bg": "ship",
+    "cast": [
+     {
+      "look": "pirate",
+      "x": 170,
+      "face": "happy",
+      "scale": 1.05,
+      "lookDir": 1,
+      "on": "quatre"
+     },
+     {
+      "look": "hero",
+      "x": 520,
+      "face": "neutral",
+      "faces": [
+       {
+        "on": "odeur",
+        "face": "disgust"
+       }
+      ]
+     },
+     {
+      "look": "sailor",
+      "x": 860,
+      "face": "smug",
+      "flip": true,
+      "scale": 1.05,
+      "on": "quatre"
+     }
+    ],
+    "items": [
+     {
+      "type": "sabre",
+      "x": 540,
+      "y": 560,
+      "scale": 1.1,
+      "off": "odeur"
+     },
+     {
+      "type": "cross",
+      "x": 540,
+      "y": 560,
+      "scale": 1.1,
+      "off": "odeur"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 560,
+      "text": "x80",
+      "on": "quatre"
+     }
+    ],
+    "titles": [
+     {
+      "text": "L'ODEUR",
+      "on": "odeur",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Tu dors dans la cale, dans un hamac, collé aux autres. Avec les rats, les poux, et l'eau qui suinte.",
+   "shot": {
+    "bg": "hold",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 480,
+      "face": "scared",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "rats",
+        "face": "disgust"
+       }
+      ]
+     },
+     {
+      "look": "pirate",
+      "x": 840,
+      "face": "sleep",
+      "flip": true,
+      "scale": 1.1
+     }
+    ],
+    "items": [
+     {
+      "type": "rat",
+      "x": 230,
+      "y": 1250,
+      "scale": 0.8,
+      "on": "rats"
+     },
+     {
+      "type": "bug",
+      "x": 560,
+      "y": 620,
+      "scale": 0.7,
+      "on": "poux"
+     },
+     {
+      "type": "drop",
+      "x": 250,
+      "y": 560,
+      "scale": 0.6,
+      "on": "eau",
+      "anim": "drop"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Au repas, on te tend un biscuit dur comme une pierre. Il bouge. Il est plein de vers. Certains marins préféraient le manger dans le noir, pour ne rien voir.",
+   "shot": {
+    "bg": "hold",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "bouge",
+        "face": "shock"
+       },
+       {
+        "on": "vers",
+        "face": "disgust"
+       }
+      ]
+     },
+     {
+      "look": "pirate",
+      "x": 830,
+      "face": "happy",
+      "flip": true,
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "biscuit",
+      "x": 580,
+      "y": 640,
+      "scale": 1.4,
+      "on": "biscuit"
+     },
+     {
+      "type": "eye",
+      "x": 580,
+      "y": 330,
+      "scale": 0.7,
+      "on": "voir"
+     },
+     {
+      "type": "cross",
+      "x": 580,
+      "y": 330,
+      "scale": 0.8,
+      "on": "voir"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Tu as soif ? L'eau des tonneaux croupit en quelques semaines. Elle devient verte. Alors on la coupe avec de l'alcool.",
+   "shot": {
+    "bg": "ship",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "sad",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "verte",
+        "face": "disgust"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "barrel",
+      "x": 780,
+      "y": 1150,
+      "scale": 1.6
+     },
+     {
+      "type": "drop",
+      "x": 780,
+      "y": 640,
+      "scale": 1.2,
+      "on": "eau",
+      "off": "alors"
+     },
+     {
+      "type": "label",
+      "x": 780,
+      "y": 400,
+      "text": "VERTE",
+      "scale": 0.8,
+      "on": "verte",
+      "off": "alors"
+     },
+     {
+      "type": "beer",
+      "x": 780,
+      "y": 620,
+      "scale": 1.2,
+      "on": "alcool"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Sur les longues traversées, sans fruits ni légumes, arrive le scorbut. Tes gencives saignent, tes dents se déchaussent.",
+   "shot": {
+    "bg": "ship",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "sad",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "gencives",
+        "face": "scared"
+       },
+       {
+        "on": "dents",
+        "face": "cry"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "tomato",
+      "x": 260,
+      "y": 560,
+      "scale": 0.8,
+      "on": "fruits"
+     },
+     {
+      "type": "cross",
+      "x": 260,
+      "y": 560,
+      "scale": 0.9,
+      "on": "fruits"
+     },
+     {
+      "type": "skull",
+      "x": 830,
+      "y": 560,
+      "scale": 0.8,
+      "on": "scorbut"
+     }
+    ],
+    "titles": [
+     {
+      "text": "SCORBUT",
+      "on": "scorbut",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Tu te blesses ? Le chirurgien du bord, c'est souvent le charpentier. Il a une scie, et pas d'anesthésie.",
+   "shot": {
+    "bg": "hold",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "scared",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "scie",
+        "face": "cry"
+       }
+      ]
+     },
+     {
+      "look": "pirate",
+      "x": 800,
+      "face": "happy",
+      "flip": true,
+      "lookDir": 1,
+      "on": "charpentier",
+      "from": "right"
+     }
+    ],
+    "items": [
+     {
+      "type": "bandage",
+      "x": 330,
+      "y": 620,
+      "scale": 0.9,
+      "on": "blesses"
+     },
+     {
+      "type": "sabre",
+      "x": 600,
+      "y": 640,
+      "scale": 1.0,
+      "on": "scie"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et les règles sont strictes. Sur certains navires, lumières éteintes à huit heures, interdit de jouer de l'argent, interdit de se battre à bord.",
+   "shot": {
+    "bg": "hold",
+    "cast": [
+     {
+      "look": "captain",
+      "x": 300,
+      "face": "angry",
+      "lookDir": 1
+     },
+     {
+      "look": "hero",
+      "x": 800,
+      "face": "scared",
+      "flip": true,
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "list",
+      "x": 560,
+      "y": 560,
+      "scale": 1.3
+     },
+     {
+      "type": "label",
+      "x": 560,
+      "y": 820,
+      "text": "20 H",
+      "scale": 0.6,
+      "on": "huit"
+     },
+     {
+      "type": "coin",
+      "x": 860,
+      "y": 560,
+      "scale": 0.7,
+      "on": "argent"
+     },
+     {
+      "type": "cross",
+      "x": 860,
+      "y": 560,
+      "scale": 0.8,
+      "on": "argent"
+     }
+    ]
+   }
+  },
+  {
+   "text": "La punition ? Pas la planche, ça, c'est surtout une légende. On t'abandonne sur une île déserte, avec une gourde d'eau et un pistolet.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 420,
+      "face": "cry",
+      "lookDir": -1
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 420,
+      "y": 480,
+      "text": "LÉGENDE",
+      "scale": 0.75,
+      "on": "légende",
+      "off": "abandonne"
+     },
+     {
+      "type": "bottle",
+      "x": 180,
+      "y": 1180,
+      "scale": 0.8,
+      "on": "gourde"
+     }
+    ],
+    "titles": [
+     {
+      "text": "ABANDONNÉ",
+      "on": "abandonne",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Bon. Voilà la surprise. Un bateau pirate était plus juste que beaucoup de navires de l'époque. Le capitaine était souvent élu, et le butin partagé.",
+   "shot": {
+    "bg": "ship",
+    "cast": [
+     {
+      "look": "captain",
+      "x": 540,
+      "face": "happy",
+      "scale": 1.3
+     },
+     {
+      "look": "pirate",
+      "x": 190,
+      "face": "happy",
+      "lookDir": 1,
+      "scale": 1.1,
+      "armUp": true,
+      "on": "élu"
+     },
+     {
+      "look": "sailor",
+      "x": 880,
+      "face": "happy",
+      "flip": true,
+      "lookDir": 1,
+      "scale": 1.1,
+      "armUp": true,
+      "on": "élu"
+     }
+    ],
+    "items": [
+     {
+      "type": "coin",
+      "x": 330,
+      "y": 600,
+      "scale": 0.7,
+      "on": "butin"
+     },
+     {
+      "type": "coin",
+      "x": 540,
+      "y": 520,
+      "scale": 0.7,
+      "on": "butin"
+     },
+     {
+      "type": "coin",
+      "x": 750,
+      "y": 600,
+      "scale": 0.7,
+      "on": "butin"
+     }
+    ],
+    "titles": [
+     {
+      "text": "ÉLU",
+      "on": "élu",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Certains équipages prévoyaient même une somme pour celui qui perdait un bras ou une jambe.",
+   "shot": {
+    "bg": "ship",
+    "cast": [
+     {
+      "look": "pirate",
+      "x": 380,
+      "face": "happy",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "bandage",
+      "x": 380,
+      "y": 600,
+      "scale": 0.9,
+      "on": "bras"
+     },
+     {
+      "type": "coin",
+      "x": 760,
+      "y": 560,
+      "scale": 1.2,
+      "on": "somme"
+     },
+     {
+      "type": "coin",
+      "x": 860,
+      "y": 760,
+      "scale": 0.9,
+      "on": "somme"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mais la carrière était courte. La plupart des pirates ne tenaient que deux ou trois ans. Avant la tempête, la maladie, ou la corde.",
+   "shot": {
+    "bg": "ship",
+    "cast": [
+     {
+      "look": "captain",
+      "x": 400,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "tempête",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "calendar",
+      "x": 790,
+      "y": 560,
+      "scale": 1.3,
+      "text": "2",
+      "on": "deux"
+     },
+     {
+      "type": "bigwave",
+      "x": 760,
+      "y": 1040,
+      "scale": 0.9,
+      "on": "tempête"
+     },
+     {
+      "type": "skull",
+      "x": 250,
+      "y": 560,
+      "scale": 0.7,
+      "on": "corde"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Le trésor le plus rare à bord, c'était un vieux pirate.",
+   "shot": {
+    "bg": "ship",
+    "cast": [
+     {
+      "look": "oldpirate",
+      "x": 540,
+      "face": "smug",
+      "scale": 1.35
+     }
+    ],
+    "items": [
+     {
+      "type": "coin",
+      "x": 250,
+      "y": 620,
+      "scale": 0.9,
+      "on": "trésor"
+     },
+     {
+      "type": "coin",
+      "x": 830,
+      "y": 620,
+      "scale": 0.9,
+      "on": "trésor"
+     },
+     {
+      "type": "crown",
+      "x": 540,
+      "y": 440,
+      "scale": 0.8,
+      "on": "vieux"
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Pourquoi tu ne tiendrais pas 24 heures sur un bateau pirate",
+  "tiktok": "Pourquoi tu ne tiendrais pas 24 heures sur un bateau pirate. Tu aurais tenu combien de jours ?",
+  "description": "Le biscuit qui bouge, l'eau verte, le charpentier qui fait chirurgien. Et pourtant, une surprise. Tu aurais tenu combien de jours ?",
+  "hashtags": [
+   "pirate",
+   "histoire",
+   "lesavaistu",
+   "culture",
+   "aventure"
+  ]
+ },
+ "music": "banque/Flawed Mangoes - Dramamine (Visualizer).mp3",
+ "youtube_music": "libre/curieux-1.mp3"
+}

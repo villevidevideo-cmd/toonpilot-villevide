@@ -1,0 +1,618 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Que se passerait-il si le Soleil explosait maintenant ?",
+ "cta_last": "Et toi, tes huit dernières minutes, tu en fais quoi ? Envoie ça à la personne avec qui tu les passerais.",
+ "cta_shot": {
+  "bg": "park",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 360,
+    "face": "neutral",
+    "lookDir": 1,
+    "faces": [
+     {
+      "on": "envoie",
+      "face": "happy"
+     }
+    ]
+   },
+   {
+    "look": "ex",
+    "x": 760,
+    "face": "happy",
+    "flip": true,
+    "lookDir": 1,
+    "on": "personne",
+    "from": "right"
+   }
+  ],
+  "items": [
+   {
+    "type": "sun",
+    "x": 860,
+    "y": 300,
+    "scale": 0.9
+   },
+   {
+    "type": "label",
+    "x": 540,
+    "y": 560,
+    "text": "8:20",
+    "on": "huit"
+   },
+   {
+    "type": "heart",
+    "x": 560,
+    "y": 330,
+    "scale": 0.8,
+    "on": "personne"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Que se passerait-il si le Soleil explosait, là, maintenant ?",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "neutral",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "explosait",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "x": 540,
+      "y": 420,
+      "scale": 1.5,
+      "off": "explosait"
+     },
+     {
+      "type": "boom",
+      "x": 540,
+      "y": 420,
+      "scale": 1.9,
+      "on": "explosait"
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'abord, rien. Absolument rien. Tu continuerais ta journée, sous un beau ciel bleu.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 420,
+      "face": "happy",
+      "lookDir": 1
+     },
+     {
+      "look": "passerby",
+      "x": 820,
+      "face": "happy",
+      "flip": true,
+      "scale": 1.1,
+      "on": "journée",
+      "from": "right"
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "x": 840,
+      "y": 300,
+      "scale": 1.0
+     },
+     {
+      "type": "coffee",
+      "x": 230,
+      "y": 900,
+      "scale": 0.9,
+      "on": "journée"
+     }
+    ],
+    "titles": [
+     {
+      "text": "RIEN",
+      "on": "rien",
+      "y": 560
+     }
+    ]
+   }
+  },
+  {
+   "text": "Parce que la lumière du Soleil met huit minutes et vingt secondes à arriver jusqu'à nous. Le Soleil que tu vois est déjà un souvenir.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "sun",
+      "x": 540,
+      "y": 430,
+      "scale": 1.7
+     },
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 1290,
+      "scale": 1.1
+     },
+     {
+      "type": "ray",
+      "x": 540,
+      "y": 1120,
+      "rot": 90,
+      "scale": 1.2,
+      "anim": "fly",
+      "on": "lumière"
+     },
+     {
+      "type": "label",
+      "x": 800,
+      "y": 860,
+      "text": "8:20",
+      "on": "huit"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Pendant ces huit minutes, personne sur Terre ne peut le savoir. Aucun satellite, aucune alerte, aucun scientifique. L'information ne voyage pas plus vite que la lumière.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "friend",
+      "x": 220,
+      "face": "happy",
+      "lookDir": 1,
+      "scale": 1.1
+     },
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "happy",
+      "scale": 1.3
+     },
+     {
+      "look": "passerby",
+      "x": 860,
+      "face": "happy",
+      "flip": true,
+      "scale": 1.1
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "x": 860,
+      "y": 280,
+      "scale": 0.8
+     },
+     {
+      "type": "question",
+      "x": 540,
+      "y": 520,
+      "on": "savoir"
+     },
+     {
+      "type": "cross",
+      "x": 540,
+      "y": 520,
+      "scale": 1.1,
+      "on": "aucun"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Puis le ciel devient blanc. Pas lumineux. Blanc. Des milliards de fois plus brillant qu'un jour normal.",
+   "shot": {
+    "bg": "flash",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "shock",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "milliards",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "titles": [
+     {
+      "text": "BLANC",
+      "on": "blanc#2",
+      "y": 360,
+      "color": "#ff7a1a"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Du côté de la Terre où il fait jour, tout est fini en quelques secondes. Les océans se mettent à bouillir, l'air lui-même s'embrase.",
+   "shot": {
+    "bg": "scorch",
+    "items": [
+     {
+      "type": "flame",
+      "x": 240,
+      "y": 1300,
+      "scale": 2.2
+     },
+     {
+      "type": "flame",
+      "x": 820,
+      "y": 1340,
+      "scale": 1.8,
+      "on": "fini"
+     },
+     {
+      "type": "flame",
+      "x": 540,
+      "y": 1220,
+      "scale": 2.8,
+      "on": "embrase"
+     },
+     {
+      "type": "splash",
+      "x": 540,
+      "y": 900,
+      "scale": 1.4,
+      "on": "océans",
+      "off": "embrase"
+     }
+    ],
+    "titles": [
+     {
+      "text": "CÔTÉ JOUR",
+      "on": "jour",
+      "y": 300,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et si tu es du côté de la nuit ? Tu gagnes un peu de temps. Tu vois la Lune devenir d'un seul coup aussi aveuglante qu'un soleil.",
+   "shot": {
+    "bg": "citynight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 420,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "lune",
+        "face": "shock"
+       },
+       {
+        "on": "aveuglante",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "moon",
+      "x": 800,
+      "y": 360,
+      "scale": 1.0,
+      "off": "devenir"
+     },
+     {
+      "type": "moonbright",
+      "x": 800,
+      "y": 360,
+      "scale": 1.1,
+      "on": "devenir"
+     }
+    ],
+    "titles": [
+     {
+      "text": "CÔTÉ NUIT",
+      "on": "nuit",
+      "y": 640,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mais la chaleur fait le tour de la planète. Et quelques heures plus tard, le souffle de l'explosion arrive, et emporte ce qu'il reste de l'atmosphère.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "wave",
+      "x": 540,
+      "y": 300,
+      "scale": 2.2,
+      "on": "souffle"
+     },
+     {
+      "type": "boom",
+      "x": 540,
+      "y": 300,
+      "scale": 1.3
+     },
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 1200,
+      "scale": 1.3,
+      "off": "emporte"
+     },
+     {
+      "type": "earthburnt",
+      "x": 540,
+      "y": 1200,
+      "scale": 1.3,
+      "on": "emporte"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "La Terre devient un caillou brûlé, qui file tout droit dans le noir. Parce que sans Soleil, plus rien ne la retient.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "earthburnt",
+      "x": 540,
+      "y": 1000,
+      "scale": 1.6,
+      "anim": "drift",
+      "on": "@start"
+     }
+    ],
+    "titles": [
+     {
+      "text": "PERDUE",
+      "on": "noir",
+      "y": 420,
+      "color": "#fff"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Bon. Respire. Voilà la bonne nouvelle : le Soleil ne peut pas exploser. Il est trop petit. Il faudrait une étoile au moins huit fois plus lourde.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 400,
+      "face": "scared",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "respire",
+        "face": "sad"
+       },
+       {
+        "on": "bonne",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "x": 820,
+      "y": 540,
+      "scale": 1.0
+     },
+     {
+      "type": "check",
+      "x": 820,
+      "y": 790,
+      "scale": 0.8,
+      "on": "petit"
+     },
+     {
+      "type": "label",
+      "x": 800,
+      "y": 1010,
+      "text": "x8",
+      "on": "huit"
+     }
+    ],
+    "titles": [
+     {
+      "text": "IMPOSSIBLE",
+      "on": "exploser",
+      "y": 240
+     }
+    ]
+   }
+  },
+  {
+   "text": "La mauvaise nouvelle, c'est qu'il a quand même une fin prévue. Dans environ cinq milliards d'années, il va gonfler jusqu'à devenir une géante rouge.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "sun",
+      "x": 540,
+      "y": 700,
+      "scale": 1.2,
+      "off": "gonfler"
+     },
+     {
+      "type": "redgiant",
+      "x": 540,
+      "y": 700,
+      "scale": 3.4,
+      "anim": "grow",
+      "on": "gonfler"
+     },
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 1330,
+      "scale": 0.5
+     }
+    ],
+    "titles": [
+     {
+      "text": "5 MILLIARDS",
+      "on": "cinq",
+      "y": 230,
+      "color": "#fff"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Il avalera Mercure, puis Vénus. Pour la Terre, les scientifiques hésitent encore. Avalée, ou juste grillée.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "redgiant",
+      "x": 540,
+      "y": 560,
+      "scale": 3.4
+     },
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 1290,
+      "scale": 0.7,
+      "off": "grillée"
+     },
+     {
+      "type": "earthburnt",
+      "x": 540,
+      "y": 1290,
+      "scale": 0.7,
+      "on": "grillée"
+     },
+     {
+      "type": "question",
+      "x": 800,
+      "y": 1220,
+      "on": "hésitent",
+      "off": "grillée"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Mais on n'aura pas à attendre si longtemps. Dans un milliard d'années, il chauffera déjà assez pour faire évaporer nos océans.",
+   "shot": {
+    "bg": "scorch",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "scared",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "x": 820,
+      "y": 330,
+      "scale": 1.5
+     },
+     {
+      "type": "drop",
+      "x": 760,
+      "y": 820,
+      "scale": 1.2,
+      "on": "océans"
+     },
+     {
+      "type": "cross",
+      "x": 760,
+      "y": 820,
+      "scale": 1.1,
+      "on": "océans"
+     }
+    ],
+    "titles": [
+     {
+      "text": "1 MILLIARD",
+      "on": "milliard",
+      "y": 560,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Donc la vraie question n'est pas de savoir si la Terre a une date limite. Elle en a une. La vraie question, c'est où on sera ce jour-là.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 820,
+      "scale": 2.0
+     },
+     {
+      "type": "calendar",
+      "x": 540,
+      "y": 380,
+      "scale": 1.0,
+      "text": "?",
+      "on": "date"
+     },
+     {
+      "type": "question",
+      "x": 540,
+      "y": 1260,
+      "on": "où"
+     }
+    ],
+    "zoom": 1.08
+   }
+  }
+ ],
+ "post": {
+  "title": "Que se passerait-il si le Soleil explosait maintenant ?",
+  "tiktok": "Si le Soleil explosait maintenant, tu aurais 8 minutes sans le savoir. Tu en ferais quoi ?",
+  "description": "Tu aurais huit minutes devant toi, sans le savoir. Et ensuite… Tu en ferais quoi, toi, de ces huit minutes ?",
+  "hashtags": [
+   "espace",
+   "soleil",
+   "science",
+   "astronomie",
+   "lesavaistu"
+  ]
+ },
+ "music": "banque/Synthwave goose - Blade Runner 2049.mp3",
+ "youtube_music": "libre/tension-2.mp3"
+}

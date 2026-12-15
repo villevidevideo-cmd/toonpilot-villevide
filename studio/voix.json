@@ -1,0 +1,78 @@
+{
+ "fr": [
+  {
+   "id": "jsScnYkNNda9Q1NES5nn",
+   "nom": "Léo",
+   "desc": "Homme jeune · énergique",
+   "audio": "https://storage.googleapis.com/eleven-public-prod/database/workspace/fa2c081968d3431b9e0ef562e16cb32e/voices/jsScnYkNNda9Q1NES5nn/SydrntKv0ep8KS81bH90.mp3"
+  },
+  {
+   "id": "SxgWu73BS4E8TRj12RH0",
+   "nom": "Maxime",
+   "desc": "Homme jeune · chaleureux",
+   "audio": "https://storage.googleapis.com/eleven-public-prod/database/workspace/662789ec50ce417f80554e8dfeb39755/voices/SxgWu73BS4E8TRj12RH0/1jGYQRiTAtmo4BzM8eVM.mp3"
+  },
+  {
+   "id": "IHngRooVccHyPqB4uQkG",
+   "nom": "Corentin",
+   "desc": "Homme jeune · enthousiaste",
+   "audio": "https://storage.googleapis.com/eleven-public-prod/custom/voices/IHngRooVccHyPqB4uQkG/yQPlGmXFNsSO01HV7Qsk.mp3"
+  },
+  {
+   "id": "xclXfpLYbMIBNgiHTm8S",
+   "nom": "Kenzy",
+   "desc": "Homme jeune · enjoué",
+   "audio": "https://storage.googleapis.com/eleven-public-prod/database/workspace/35669fdd9f814f70a7826f1866ee610f/voices/xclXfpLYbMIBNgiHTm8S/cJZYymUmcKLyvfqykVFI.mp3"
+  },
+  {
+   "id": "FvmvwvObRqIHojkEGh5N",
+   "nom": "Adina",
+   "desc": "Femme jeune · joyeuse",
+   "audio": "https://api.us.elevenlabs.io/v1/voices/FvmvwvObRqIHojkEGh5N/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoidlU2VFhCR1VYTFlPZWhEUEw5ZlRlZzBCMGhPMiIsImZpbGVuYW1lIjoiTTc4cHhiV1hIVkthRUtoY29lclgubXAzIiwidGltZXN0YW1wIjoxNzk1NTQ2ODAwMDAwMDAwfQ%3D%3D"
+  },
+  {
+   "id": "O31r762Gb3WFygrEOGh0",
+   "nom": "Victoria",
+   "desc": "Femme jeune · créatrice de contenu",
+   "audio": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8883bfc00193440ba374c3ecd71610b5/voices/O31r762Gb3WFygrEOGh0/x79aDNW4Q3qgJKq1svTL.mp3"
+  }
+ ],
+ "en": [
+  {
+   "id": "MeDfWn0QGAwSljXBLc2G",
+   "nom": "Skylar",
+   "desc": "Young man · viral",
+   "audio": "https://api.us.elevenlabs.io/v1/voices/MeDfWn0QGAwSljXBLc2G/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIyMWVkYmY0ZDNjYTU0ZjFmYjc5MDdiNjI4YmY4Nzc4NCIsImZpbGVuYW1lIjoiV3Q3THpMQ0RQemk3azRrYkJDd0IubXAzIiwidGltZXN0YW1wIjoxNzk1NTQ2ODAwMDAwMDAwfQ%3D%3D"
+  },
+  {
+   "id": "zfc8CJQpe8Kqyl0vvCzo",
+   "nom": "Mike",
+   "desc": "Young man · storytime",
+   "audio": "https://api.us.elevenlabs.io/v1/voices/zfc8CJQpe8Kqyl0vvCzo/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI2NjZkODA0NWExYWY0NTM3OGM5NTMzY2JiZDZmMjE4MSIsImZpbGVuYW1lIjoiaDdpWlRjN2Q3NVV5Z01oRlVsVFMubXAzIiwidGltZXN0YW1wIjoxNzk1NTQ2ODAwMDAwMDAwfQ%3D%3D"
+  },
+  {
+   "id": "yl2ZDV1MzN4HbQJbMihG",
+   "nom": "Alex",
+   "desc": "Young man · upbeat",
+   "audio": "https://storage.googleapis.com/eleven-public-prod/custom/voices/yl2ZDV1MzN4HbQJbMihG/TxJIOexqYqCv1Dzexs6Y.mp3"
+  },
+  {
+   "id": "rPMkKgdwgIwqv4fXgR6N",
+   "nom": "Tyler",
+   "desc": "Young man · YouTube creator",
+   "audio": "https://storage.googleapis.com/eleven-public-prod/database/user/xwEHmhRNEkVoScLi7xXIjrEFik13/voices/rPMkKgdwgIwqv4fXgR6N/E7k618SwZ4QYQr8ncO4w.mp3"
+  },
+  {
+   "id": "BZgkqPqms7Kj9ulSkVzn",
+   "nom": "Eve",
+   "desc": "Young woman · energetic",
+   "audio": "https://storage.googleapis.com/eleven-public-prod/database/workspace/2fb5f7f22a174a62b41adac3b2c17856/voices/BZgkqPqms7Kj9ulSkVzn/XVC95XX3UKyM8DIfXORa.mp3"
+  },
+  {
+   "id": "jpICOesdLlRSc39O1UB5",
+   "nom": "Hallie",
+   "desc": "Young woman · fun",
+   "audio": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8c64bd1a3a36497ba665798b40694c48/voices/jpICOesdLlRSc39O1UB5/QK71SDCyKmeko61Tp6Q8.mp3"
+  }
+ ]
+}

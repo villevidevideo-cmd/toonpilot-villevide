@@ -1,0 +1,594 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Combien de temps tu survivrais seul sur une île déserte ?",
+ "cta_last": "Et toi, tu tiendrais combien de jours ? Envoie ça à l'ami avec qui tu ne voudrais surtout pas être coincé.",
+ "cta_shot": {
+  "bg": "island",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 300,
+    "face": "happy",
+    "lookDir": 1
+   },
+   {
+    "look": "friend",
+    "x": 680,
+    "face": "smug",
+    "flip": true,
+    "lookDir": 1,
+    "on": "ami",
+    "from": "right"
+   }
+  ],
+  "items": [
+   {
+    "type": "calendar",
+    "x": 500,
+    "y": 500,
+    "scale": 1.0,
+    "text": "?",
+    "on": "combien"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Combien de temps tu survivrais, seul, sur une île déserte ?",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 400,
+      "face": "scared",
+      "lookDir": -1
+     }
+    ],
+    "items": [
+     {
+      "type": "question",
+      "x": 700,
+      "y": 560,
+      "on": "seul"
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'abord, oublie la nourriture. Ce n'est pas la faim qui te tue en premier. Sans manger, un corps peut tenir environ trois semaines.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "neutral",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "fish",
+      "x": 640,
+      "y": 560,
+      "scale": 0.9,
+      "off": "sans"
+     },
+     {
+      "type": "cross",
+      "x": 640,
+      "y": 560,
+      "scale": 1.0,
+      "off": "sans"
+     },
+     {
+      "type": "calendar",
+      "x": 640,
+      "y": 600,
+      "scale": 1.2,
+      "text": "21",
+      "on": "trois"
+     }
+    ],
+    "titles": [
+     {
+      "text": "3 SEMAINES",
+      "on": "semaines",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ton vrai compte à rebours, c'est l'eau. Sans boire, sous la chaleur, tu tiens environ trois jours.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "sad",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "chaleur",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "bottle",
+      "x": 640,
+      "y": 600,
+      "scale": 1.2,
+      "on": "eau"
+     },
+     {
+      "type": "label",
+      "x": 690,
+      "y": 1000,
+      "text": "3 JOURS",
+      "scale": 0.7,
+      "on": "trois"
+     }
+    ],
+    "titles": [
+     {
+      "text": "L'EAU",
+      "on": "eau",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et la mer ne t'aide pas. L'eau salée te déshydrate encore plus vite. Tes reins utilisent plus d'eau pour évacuer le sel que tu n'en as bu.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "sad",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "déshydrate",
+        "face": "disgust"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "bigwave",
+      "x": 740,
+      "y": 1140,
+      "scale": 0.75
+     },
+     {
+      "type": "cross",
+      "x": 740,
+      "y": 1110,
+      "scale": 1.0,
+      "on": "salée"
+     },
+     {
+      "type": "drop",
+      "x": 600,
+      "y": 560,
+      "scale": 0.9,
+      "on": "reins"
+     },
+     {
+      "type": "down",
+      "x": 760,
+      "y": 560,
+      "scale": 0.6,
+      "on": "sel"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Donc étape une : trouver de l'eau douce. La pluie, que tu récupères dans des feuilles ou des coquillages. Et les noix de coco, si tu as de la chance.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "coco",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "cloudrain",
+      "x": 640,
+      "y": 560,
+      "scale": 1.1,
+      "on": "pluie"
+     },
+     {
+      "type": "coconut",
+      "x": 640,
+      "y": 960,
+      "scale": 0.9,
+      "on": "coco"
+     }
+    ],
+    "titles": [
+     {
+      "text": "1. L'EAU DOUCE",
+      "on": "une",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape deux : l'ombre. Le soleil et le froid de la nuit tuent bien avant la faim. Un abri simple, avant le premier soir.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "neutral",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "x": 620,
+      "y": 560,
+      "scale": 0.9,
+      "on": "soleil"
+     },
+     {
+      "type": "house",
+      "x": 640,
+      "y": 1020,
+      "scale": 1.2,
+      "on": "abri"
+     }
+    ],
+    "titles": [
+     {
+      "text": "2. L'ABRI",
+      "on": "deux",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape trois : le feu. Il fait bouillir l'eau, il éloigne les insectes, et il te garde le moral.",
+   "shot": {
+    "bg": "islandnight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "happy",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "fire",
+      "x": 680,
+      "y": 1230,
+      "scale": 1.4
+     },
+     {
+      "type": "bug",
+      "x": 860,
+      "y": 700,
+      "scale": 0.5,
+      "on": "insectes"
+     },
+     {
+      "type": "cross",
+      "x": 860,
+      "y": 700,
+      "scale": 0.6,
+      "on": "insectes"
+     },
+     {
+      "type": "heart",
+      "x": 640,
+      "y": 560,
+      "scale": 0.6,
+      "on": "moral"
+     }
+    ],
+    "titles": [
+     {
+      "text": "3. LE FEU",
+      "on": "trois",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape quatre, seulement : manger. Coquillages, crabes, poissons près du bord. Lentement, sans te blesser.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "happy",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "fish",
+      "x": 640,
+      "y": 600,
+      "scale": 1.1,
+      "on": "poissons"
+     },
+     {
+      "type": "coconut",
+      "x": 640,
+      "y": 920,
+      "scale": 0.7,
+      "on": "coquillages"
+     }
+    ],
+    "titles": [
+     {
+      "text": "4. MANGER",
+      "on": "quatre",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Parce que ton pire ennemi est minuscule. Une simple coupure qui s'infecte, sans médicaments, peut suffire.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "scared",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "bandage",
+      "x": 660,
+      "y": 600,
+      "scale": 1.2,
+      "on": "coupure"
+     },
+     {
+      "type": "bug",
+      "x": 800,
+      "y": 860,
+      "scale": 0.4,
+      "on": "infecte"
+     },
+     {
+      "type": "skull",
+      "x": 640,
+      "y": 960,
+      "scale": 0.6,
+      "on": "suffire"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et il y a un danger qu'on oublie : la solitude. Garder une routine devient une question de survie.",
+   "shot": {
+    "bg": "islandnight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "sad",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "bubble",
+      "x": 660,
+      "y": 620,
+      "text": "Allô ?",
+      "scale": 1.1,
+      "on": "solitude"
+     },
+     {
+      "type": "calendar",
+      "x": 660,
+      "y": 960,
+      "scale": 0.9,
+      "text": "?",
+      "on": "routine"
+     }
+    ],
+    "titles": [
+     {
+      "text": "LA SOLITUDE",
+      "on": "solitude",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Bon. Voilà la bonne nouvelle. C'est possible. En mille sept cent quatre, un marin écossais a été laissé seul sur une île du Pacifique.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "sailor",
+      "x": 360,
+      "face": "sad",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 660,
+      "y": 560,
+      "text": "1704",
+      "on": "mille"
+     }
+    ],
+    "titles": [
+     {
+      "text": "C'EST POSSIBLE",
+      "on": "possible",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Il a tenu plus de quatre ans, en chassant des chèvres. Son histoire aurait inspiré Robinson Crusoé.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "sailor",
+      "x": 360,
+      "face": "happy",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "calendar",
+      "x": 660,
+      "y": 560,
+      "scale": 1.2,
+      "text": "4",
+      "on": "quatre"
+     },
+     {
+      "type": "label",
+      "x": 660,
+      "y": 900,
+      "text": "ANS",
+      "scale": 0.7,
+      "on": "ans"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Pour les secours, trois feux en triangle, ou un grand SOS sur la plage.",
+   "shot": {
+    "bg": "islandnight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 250,
+      "face": "neutral",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "fire",
+      "x": 560,
+      "y": 1150,
+      "scale": 0.7,
+      "on": "feux"
+     },
+     {
+      "type": "fire",
+      "x": 760,
+      "y": 1150,
+      "scale": 0.7,
+      "on": "feux"
+     },
+     {
+      "type": "fire",
+      "x": 660,
+      "y": 960,
+      "scale": 0.7,
+      "on": "feux"
+     }
+    ],
+    "titles": [
+     {
+      "text": "S O S",
+      "on": "sos",
+      "y": 300,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Au fond, la survie tient en une règle. L'eau d'abord, la panique jamais.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "smug",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "bottle",
+      "x": 680,
+      "y": 600,
+      "scale": 1.2,
+      "on": "eau"
+     },
+     {
+      "type": "check",
+      "x": 680,
+      "y": 960,
+      "scale": 0.7,
+      "on": "jamais"
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Combien de temps tu survivrais seul sur une île déserte ?",
+  "tiktok": "Combien de temps tu survivrais seul sur une île déserte ? Ce n'est pas la faim qui te tue.",
+  "description": "L'eau, l'ombre, le feu, et seulement après la nourriture. Un marin a tenu plus de quatre ans. Tu tiendrais combien de jours ?",
+  "hashtags": [
+   "survie",
+   "iledeserte",
+   "etsi",
+   "aventure",
+   "lesavaistu"
+  ]
+ },
+ "music": "banque/Synthwave goose - Blade Runner 2049.mp3",
+ "youtube_music": "libre/tension-1.mp3"
+}

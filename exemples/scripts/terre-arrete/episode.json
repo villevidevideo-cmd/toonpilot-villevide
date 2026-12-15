@@ -1,0 +1,587 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Que se passerait-il si la Terre s'arrêtait de tourner ?",
+ "cta_last": "Tu savais que tu filais à plus de mille kilomètres-heure ? Envoie ça à l'ami qui ne tient pas en place.",
+ "cta_shot": {
+  "bg": "park",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 330,
+    "face": "shock",
+    "lookDir": 1,
+    "faces": [
+     {
+      "on": "envoie",
+      "face": "happy"
+     }
+    ]
+   },
+   {
+    "look": "friend",
+    "x": 780,
+    "face": "happy",
+    "flip": true,
+    "lookDir": 1,
+    "on": "ami",
+    "from": "right"
+   }
+  ],
+  "items": [
+   {
+    "type": "earth",
+    "x": 540,
+    "y": 380,
+    "scale": 1.0
+   },
+   {
+    "type": "label",
+    "x": 540,
+    "y": 610,
+    "text": "1 100 KM/H",
+    "scale": 0.6,
+    "on": "mille"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Que se passerait-il si la Terre s'arrêtait de tourner, d'un seul coup ?",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 800,
+      "scale": 2.6
+     }
+    ],
+    "titles": [
+     {
+      "text": "STOP",
+      "on": "arrêtait",
+      "y": 330,
+      "color": "#fff"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "D'abord, tu ne le sais pas, mais tu bouges déjà. À l'équateur, le sol file à près de mille sept cents kilomètres-heure. À Paris, environ mille cent.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "mille",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "earth",
+      "x": 740,
+      "y": 520,
+      "scale": 1.0
+     },
+     {
+      "type": "label",
+      "x": 720,
+      "y": 820,
+      "text": "1 700 KM/H",
+      "scale": 0.6,
+      "on": "mille",
+      "off": "paris"
+     },
+     {
+      "type": "label",
+      "x": 720,
+      "y": 820,
+      "text": "1 100 KM/H",
+      "scale": 0.6,
+      "on": "paris"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Tu ne sens rien, parce que tout bouge avec toi. L'air, les océans, les immeubles. Comme dans un avion en plein vol.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "happy",
+      "scale": 1.3
+     }
+    ],
+    "items": [
+     {
+      "type": "wind",
+      "x": 260,
+      "y": 520,
+      "scale": 0.7,
+      "on": "air"
+     },
+     {
+      "type": "bigwave",
+      "x": 820,
+      "y": 560,
+      "scale": 0.5,
+      "on": "océans"
+     }
+    ],
+    "titles": [
+     {
+      "text": "TU NE SENS RIEN",
+      "on": "rien",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Maintenant, la Terre freine net. Le sol s'arrête. Pas toi. Tu continues vers l'est, à la vitesse d'un avion de ligne.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 420,
+      "face": "shock",
+      "lookDir": 1,
+      "off": "continues"
+     },
+     {
+      "look": "hero",
+      "x": 760,
+      "face": "scared",
+      "y": 1150,
+      "scale": 1.0,
+      "lying": true,
+      "on": "continues"
+     }
+    ],
+    "items": [
+     {
+      "type": "wind",
+      "x": 330,
+      "y": 1000,
+      "scale": 0.9,
+      "on": "continues"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 520,
+      "text": "STOP",
+      "on": "freine",
+      "off": "continues"
+     }
+    ],
+    "titles": [
+     {
+      "text": "PAS TOI",
+      "on": "toi",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et pas seulement toi. Les voitures, les arbres, tout ce qui n'est pas ancré dans la roche est arraché et projeté.",
+   "shot": {
+    "bg": "city",
+    "items": [
+     {
+      "type": "car",
+      "x": 300,
+      "y": 700,
+      "scale": 1.2,
+      "rot": -20,
+      "on": "voitures"
+     },
+     {
+      "type": "house",
+      "x": 560,
+      "y": 1150,
+      "scale": 1.0,
+      "rot": 25,
+      "on": "arraché"
+     },
+     {
+      "type": "wind",
+      "x": 300,
+      "y": 1050,
+      "scale": 0.8,
+      "on": "projeté"
+     }
+    ]
+   }
+  },
+  {
+   "text": "L'air aussi continue sa course. Un vent plus rapide que tous les ouragans jamais mesurés balaie la surface.",
+   "shot": {
+    "bg": "scorch",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 300,
+      "face": "scared",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "wind",
+      "x": 680,
+      "y": 560,
+      "scale": 1.3
+     },
+     {
+      "type": "wind",
+      "x": 720,
+      "y": 960,
+      "scale": 1.0,
+      "on": "ouragans"
+     }
+    ],
+    "titles": [
+     {
+      "text": "LE VENT",
+      "on": "vent",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Puis les océans. Lancés à la même vitesse, ils quittent leur lit et déferlent sur les continents.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 190,
+      "face": "scared",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "bigwave",
+      "x": 760,
+      "y": 1020,
+      "scale": 1.45,
+      "on": "océans"
+     }
+    ],
+    "titles": [
+     {
+      "text": "LES OCÉANS",
+      "on": "océans",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Le seul endroit à peu près calme ? Les pôles. Là-bas, le sol ne tournait presque pas.",
+   "shot": {
+    "bg": "flash",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "pôles",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 760,
+      "y": 560,
+      "text": "0 KM/H",
+      "scale": 0.8,
+      "on": "pôles"
+     },
+     {
+      "type": "earth",
+      "x": 780,
+      "y": 900,
+      "scale": 1.0,
+      "on": "sol"
+     }
+    ],
+    "titles": [
+     {
+      "text": "LES PÔLES",
+      "on": "pôles",
+      "y": 250,
+      "color": "#3f8ae0"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et ensuite, le calendrier devient fou. Sans rotation, un jour dure une année entière. Six mois de soleil brûlant, puis six mois de nuit glacée.",
+   "shot": {
+    "bg": "scorch",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "scared",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "calendar",
+      "x": 740,
+      "y": 560,
+      "scale": 1.2,
+      "text": "365",
+      "on": "année"
+     },
+     {
+      "type": "sun",
+      "x": 740,
+      "y": 960,
+      "scale": 0.9,
+      "on": "soleil",
+      "off": "nuit"
+     },
+     {
+      "type": "snow",
+      "x": 740,
+      "y": 960,
+      "scale": 0.9,
+      "on": "nuit"
+     }
+    ],
+    "titles": [
+     {
+      "text": "1 JOUR = 1 AN",
+      "on": "année",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'après des simulations, les océans finiraient même par migrer vers les pôles. Il resterait un seul continent géant, tout autour de l'équateur.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 800,
+      "scale": 2.4
+     },
+     {
+      "type": "up",
+      "x": 540,
+      "y": 400,
+      "scale": 0.7,
+      "on": "pôles"
+     },
+     {
+      "type": "down",
+      "x": 540,
+      "y": 1200,
+      "scale": 0.7,
+      "on": "pôles"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 800,
+      "text": "1 CONTINENT",
+      "scale": 0.6,
+      "on": "seul"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Bon. Respire. Ça ne peut pas arriver. Rien dans l'espace ne peut freiner d'un coup une planète entière.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "scared",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "respire",
+        "face": "sad"
+       },
+       {
+        "on": "peut",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "earth",
+      "x": 780,
+      "y": 560,
+      "scale": 1.1
+     },
+     {
+      "type": "check",
+      "x": 780,
+      "y": 900,
+      "scale": 0.7,
+      "on": "peut"
+     }
+    ],
+    "titles": [
+     {
+      "text": "IMPOSSIBLE",
+      "on": "arriver",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mais voilà le détail. La Terre ralentit vraiment. À cause de la Lune, nos jours s'allongent d'environ deux millièmes de seconde par siècle.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "earth",
+      "x": 400,
+      "y": 860,
+      "scale": 1.6
+     },
+     {
+      "type": "moon",
+      "x": 840,
+      "y": 460,
+      "scale": 0.8,
+      "on": "lune"
+     },
+     {
+      "type": "clock",
+      "x": 820,
+      "y": 1000,
+      "scale": 0.9,
+      "on": "jours"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 1260,
+      "text": "+0,002 S",
+      "scale": 0.7,
+      "on": "deux"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Au temps des dinosaures, une journée durait à peu près vingt-trois heures et demie.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "shock",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "clock",
+      "x": 680,
+      "y": 560,
+      "scale": 1.2
+     },
+     {
+      "type": "label",
+      "x": 720,
+      "y": 960,
+      "text": "23 H 30",
+      "scale": 0.8,
+      "on": "vingt"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Tu manques de temps ? Patiente quelques millions d'années.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "smug",
+      "scale": 1.35
+     }
+    ],
+    "items": [
+     {
+      "type": "hourglass",
+      "x": 250,
+      "y": 480,
+      "scale": 0.8,
+      "on": "temps"
+     },
+     {
+      "type": "clock",
+      "x": 830,
+      "y": 480,
+      "scale": 0.8,
+      "on": "patiente"
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Que se passerait-il si la Terre s'arrêtait de tourner ?",
+  "tiktok": "Si la Terre s'arrêtait de tourner d'un coup, toi tu continuerais à 1 100 km/h.",
+  "description": "Le sol s'arrête, pas toi. Puis le vent, puis les océans. Et un jour qui dure un an. Tu savais que tu filais aussi vite ?",
+  "hashtags": [
+   "terre",
+   "espace",
+   "science",
+   "etsi",
+   "lesavaistu"
+  ]
+ },
+ "music": "banque/Synthwave goose - Blade Runner 2049.mp3",
+ "youtube_music": "libre/tension-2.mp3"
+}

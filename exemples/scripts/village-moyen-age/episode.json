@@ -1,0 +1,626 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Pourquoi tu ne tiendrais pas 24 heures dans un village du Moyen Âge",
+ "cta_last": "Alors toi, tu aurais tenu combien de jours ? Envoie ça à l'ami qui ne survivrait pas sans son café.",
+ "cta_shot": {
+  "bg": "village",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 330,
+    "face": "scared",
+    "lookDir": 1,
+    "faces": [
+     {
+      "on": "envoie",
+      "face": "happy"
+     }
+    ]
+   },
+   {
+    "look": "peasant",
+    "x": 780,
+    "face": "happy",
+    "flip": true,
+    "lookDir": 1
+   }
+  ],
+  "items": [
+   {
+    "type": "question",
+    "x": 550,
+    "y": 520,
+    "on": "combien"
+   },
+   {
+    "type": "coffee",
+    "x": 550,
+    "y": 520,
+    "scale": 0.9,
+    "on": "café"
+   },
+   {
+    "type": "cross",
+    "x": 550,
+    "y": 520,
+    "scale": 1.0,
+    "on": "café"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Pourquoi tu ne tiendrais pas vingt-quatre heures dans un village du Moyen Âge ?",
+   "shot": {
+    "bg": "village",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "scared",
+      "lookDir": 1
+     },
+     {
+      "look": "peasant",
+      "x": 790,
+      "face": "happy",
+      "flip": true,
+      "lookDir": 1,
+      "on": "village",
+      "from": "right"
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 360,
+      "y": 560,
+      "text": "24 H",
+      "on": "vingt"
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'abord, oublie les chevaliers. Environ neuf personnes sur dix sont des paysans. Et toi aussi.",
+   "shot": {
+    "bg": "village",
+    "cast": [
+     {
+      "look": "peasant",
+      "x": 190,
+      "face": "happy",
+      "lookDir": 1,
+      "scale": 1.1
+     },
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "neutral",
+      "faces": [
+       {
+        "on": "toi",
+        "face": "shock"
+       }
+      ]
+     },
+     {
+      "look": "peasantw",
+      "x": 890,
+      "face": "happy",
+      "flip": true,
+      "scale": 1.1
+     }
+    ],
+    "items": [
+     {
+      "type": "sabre",
+      "x": 540,
+      "y": 500,
+      "scale": 0.9,
+      "off": "environ"
+     },
+     {
+      "type": "cross",
+      "x": 540,
+      "y": 500,
+      "scale": 1.0,
+      "off": "environ"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 560,
+      "text": "9 / 10",
+      "scale": 0.9,
+      "on": "neuf"
+     }
+    ],
+    "titles": [
+     {
+      "text": "PAYSAN",
+      "on": "paysans",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Tu te réveilles à l'aube, dans une seule pièce au sol en terre battue. Le feu brûle au milieu, sans cheminée. La fumée te pique les yeux.",
+   "shot": {
+    "bg": "hut",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "sleep",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "pièce",
+        "face": "neutral"
+       },
+       {
+        "on": "fumée",
+        "face": "disgust"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "fire",
+      "x": 740,
+      "y": 1330,
+      "scale": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et tu n'es pas seul. L'hiver, dans beaucoup de maisons, les bêtes dorment sous le même toit. Ça tient chaud. Ça sent fort.",
+   "shot": {
+    "bg": "hut",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 300,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "bêtes",
+        "face": "shock"
+       },
+       {
+        "on": "sent",
+        "face": "disgust"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "pig",
+      "x": 780,
+      "y": 1310,
+      "scale": 1.3,
+      "on": "bêtes"
+     },
+     {
+      "type": "pig",
+      "x": 560,
+      "y": 1360,
+      "scale": 0.8,
+      "on": "toit"
+     },
+     {
+      "type": "snow",
+      "x": 860,
+      "y": 480,
+      "scale": 0.6,
+      "on": "hiver"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Au petit déjeuner, du pain noir et une bouillie de céréales et de légumes. Ce midi aussi. Et ce soir aussi.",
+   "shot": {
+    "bg": "hut",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 320,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "midi",
+        "face": "sad"
+       },
+       {
+        "on": "soir",
+        "face": "cry"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "bread",
+      "x": 640,
+      "y": 620,
+      "scale": 1.0,
+      "on": "pain"
+     },
+     {
+      "type": "bowl",
+      "x": 860,
+      "y": 900,
+      "scale": 1.0,
+      "on": "bouillie"
+     },
+     {
+      "type": "label",
+      "x": 720,
+      "y": 330,
+      "text": "x3",
+      "on": "soir"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Pas de pommes de terre, pas de tomates, pas de chocolat. Tout ça arrivera d'Amérique, des siècles plus tard.",
+   "shot": {
+    "bg": "village",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "sad",
+      "scale": 1.3
+     }
+    ],
+    "items": [
+     {
+      "type": "tomato",
+      "x": 250,
+      "y": 520,
+      "scale": 0.8,
+      "on": "tomates"
+     },
+     {
+      "type": "cross",
+      "x": 250,
+      "y": 520,
+      "scale": 0.9,
+      "on": "tomates"
+     },
+     {
+      "type": "chocolate",
+      "x": 830,
+      "y": 520,
+      "scale": 0.8,
+      "on": "chocolat"
+     },
+     {
+      "type": "cross",
+      "x": 830,
+      "y": 520,
+      "scale": 0.9,
+      "on": "chocolat"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ensuite, les champs, jusqu'au soir. Et une partie de ton travail ne t'appartient pas. Des journées sont dues au seigneur, et un dixième de la récolte part à l'Église.",
+   "shot": {
+    "bg": "field",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 250,
+      "face": "sad",
+      "lookDir": 1
+     },
+     {
+      "look": "lord",
+      "x": 600,
+      "face": "smug",
+      "flip": true,
+      "lookDir": 1,
+      "scale": 1.15,
+      "on": "seigneur",
+      "from": "right"
+     },
+     {
+      "look": "monk",
+      "x": 900,
+      "face": "happy",
+      "flip": true,
+      "lookDir": 1,
+      "scale": 1.1,
+      "on": "église",
+      "from": "right"
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 760,
+      "y": 560,
+      "text": "1 / 10",
+      "scale": 0.8,
+      "on": "dixième"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Tu tombes malade ? On te soigne avec des plantes, des prières, ou une saignée. On t'ouvre une veine pour faire sortir le mal.",
+   "shot": {
+    "bg": "hut",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 320,
+      "face": "sad",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "saignée",
+        "face": "scared"
+       }
+      ]
+     },
+     {
+      "look": "monk",
+      "x": 800,
+      "face": "neutral",
+      "flip": true,
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "drop",
+      "x": 560,
+      "y": 600,
+      "scale": 0.9,
+      "on": "saignée"
+     },
+     {
+      "type": "bandage",
+      "x": 560,
+      "y": 880,
+      "scale": 0.8,
+      "on": "veine"
+     }
+    ],
+    "titles": [
+     {
+      "text": "SAIGNÉE",
+      "on": "saignée",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Le vrai danger, c'est l'enfance. Selon les estimations, un enfant sur trois, parfois un sur deux, n'atteignait pas l'âge adulte.",
+   "shot": {
+    "bg": "village",
+    "cast": [
+     {
+      "look": "peasantw",
+      "x": 360,
+      "face": "sad",
+      "lookDir": 1
+     },
+     {
+      "look": "hero",
+      "x": 800,
+      "face": "sad",
+      "scale": 0.75,
+      "flip": true
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 600,
+      "y": 520,
+      "text": "1 / 3",
+      "scale": 0.9,
+      "on": "trois"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Bon. Voilà la surprise. Tu travaillais moins de jours qu'aujourd'hui. Entre les dimanches et les fêtes religieuses, selon les régions, près d'un jour sur trois était chômé.",
+   "shot": {
+    "bg": "village",
+    "cast": [
+     {
+      "look": "peasant",
+      "x": 250,
+      "face": "happy",
+      "lookDir": 1,
+      "armUp": true
+     },
+     {
+      "look": "hero",
+      "x": 600,
+      "face": "shock",
+      "faces": [
+       {
+        "on": "chômé",
+        "face": "happy"
+       }
+      ]
+     },
+     {
+      "look": "peasantw",
+      "x": 900,
+      "face": "happy",
+      "flip": true,
+      "armUp": true,
+      "scale": 1.1
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 600,
+      "y": 560,
+      "text": "1 / 3",
+      "scale": 0.8,
+      "on": "trois"
+     }
+    ],
+    "titles": [
+     {
+      "text": "JOUR DE FÊTE",
+      "on": "fêtes",
+      "y": 230
+     }
+    ]
+   }
+  },
+  {
+   "text": "Le soir, pas de lumière. Tout le monde se couche à la nuit tombée. Et d'après les textes de l'époque, on dormait souvent en deux fois.",
+   "shot": {
+    "bg": "hut",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "sleep",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "candle",
+      "x": 760,
+      "y": 1300,
+      "scale": 1.0
+     },
+     {
+      "type": "zzz",
+      "x": 620,
+      "y": 560,
+      "scale": 0.8
+     },
+     {
+      "type": "label",
+      "x": 780,
+      "y": 820,
+      "text": "x2",
+      "on": "deux"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mais une seule mauvaise récolte, et tout le village a faim jusqu'à l'été suivant.",
+   "shot": {
+    "bg": "field",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "scared",
+      "lookDir": 1
+     },
+     {
+      "look": "peasant",
+      "x": 780,
+      "face": "sad",
+      "flip": true,
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "wheat",
+      "x": 550,
+      "y": 620,
+      "scale": 1.0
+     },
+     {
+      "type": "cross",
+      "x": 550,
+      "y": 620,
+      "scale": 1.1,
+      "on": "mauvaise"
+     },
+     {
+      "type": "cloudrain",
+      "x": 550,
+      "y": 330,
+      "scale": 1.1,
+      "on": "récolte"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ici, ton pire ennemi n'est pas l'épée. C'est la météo.",
+   "shot": {
+    "bg": "field",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "scared",
+      "scale": 1.3
+     }
+    ],
+    "items": [
+     {
+      "type": "sabre",
+      "x": 250,
+      "y": 520,
+      "scale": 0.8,
+      "on": "épée"
+     },
+     {
+      "type": "cross",
+      "x": 250,
+      "y": 520,
+      "scale": 0.9,
+      "on": "épée"
+     },
+     {
+      "type": "cloudrain",
+      "x": 800,
+      "y": 480,
+      "scale": 1.2,
+      "on": "météo"
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Pourquoi tu ne tiendrais pas 24 heures dans un village du Moyen Âge",
+  "tiktok": "Pourquoi tu ne tiendrais pas 24 heures au Moyen Âge. Tu aurais tenu combien de jours ?",
+  "description": "La fumée, les bêtes dans la maison, la même bouillie matin, midi et soir. Et une vraie surprise. Tu aurais tenu combien de jours ?",
+  "hashtags": [
+   "moyenage",
+   "histoire",
+   "lesavaistu",
+   "culture",
+   "medieval"
+  ]
+ },
+ "music": "banque/Flawed Mangoes - Dramamine (Visualizer).mp3",
+ "youtube_music": "libre/curieux-2.mp3"
+}

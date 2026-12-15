@@ -1,0 +1,581 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Que se passe-t-il dans ta tête quand on te ghoste ?",
+ "cta_last": "On t'a déjà ghosté, toi ? Envoie cette vidéo à l'ami qui attend encore une réponse.",
+ "cta_shot": {
+  "bg": "park",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 360,
+    "face": "happy",
+    "lookDir": 1
+   },
+   {
+    "look": "friend",
+    "x": 760,
+    "face": "sad",
+    "flip": true,
+    "lookDir": 1,
+    "on": "ami",
+    "from": "right",
+    "faces": [
+     {
+      "on": "réponse",
+      "face": "happy"
+     }
+    ]
+   }
+  ],
+  "items": [
+   {
+    "type": "phone",
+    "x": 560,
+    "y": 560,
+    "scale": 1.3,
+    "on": "envoie"
+   },
+   {
+    "type": "heart",
+    "x": 560,
+    "y": 300,
+    "scale": 0.8,
+    "on": "réponse"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Que se passe-t-il dans ta tête quand quelqu'un te ghoste ?",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 420,
+      "face": "sad",
+      "scale": 1.35,
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 820,
+      "y": 760,
+      "scale": 1.5
+     },
+     {
+      "type": "ghost",
+      "x": 820,
+      "y": 380,
+      "scale": 1.0,
+      "on": "ghoste"
+     }
+    ],
+    "titles": [
+     {
+      "text": "GHOSTÉ",
+      "on": "ghoste",
+      "y": 230,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'abord, ton cerveau ne croit pas à un rejet. Il croit à une énigme. Et une énigme, il veut la résoudre.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "neutral",
+      "faces": [
+       {
+        "on": "énigme",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "brain",
+      "x": 540,
+      "y": 560,
+      "scale": 1.5
+     },
+     {
+      "type": "question",
+      "x": 820,
+      "y": 480,
+      "scale": 0.8,
+      "on": "énigme"
+     },
+     {
+      "type": "question",
+      "x": 260,
+      "y": 480,
+      "scale": 0.8,
+      "on": "énigme#2"
+     }
+    ],
+    "titles": [
+     {
+      "text": "UNE ÉNIGME",
+      "on": "énigme",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Alors tu relis vos derniers messages. Tu cherches la phrase de trop. Tu vérifies ton téléphone dix fois par heure.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "sad",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "vérifies",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 800,
+      "y": 760,
+      "scale": 1.7,
+      "text": "..."
+     },
+     {
+      "type": "eye",
+      "x": 800,
+      "y": 380,
+      "scale": 0.7,
+      "on": "cherches",
+      "off": "vérifies"
+     },
+     {
+      "type": "label",
+      "x": 340,
+      "y": 580,
+      "text": "x10",
+      "on": "dix"
+     }
+    ]
+   }
+  },
+  {
+   "text": "C'est normal. Ton cerveau retient beaucoup mieux ce qui n'est pas terminé. Une histoire sans fin tourne en boucle.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "sad",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "boucle",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "brain",
+      "x": 300,
+      "y": 540,
+      "scale": 1.1,
+      "on": "cerveau"
+     },
+     {
+      "type": "hourglass",
+      "x": 800,
+      "y": 540,
+      "scale": 1.0,
+      "on": "terminé"
+     }
+    ],
+    "titles": [
+     {
+      "text": "EN BOUCLE",
+      "on": "boucle",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et puis ça fait mal, pour de vrai. Des chercheurs ont observé que le rejet active dans le cerveau des zones liées à la douleur physique.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "cry",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "brokenheart",
+      "x": 800,
+      "y": 560,
+      "scale": 1.2
+     },
+     {
+      "type": "brain",
+      "x": 800,
+      "y": 920,
+      "scale": 1.1,
+      "on": "cerveau"
+     },
+     {
+      "type": "bolt",
+      "x": 930,
+      "y": 800,
+      "scale": 0.6,
+      "on": "douleur"
+     }
+    ],
+    "titles": [
+     {
+      "text": "VRAIE DOULEUR",
+      "on": "douleur",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Le pire, c'est le silence. Un non, tu peux l'encaisser. Un silence, tu le remplis toi-même. Et tu le remplis toujours contre toi.",
+   "shot": {
+    "bg": "citynight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 250,
+      "face": "sad",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "contre",
+        "face": "cry"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "bubble",
+      "x": 740,
+      "y": 480,
+      "text": "Non.",
+      "scale": 1.2,
+      "on": "non",
+      "off": "silence#2"
+     },
+     {
+      "type": "bubble",
+      "x": 740,
+      "y": 480,
+      "text": "...",
+      "scale": 1.3,
+      "on": "silence#2"
+     },
+     {
+      "type": "bubble",
+      "x": 710,
+      "y": 800,
+      "text": "C'est ma faute ?",
+      "scale": 0.9,
+      "on": "remplis"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Pourtant, la plupart du temps, ça ne parle pas de toi. Ceux qui ghostent disent souvent la même chose : ils voulaient éviter une conversation gênante.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "passerby",
+      "x": 540,
+      "face": "neutral",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "éviter",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 830,
+      "y": 700,
+      "scale": 1.3,
+      "on": "ghostent"
+     },
+     {
+      "type": "bubble",
+      "x": 330,
+      "y": 480,
+      "text": "Trop gênant",
+      "on": "éviter"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Alors voilà quoi faire. Étape une : un seul message, calme, sans reproche. Tu dis que tu préfères une réponse claire, même négative.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 320,
+      "face": "neutral",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 790,
+      "y": 860,
+      "scale": 1.6,
+      "text": "1",
+      "on": "message"
+     },
+     {
+      "type": "check",
+      "x": 790,
+      "y": 470,
+      "scale": 0.8,
+      "on": "claire"
+     }
+    ],
+    "titles": [
+     {
+      "text": "1. UN MESSAGE",
+      "on": "une",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape deux : tu te fixes une date. Trois jours, une semaine. Passé ce délai, tu arrêtes d'attendre.",
+   "shot": {
+    "bg": "cafe",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "arrêtes",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "calendar",
+      "x": 780,
+      "y": 620,
+      "scale": 1.5,
+      "text": "3",
+      "on": "date",
+      "off": "semaine"
+     },
+     {
+      "type": "calendar",
+      "x": 780,
+      "y": 620,
+      "scale": 1.5,
+      "text": "7",
+      "on": "semaine"
+     },
+     {
+      "type": "check",
+      "x": 780,
+      "y": 1040,
+      "scale": 0.7,
+      "on": "arrêtes"
+     }
+    ],
+    "titles": [
+     {
+      "text": "2. UNE DATE",
+      "on": "deux",
+      "y": 230
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape trois : tu ranges la conversation. Pas pour punir. Pour arrêter de vérifier.",
+   "shot": {
+    "bg": "cafe",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "arrêter",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 780,
+      "y": 700,
+      "scale": 1.5,
+      "off": "punir"
+     },
+     {
+      "type": "coffee",
+      "x": 780,
+      "y": 760,
+      "scale": 1.3,
+      "on": "punir"
+     }
+    ],
+    "titles": [
+     {
+      "text": "3. TU RANGES",
+      "on": "trois",
+      "y": 230
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dernière chose, la plus dure à entendre. Tu n'auras peut-être jamais d'explication. Et tu n'en as pas besoin pour avancer.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "sad",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "avancer",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "question",
+      "x": 300,
+      "y": 520,
+      "on": "explication",
+      "off": "besoin"
+     },
+     {
+      "type": "cross",
+      "x": 300,
+      "y": 520,
+      "on": "jamais",
+      "off": "besoin"
+     },
+     {
+      "type": "check",
+      "x": 800,
+      "y": 520,
+      "scale": 0.9,
+      "on": "avancer"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Parce que le silence est déjà une réponse. Elle dit juste ce que la personne n'a pas osé écrire.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 400,
+      "face": "happy",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "x": 860,
+      "y": 330,
+      "scale": 0.8
+     },
+     {
+      "type": "phone",
+      "x": 780,
+      "y": 760,
+      "scale": 1.4,
+      "on": "réponse"
+     },
+     {
+      "type": "bubble",
+      "x": 740,
+      "y": 430,
+      "text": "...",
+      "scale": 1.2,
+      "on": "écrire"
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Que se passe-t-il dans ta tête quand on te ghoste ?",
+  "tiktok": "Ce qui se passe dans ta tête quand on te ghoste. On t'a déjà fait le coup ?",
+  "description": "Le silence fait plus mal qu'un non, et ce n'est pas dans ta tête. Voilà pourquoi, et quoi faire. On t'a déjà ghosté ?",
+  "hashtags": [
+   "ghosting",
+   "relation",
+   "psychologie",
+   "amour",
+   "rupture"
+  ]
+ },
+ "music": "banque/VØJ x Narvent Memory Reboot (Slowed).mp3",
+ "youtube_music": "libre/tendre-2.mp3"
+}

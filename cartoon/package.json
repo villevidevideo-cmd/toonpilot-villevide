@@ -1,0 +1,23 @@
+{
+  "name": "story-engine-cartoon",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "remotion": "4.0.522",
+    "@remotion/bundler": "4.0.522",
+    "@remotion/renderer": "4.0.522",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.170.0",
+    "@react-three/fiber": "9.8.1",
+    "@remotion/three": "4.0.522"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/react": "^19.0.0",
+    "@types/three": "^0.170.0"
+  }
+}

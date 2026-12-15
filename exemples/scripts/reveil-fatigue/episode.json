@@ -1,0 +1,591 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Pourquoi tu te réveilles fatigué même après 8 heures de sommeil ?",
+ "cta_last": "Tu te lèves à quelle heure, toi ? Envoie ça à l'ami qui dit toujours qu'il est fatigué.",
+ "cta_shot": {
+  "bg": "cafe",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 330,
+    "face": "happy",
+    "lookDir": 1
+   },
+   {
+    "look": "friend",
+    "x": 780,
+    "face": "sleep",
+    "flip": true,
+    "on": "ami",
+    "from": "right"
+   }
+  ],
+  "items": [
+   {
+    "type": "clock",
+    "x": 540,
+    "y": 520,
+    "scale": 1.0,
+    "on": "heure"
+   },
+   {
+    "type": "coffee",
+    "x": 560,
+    "y": 1150,
+    "scale": 0.9,
+    "on": "fatigué"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Pourquoi tu te réveilles fatigué, même après huit heures de sommeil ?",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 420,
+      "face": "sleep",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "fatigué",
+        "face": "sad"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "clock",
+      "x": 800,
+      "y": 760,
+      "scale": 1.2,
+      "anim": "shake"
+     },
+     {
+      "type": "label",
+      "x": 800,
+      "y": 1040,
+      "text": "8 H",
+      "scale": 0.8,
+      "on": "huit"
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'abord, le problème n'est peut-être pas combien tu dors. C'est à quel moment tu te réveilles.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "sad",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "moment",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 780,
+      "y": 760,
+      "text": "8 H",
+      "scale": 0.8,
+      "off": "moment"
+     },
+     {
+      "type": "cross",
+      "x": 780,
+      "y": 760,
+      "scale": 0.9,
+      "on": "combien",
+      "off": "moment"
+     },
+     {
+      "type": "clock",
+      "x": 780,
+      "y": 760,
+      "scale": 1.3,
+      "on": "moment"
+     }
+    ],
+    "titles": [
+     {
+      "text": "QUAND ?",
+      "on": "moment",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ton sommeil avance par cycles d'environ quatre-vingt-dix minutes. Sommeil léger, sommeil profond, puis les rêves. Et ça recommence.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "sleep",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 760,
+      "y": 480,
+      "text": "90 MIN",
+      "scale": 0.8,
+      "on": "quatre"
+     },
+     {
+      "type": "zzz",
+      "x": 700,
+      "y": 800,
+      "scale": 0.6,
+      "on": "léger"
+     },
+     {
+      "type": "zzz",
+      "x": 800,
+      "y": 860,
+      "scale": 1.0,
+      "on": "profond"
+     },
+     {
+      "type": "brain",
+      "x": 800,
+      "y": 1130,
+      "scale": 0.8,
+      "on": "rêves"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Si ton réveil sonne en plein sommeil profond, ton cerveau démarre à moitié. Les chercheurs appellent ça l'inertie du sommeil. Ça peut durer plus d'une demi-heure.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "sad",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "clock",
+      "x": 780,
+      "y": 480,
+      "scale": 1.0,
+      "anim": "shake"
+     },
+     {
+      "type": "brain",
+      "x": 780,
+      "y": 820,
+      "scale": 1.1,
+      "on": "cerveau"
+     },
+     {
+      "type": "battery",
+      "x": 780,
+      "y": 1100,
+      "scale": 0.8,
+      "on": "moitié"
+     }
+    ],
+    "titles": [
+     {
+      "text": "INERTIE",
+      "on": "inertie",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Deuxième coupable : tes horaires. Couché à minuit la semaine, à trois heures le week-end. Ton horloge interne vit un décalage horaire chaque lundi, sans avoir pris l'avion.",
+   "shot": {
+    "bg": "citynight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "happy",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "horloge",
+        "face": "neutral"
+       },
+       {
+        "on": "lundi",
+        "face": "sad"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 780,
+      "y": 480,
+      "text": "0:00",
+      "scale": 0.9,
+      "on": "minuit",
+      "off": "trois"
+     },
+     {
+      "type": "label",
+      "x": 780,
+      "y": 480,
+      "text": "3:00",
+      "scale": 0.9,
+      "on": "trois"
+     },
+     {
+      "type": "calendar",
+      "x": 780,
+      "y": 860,
+      "scale": 1.0,
+      "text": "LUN",
+      "on": "lundi"
+     }
+    ],
+    "titles": [
+     {
+      "text": "TES HORAIRES",
+      "on": "horaires",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Troisième coupable : le café. Cinq à six heures après ta tasse, la moitié de la caféine circule encore dans ton sang.",
+   "shot": {
+    "bg": "cafe",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "happy",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "moitié",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "coffee",
+      "x": 760,
+      "y": 620,
+      "scale": 1.4
+     },
+     {
+      "type": "label",
+      "x": 760,
+      "y": 950,
+      "text": "+6 H",
+      "scale": 0.8,
+      "on": "six"
+     },
+     {
+      "type": "label",
+      "x": 760,
+      "y": 1150,
+      "text": "50 %",
+      "scale": 0.7,
+      "on": "moitié"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et l'alcool ? Il t'endort plus vite, c'est vrai. Mais il hache ton sommeil en deuxième partie de nuit.",
+   "shot": {
+    "bg": "citynight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "happy",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "endort",
+        "face": "sleep"
+       },
+       {
+        "on": "hache",
+        "face": "sad"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "beer",
+      "x": 780,
+      "y": 600,
+      "scale": 1.2
+     },
+     {
+      "type": "zzz",
+      "x": 780,
+      "y": 930,
+      "scale": 0.8,
+      "on": "endort",
+      "off": "hache"
+     },
+     {
+      "type": "bolt",
+      "x": 780,
+      "y": 930,
+      "scale": 0.9,
+      "on": "hache"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Alors voilà quoi faire. Étape une : lève-toi à la même heure tous les jours. Même le dimanche. C'est la règle la plus efficace.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "efficace",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "clock",
+      "x": 780,
+      "y": 620,
+      "scale": 1.3,
+      "on": "heure"
+     },
+     {
+      "type": "calendar",
+      "x": 780,
+      "y": 980,
+      "scale": 0.9,
+      "text": "DIM",
+      "on": "dimanche"
+     }
+    ],
+    "titles": [
+     {
+      "text": "1. MÊME HEURE",
+      "on": "une",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape deux : de la lumière du jour dès le matin. C'est elle qui remet ton horloge à l'heure.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "happy",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "x": 790,
+      "y": 560,
+      "scale": 1.3,
+      "on": "lumière"
+     },
+     {
+      "type": "clock",
+      "x": 790,
+      "y": 980,
+      "scale": 0.8,
+      "on": "horloge"
+     },
+     {
+      "type": "check",
+      "x": 930,
+      "y": 1090,
+      "scale": 0.4,
+      "on": "heure"
+     }
+    ],
+    "titles": [
+     {
+      "text": "2. LA LUMIÈRE",
+      "on": "deux",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape trois : ton dernier café en début d'après-midi. Et les écrans loin du lit.",
+   "shot": {
+    "bg": "kitchen",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "neutral",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "coffee",
+      "x": 620,
+      "y": 560,
+      "scale": 1.0,
+      "on": "café"
+     },
+     {
+      "type": "phone",
+      "x": 880,
+      "y": 580,
+      "scale": 0.9,
+      "on": "écrans"
+     },
+     {
+      "type": "cross",
+      "x": 880,
+      "y": 580,
+      "scale": 0.9,
+      "on": "loin"
+     }
+    ],
+    "titles": [
+     {
+      "text": "3. LE CAFÉ",
+      "on": "trois",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dernière chose. Si tu ronfles fort et que tu es épuisé tous les jours, parles-en à un médecin. Ça peut être de l'apnée du sommeil, et ça se soigne.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 340,
+      "face": "sleep",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "épuisé",
+        "face": "sad"
+       },
+       {
+        "on": "soigne",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "zzz",
+      "x": 720,
+      "y": 600,
+      "scale": 1.3,
+      "on": "ronfles"
+     },
+     {
+      "type": "check",
+      "x": 800,
+      "y": 1000,
+      "scale": 0.8,
+      "on": "soigne"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Huit heures, ce n'est pas un chiffre magique. Ce qui compte, c'est la régularité.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "happy",
+      "scale": 1.35
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 260,
+      "y": 480,
+      "text": "8 H",
+      "scale": 0.8,
+      "on": "huit"
+     },
+     {
+      "type": "clock",
+      "x": 820,
+      "y": 480,
+      "scale": 1.0,
+      "on": "régularité"
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Pourquoi tu te réveilles fatigué même après 8 heures de sommeil ?",
+  "tiktok": "Pourquoi tu te réveilles fatigué même après 8 heures. Tu te lèves à quelle heure, toi ?",
+  "description": "Ce n'est pas combien tu dors, c'est quand tu te réveilles. Trois réglages simples à garder. Tu te lèves à quelle heure, toi ?",
+  "hashtags": [
+   "sommeil",
+   "fatigue",
+   "sante",
+   "habitudes",
+   "cerveau"
+  ]
+ },
+ "music": "banque/Caleb Arredondo - Echo Sax End.mp3",
+ "youtube_music": "libre/elan-2.mp3"
+}

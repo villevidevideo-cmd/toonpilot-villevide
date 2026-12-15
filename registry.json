@@ -1,0 +1,14 @@
+{
+ "episodes": {
+  "le-telephone-sonne-dans-l-immeuble": {
+   "state": "rendered",
+   "posted": {},
+   "series": "villevide",
+   "part": 1,
+   "title": "Le téléphone sonne dans l'immeuble vide",
+   "updated": "2026-12-15",
+   "seconds": 59.6,
+   "video": "episodes\\le-telephone-sonne-dans-l-immeuble\\out\\le-telephone-sonne-dans-l-immeuble.mp4"
+  }
+ }
+}

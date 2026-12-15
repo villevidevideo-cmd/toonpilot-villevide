@@ -1,0 +1,603 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Que se passerait-il si la Lune disparaissait cette nuit ?",
+ "cta_last": "Tu avais déjà remarqué qu'elle s'éloignait ? Envoie ça à la personne avec qui tu regardes la Lune.",
+ "cta_shot": {
+  "bg": "islandnight",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 330,
+    "face": "happy",
+    "lookDir": 1
+   },
+   {
+    "look": "ex",
+    "x": 720,
+    "face": "happy",
+    "flip": true,
+    "lookDir": 1,
+    "on": "personne",
+    "from": "right"
+   }
+  ],
+  "items": [
+   {
+    "type": "moon",
+    "x": 520,
+    "y": 400,
+    "scale": 1.3
+   },
+   {
+    "type": "heart",
+    "x": 520,
+    "y": 660,
+    "scale": 0.5,
+    "on": "regardes"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Que se passerait-il si la Lune disparaissait cette nuit ?",
+   "shot": {
+    "bg": "citynight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 400,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "disparaissait",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "moon",
+      "x": 780,
+      "y": 400,
+      "scale": 1.4,
+      "off": "disparaissait"
+     },
+     {
+      "type": "question",
+      "x": 780,
+      "y": 400,
+      "on": "disparaissait"
+     }
+    ]
+   }
+  },
+  {
+   "text": "D'abord, presque rien. Pas d'explosion, pas de séisme géant. Juste une nuit beaucoup plus noire que d'habitude.",
+   "shot": {
+    "bg": "citynight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "neutral",
+      "scale": 1.3,
+      "faces": [
+       {
+        "on": "noire",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "boom",
+      "x": 270,
+      "y": 520,
+      "scale": 0.6,
+      "on": "explosion",
+      "off": "juste"
+     },
+     {
+      "type": "cross",
+      "x": 270,
+      "y": 520,
+      "scale": 0.9,
+      "on": "explosion",
+      "off": "juste"
+     }
+    ],
+    "titles": [
+     {
+      "text": "PRESQUE RIEN",
+      "on": "rien",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Sans elle, il ne reste que les étoiles. Les animaux qui chassent ou se repèrent à sa lumière sont perdus dès le premier soir.",
+   "shot": {
+    "bg": "islandnight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "perdus",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "moon",
+      "x": 720,
+      "y": 440,
+      "scale": 1.2,
+      "off": "reste"
+     },
+     {
+      "type": "cross",
+      "x": 720,
+      "y": 440,
+      "scale": 1.2,
+      "off": "reste"
+     },
+     {
+      "type": "question",
+      "x": 720,
+      "y": 440,
+      "on": "perdus"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Le lendemain, tu regardes la mer. Les marées n'ont pas disparu, mais elles ont fondu. Il n'en reste qu'un tiers environ.",
+   "shot": {
+    "bg": "island",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 330,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "fondu",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "bigwave",
+      "x": 640,
+      "y": 1130,
+      "scale": 1.0,
+      "off": "fondu"
+     },
+     {
+      "type": "bigwave",
+      "x": 660,
+      "y": 1210,
+      "scale": 0.4,
+      "on": "fondu"
+     },
+     {
+      "type": "label",
+      "x": 640,
+      "y": 560,
+      "text": "1/3",
+      "on": "tiers"
+     }
+    ],
+    "titles": [
+     {
+      "text": "LES MARÉES",
+      "on": "marées",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Parce que les marées viennent de deux astres. La Lune fait le gros du travail. Le Soleil, lui, continue le sien.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 900,
+      "scale": 1.4
+     },
+     {
+      "type": "moon",
+      "x": 250,
+      "y": 480,
+      "scale": 0.9,
+      "on": "lune"
+     },
+     {
+      "type": "sun",
+      "x": 830,
+      "y": 480,
+      "scale": 0.8,
+      "on": "soleil"
+     },
+     {
+      "type": "label",
+      "x": 250,
+      "y": 720,
+      "text": "2/3",
+      "scale": 0.7,
+      "on": "gros"
+     },
+     {
+      "type": "label",
+      "x": 830,
+      "y": 740,
+      "text": "1/3",
+      "scale": 0.7,
+      "on": "sien"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Pour l'océan, c'est un choc. Des coraux et beaucoup d'animaux marins règlent leur reproduction sur les phases de la Lune. Leur horloge vient de s'arrêter.",
+   "shot": {
+    "bg": "islandnight",
+    "items": [
+     {
+      "type": "fish",
+      "x": 300,
+      "y": 1285,
+      "scale": 1.0,
+      "on": "animaux"
+     },
+     {
+      "type": "fish",
+      "x": 640,
+      "y": 1300,
+      "scale": 0.7,
+      "on": "animaux"
+     },
+     {
+      "type": "moon",
+      "x": 540,
+      "y": 440,
+      "scale": 1.1,
+      "off": "horloge"
+     },
+     {
+      "type": "clock",
+      "x": 540,
+      "y": 440,
+      "scale": 1.2,
+      "on": "horloge"
+     },
+     {
+      "type": "cross",
+      "x": 540,
+      "y": 440,
+      "scale": 1.0,
+      "on": "arrêter"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Plus d'éclipses non plus. Ni de Soleil, ni de Lune.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "sun",
+      "x": 540,
+      "y": 640,
+      "scale": 1.6
+     },
+     {
+      "type": "moon",
+      "x": 540,
+      "y": 640,
+      "scale": 1.3,
+      "on": "éclipses",
+      "off": "ni"
+     },
+     {
+      "type": "cross",
+      "x": 540,
+      "y": 640,
+      "scale": 1.6,
+      "on": "ni#2"
+     }
+    ],
+    "titles": [
+     {
+      "text": "ZÉRO ÉCLIPSE",
+      "on": "éclipses",
+      "y": 250,
+      "color": "#fff"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Mais le vrai problème arrive lentement. La Lune sert de stabilisateur. C'est elle qui maintient l'inclinaison de la Terre presque fixe.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 860,
+      "scale": 1.8,
+      "rot": 23
+     },
+     {
+      "type": "moon",
+      "x": 860,
+      "y": 440,
+      "scale": 0.8,
+      "on": "lune"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 1230,
+      "text": "23°",
+      "on": "inclinaison"
+     }
+    ],
+    "titles": [
+     {
+      "text": "STABILISATEUR",
+      "on": "stabilisateur",
+      "y": 250,
+      "color": "#fff"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Sans elle, d'après les calculs des astronomes, l'axe de la Terre pourrait se mettre à basculer, sur des millions d'années.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 820,
+      "scale": 1.8,
+      "rot": 23,
+      "off": "basculer"
+     },
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 820,
+      "scale": 1.8,
+      "rot": 75,
+      "on": "basculer",
+      "anim": "shake"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 1230,
+      "text": "MILLIONS D'ANNÉES",
+      "scale": 0.55,
+      "on": "millions"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Et l'inclinaison, c'est ce qui fait les saisons. Des étés brûlants, des hivers interminables, des glaces qui changent de place.",
+   "shot": {
+    "bg": "scorch",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "scared",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "x": 800,
+      "y": 560,
+      "scale": 1.0,
+      "on": "étés"
+     },
+     {
+      "type": "snow",
+      "x": 800,
+      "y": 900,
+      "scale": 1.0,
+      "on": "hivers"
+     }
+    ],
+    "titles": [
+     {
+      "text": "LES SAISONS",
+      "on": "saisons",
+      "y": 250,
+      "color": "#fff"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Bon. Respire. La Lune ne peut pas disparaître d'un coup. Rien dans l'univers ne fait ça.",
+   "shot": {
+    "bg": "citynight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 400,
+      "face": "scared",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "respire",
+        "face": "sad"
+       },
+       {
+        "on": "peut",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "moon",
+      "x": 780,
+      "y": 400,
+      "scale": 1.4
+     },
+     {
+      "type": "check",
+      "x": 780,
+      "y": 720,
+      "scale": 0.7,
+      "on": "peut"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mais voilà le détail qui dérange. Elle s'en va quand même. Elle s'éloigne de nous de presque quatre centimètres par an.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 1150,
+      "scale": 1.5
+     },
+     {
+      "type": "moon",
+      "x": 540,
+      "y": 620,
+      "scale": 0.9,
+      "off": "éloigne"
+     },
+     {
+      "type": "moon",
+      "x": 540,
+      "y": 430,
+      "scale": 0.75,
+      "on": "éloigne"
+     },
+     {
+      "type": "up",
+      "x": 820,
+      "y": 620,
+      "scale": 0.6,
+      "on": "éloigne"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 820,
+      "text": "4 CM / AN",
+      "scale": 0.7,
+      "on": "quatre"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "À peu près la vitesse à laquelle poussent tes ongles.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 400,
+      "face": "shock",
+      "lookDir": 1,
+      "armUp": true
+     }
+    ],
+    "items": [
+     {
+      "type": "label",
+      "x": 760,
+      "y": 700,
+      "text": "4 CM",
+      "scale": 0.9,
+      "on": "ongles"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Alors ce soir, lève la tête. Elle ne sera plus jamais aussi près.",
+   "shot": {
+    "bg": "islandnight",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "jamais",
+        "face": "sad"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "moon",
+      "x": 700,
+      "y": 420,
+      "scale": 1.5
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Que se passerait-il si la Lune disparaissait cette nuit ?",
+  "tiktok": "Si la Lune disparaissait cette nuit, le vrai problème arriverait bien plus tard.",
+  "description": "Des marées trois fois plus petites, des nuits noires, et une Terre qui perd l'équilibre. Le pire : elle s'en va déjà. Tu le savais ?",
+  "hashtags": [
+   "lune",
+   "espace",
+   "science",
+   "astronomie",
+   "etsi"
+  ]
+ },
+ "music": "banque/Synthwave goose - Blade Runner 2049.mp3",
+ "youtube_music": "libre/tension-2.mp3"
+}

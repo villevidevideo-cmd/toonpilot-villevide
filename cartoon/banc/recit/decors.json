@@ -1,0 +1,10 @@
+{"plans":[
+ {"dur":2,"lieu":"rue-nuit","hud":{"jour":"JOUR 3","heure":"23:10","lieu":"Grand-Rue"},"part":"PARTIE 2","persos":[{"look":"policier","u":0.4,"d":0.05,"vue":"face","expr":"peur"},{"look":"fille","u":0.62,"d":0.08,"vue":"dos"}],"foule":8,"texte":"La nuit, *ils* voient |!mieux!."},
+ {"dur":2,"lieu":"magasin","hud":{"jour":"JOUR 3","heure":"9:12","lieu":"Super U"},"part":"PARTIE 2","persos":[{"look":"garcon","u":0.5,"d":0.05,"vue":"dos","pose":"marche"},{"look":"zombie4","u":0.45,"d":0.5,"pose":"marche"}],"texte":"Allée 4.|Personne."},
+ {"dur":2,"lieu":"maison","persos":[{"look":"vieux","x":330,"y":1500,"s":1.1,"pose":"assis","expr":"triste"},{"look":"enfant","u":0.75,"d":0.2,"vue":"face","expr":"surpris"}],"texte":"Papi n'a pas|bougé *depuis lundi*."},
+ {"dur":2,"lieu":"foret","persos":[{"look":"soldat","u":0.5,"d":0.08,"vue":"face","pose":"debout","expr":"colere"},{"chien":true,"u":0.66,"d":0.1,"vue":"gauche"}],"texte":"Le soldat|te fait signe."},
+ {"dur":2,"lieu":"toit","amb":"nuit","persos":[{"look":"medecin","u":0.4,"d":0.12,"vue":"dos"},{"look":"femme","u":0.6,"d":0.14,"vue":"dos"}],"texte":"Du toit, on voit|*toute la ville*."},
+ {"dur":2,"lieu":"foret","amb":"nuit","persos":[{"look":"homme","u":0.5,"d":0.06,"vue":"face","pose":"court","expr":"peur"}],"foule":10,"texte":"!Cours.!"},
+ {"dur":2,"insert":"note:Ne sors pas/la nuit","texte":""},
+ {"dur":2,"insert":"radio","texte":""}
+]}

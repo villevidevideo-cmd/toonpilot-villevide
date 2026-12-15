@@ -1,0 +1,656 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Comment récupérer ton ex juste après la rupture",
+ "cta_last": "Enregistre cette vidéo pour le jour où tu craques. Et envoie-la à l'ami qui en a besoin.",
+ "cta_shot": {
+  "bg": "city",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 360,
+    "face": "happy",
+    "lookDir": 1
+   },
+   {
+    "look": "friend",
+    "x": 760,
+    "face": "sad",
+    "flip": true,
+    "lookDir": 1,
+    "faces": [
+     {
+      "on": "ami",
+      "face": "happy"
+     }
+    ]
+   }
+  ],
+  "items": [
+   {
+    "type": "phone",
+    "x": 560,
+    "y": 560,
+    "scale": 1.3,
+    "on": "envoie"
+   },
+   {
+    "type": "heart",
+    "x": 560,
+    "y": 300,
+    "scale": 0.9,
+    "on": "ami"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "text": "Comment récupérer ton ex juste après la rupture ?",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "cry",
+      "scale": 1.35
+     }
+    ],
+    "items": [
+     {
+      "type": "brokenheart",
+      "x": 540,
+      "y": 520,
+      "scale": 1.5,
+      "on": "rupture"
+     }
+    ],
+    "titles": [
+     {
+      "text": "TON EX",
+      "on": "ex",
+      "y": 260
+     }
+    ]
+   }
+  },
+  {
+   "text": "Là, tout de suite, tu as envie de lui écrire. Un long message, à trois heures du matin, pour tout expliquer.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 400,
+      "face": "sad",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "long",
+        "face": "cry"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 800,
+      "y": 760,
+      "scale": 1.5,
+      "on": "écrire"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 330,
+      "text": "3:00",
+      "on": "trois"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ne le fais pas. Chaque message que tu envoies maintenant confirme une seule chose à ton ex : partir était la bonne décision.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 300,
+      "face": "shock",
+      "lookDir": 1
+     },
+     {
+      "look": "ex",
+      "x": 820,
+      "face": "smug",
+      "flip": true,
+      "on": "confirme",
+      "from": "right"
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 560,
+      "y": 600,
+      "scale": 1.3
+     },
+     {
+      "type": "cross",
+      "x": 560,
+      "y": 600,
+      "scale": 1.5,
+      "on": "@start"
+     }
+    ],
+    "titles": [
+     {
+      "text": "STOP",
+      "on": "@start",
+      "y": 280
+     }
+    ]
+   }
+  },
+  {
+   "text": "Ce que tu ressens a un nom. Des chercheurs ont observé le cerveau de personnes qui venaient d'être quittées. Les zones qui s'allument sont celles du manque, comme pour une addiction.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "sad",
+      "faces": [
+       {
+        "on": "manque",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "brain",
+      "x": 540,
+      "y": 560,
+      "scale": 1.7,
+      "on": "cerveau"
+     }
+    ],
+    "titles": [
+     {
+      "text": "MANQUE",
+      "on": "manque",
+      "y": 260
+     }
+    ]
+   }
+  },
+  {
+   "text": "Autrement dit, tu n'es pas en train de réfléchir. Tu es en sevrage. Et on ne prend aucune bonne décision en sevrage.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "scared",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "aucune",
+        "face": "cry"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "question",
+      "x": 300,
+      "y": 560,
+      "on": "réfléchir",
+      "off": "sevrage"
+     },
+     {
+      "type": "cross",
+      "x": 300,
+      "y": 560,
+      "on": "réfléchir",
+      "off": "sevrage"
+     }
+    ],
+    "titles": [
+     {
+      "text": "SEVRAGE",
+      "on": "sevrage",
+      "y": 280
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape une : le silence. Trente jours sans message, sans appel, sans réagir à ses stories.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 300,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "stories",
+        "face": "sad"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "calendar",
+      "x": 760,
+      "y": 600,
+      "scale": 1.5,
+      "text": "30",
+      "on": "trente"
+     },
+     {
+      "type": "phone",
+      "x": 760,
+      "y": 1080,
+      "scale": 1.0,
+      "on": "message"
+     },
+     {
+      "type": "cross",
+      "x": 760,
+      "y": 1080,
+      "scale": 1.1,
+      "on": "message"
+     }
+    ],
+    "titles": [
+     {
+      "text": "1. SILENCE",
+      "on": "silence",
+      "y": 280
+     }
+    ]
+   }
+  },
+  {
+   "text": "Pas pour jouer. Pour que ton cerveau redescende, et pour que l'autre sente enfin ton absence. On ne peut pas manquer à quelqu'un qui nous voit tous les jours.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "ex",
+      "x": 540,
+      "face": "neutral",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "absence",
+        "face": "sad"
+       },
+       {
+        "on": "manquer",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 820,
+      "y": 760,
+      "scale": 1.2,
+      "on": "autre"
+     },
+     {
+      "type": "question",
+      "x": 540,
+      "y": 430,
+      "on": "absence"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape deux : pendant ce mois, tu redeviens la personne que ton ex a rencontrée au début. Tu dors, tu bouges, tu revois tes amis.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 380,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "bouges",
+        "face": "happy"
+       }
+      ]
+     },
+     {
+      "look": "friend",
+      "x": 800,
+      "face": "happy",
+      "flip": true,
+      "on": "amis",
+      "from": "right"
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "x": 900,
+      "y": 520,
+      "scale": 0.7
+     },
+     {
+      "type": "zzz",
+      "x": 300,
+      "y": 560,
+      "scale": 0.8,
+      "on": "dors",
+      "off": "bouges"
+     },
+     {
+      "type": "dumbbell",
+      "x": 300,
+      "y": 600,
+      "scale": 1.3,
+      "on": "bouges"
+     }
+    ],
+    "titles": [
+     {
+      "text": "2. TOI",
+      "on": "deux",
+      "y": 260
+     }
+    ]
+   }
+  },
+  {
+   "text": "Pas de photos pour le rendre jaloux. Les gens sentent quand c'est joué.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "smug",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "sentent",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 760,
+      "y": 700,
+      "scale": 1.5,
+      "on": "photos"
+     },
+     {
+      "type": "cross",
+      "x": 760,
+      "y": 700,
+      "scale": 1.6,
+      "on": "jaloux"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Étape trois : un seul message. Court, léger, sans reproche. Un souvenir, une blague, une question simple.",
+   "shot": {
+    "bg": "bedroom",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 320,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "souvenir",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 780,
+      "y": 760,
+      "scale": 1.6,
+      "text": "Hey",
+      "on": "message"
+     },
+     {
+      "type": "check",
+      "x": 780,
+      "y": 400,
+      "scale": 0.9,
+      "on": "simple"
+     }
+    ],
+    "titles": [
+     {
+      "text": "3. UN SEUL",
+      "on": "seul",
+      "y": 280
+     }
+    ]
+   }
+  },
+  {
+   "text": "Si la réponse est froide, tu n'insistes pas. Si elle est chaleureuse, tu proposes un café. Pas une discussion sur le couple. Un café.",
+   "shot": {
+    "bg": "cafe",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 300,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "chaleureuse",
+        "face": "happy"
+       }
+      ]
+     },
+     {
+      "look": "ex",
+      "x": 800,
+      "face": "happy",
+      "flip": true,
+      "lookDir": 1,
+      "on": "café",
+      "from": "right"
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 560,
+      "y": 560,
+      "scale": 1.1,
+      "off": "café"
+     },
+     {
+      "type": "coffee",
+      "x": 560,
+      "y": 1180,
+      "scale": 1.1,
+      "on": "café"
+     },
+     {
+      "type": "cross",
+      "x": 560,
+      "y": 520,
+      "scale": 1.0,
+      "on": "discussion",
+      "off": "café#2"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et là, tu ne promets pas d'avoir changé. Tu le montres. Parce que la raison de la rupture, elle, sera toujours assise à la table.",
+   "shot": {
+    "bg": "cafe",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 300,
+      "face": "happy",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "raison",
+        "face": "neutral"
+       }
+      ]
+     },
+     {
+      "look": "ex",
+      "x": 800,
+      "face": "neutral",
+      "flip": true,
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "coffee",
+      "x": 560,
+      "y": 1180,
+      "scale": 1.1
+     },
+     {
+      "type": "brokenheart",
+      "x": 560,
+      "y": 560,
+      "scale": 1.2,
+      "on": "raison"
+     }
+    ],
+    "titles": [
+     {
+      "text": "MONTRE-LE",
+      "on": "montres",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Dernière chose, la plus dure à entendre. Parfois, la personne ne revient pas. Mais dans tous les cas, ces trente jours t'auront rendu service.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "sad",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "service",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "cross",
+      "x": 540,
+      "y": 520,
+      "scale": 1.0,
+      "on": "revient",
+      "off": "mais"
+     },
+     {
+      "type": "calendar",
+      "x": 540,
+      "y": 520,
+      "scale": 1.3,
+      "text": "30",
+      "on": "trente"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et c'est souvent à ce moment-là, quand tu n'attends plus rien, que ton téléphone vibre.",
+   "shot": {
+    "bg": "city",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "happy",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "téléphone",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "phone",
+      "x": 780,
+      "y": 700,
+      "scale": 1.7,
+      "text": "1",
+      "anim": "shake",
+      "on": "téléphone"
+     },
+     {
+      "type": "heart",
+      "x": 780,
+      "y": 330,
+      "scale": 0.9,
+      "on": "vibre"
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Comment récupérer ton ex juste après la rupture",
+  "tiktok": "Comment récupérer ton ex juste après la rupture. Tu as tenu combien de jours sans écrire ?",
+  "description": "Le message de trois heures du matin, on l'a tous écrit. Voilà quoi faire à la place. Tu as tenu combien de jours sans écrire ?",
+  "hashtags": [
+   "rupture",
+   "ex",
+   "couple",
+   "amour",
+   "psychologie"
+  ]
+ },
+ "music": "banque/VØJ x Narvent Memory Reboot (Slowed).mp3",
+ "youtube_music": "libre/tendre-1.mp3"
+}

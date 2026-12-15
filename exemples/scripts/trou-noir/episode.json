@@ -1,0 +1,666 @@
+{
+ "series_slug": "savoir",
+ "kind": "cartoon",
+ "title": "Que se passerait-il si tu tombais dans un trou noir ?",
+ "cta_last": "Et toi, tu sauterais pour voir ce qu'il y a au fond ? Envoie ça à l'ami qui dirait oui.",
+ "cta_shot": {
+  "bg": "space",
+  "cast": [
+   {
+    "look": "hero",
+    "x": 330,
+    "face": "scared",
+    "lookDir": 1,
+    "faces": [
+     {
+      "on": "envoie",
+      "face": "happy"
+     }
+    ]
+   },
+   {
+    "look": "friend",
+    "x": 780,
+    "face": "happy",
+    "flip": true,
+    "on": "ami",
+    "from": "right"
+   }
+  ],
+  "items": [
+   {
+    "type": "blackhole",
+    "x": 540,
+    "y": 450,
+    "scale": 1.25
+   },
+   {
+    "type": "question",
+    "x": 540,
+    "y": 450,
+    "scale": 0.6,
+    "on": "fond"
+   }
+  ],
+  "zoom": 1.0
+ },
+ "scenes": [
+  {
+   "text": "Que se passerait-il si tu tombais dans un trou noir ?",
+   "shot": {
+    "bg": "space",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "neutral",
+      "faces": [
+       {
+        "on": "trou",
+        "face": "shock"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "blackhole",
+      "x": 540,
+      "y": 420,
+      "scale": 1.35,
+      "on": "trou"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "D'abord, ça dépend de sa taille. Et contre toute logique, plus le trou noir est gros, plus ta chute est douce.",
+   "shot": {
+    "bg": "space",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 300,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "douce",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "blackhole",
+      "x": 300,
+      "y": 540,
+      "scale": 0.5
+     },
+     {
+      "type": "blackhole",
+      "x": 770,
+      "y": 800,
+      "scale": 1.4,
+      "on": "gros"
+     }
+    ],
+    "titles": [
+     {
+      "text": "GROS = DOUX",
+      "on": "douce",
+      "y": 250,
+      "color": "#fff"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Dans un petit trou noir, né d'une étoile morte, tu n'arrives même pas au bord. La gravité tire beaucoup plus fort sur tes pieds que sur ta tête.",
+   "shot": {
+    "bg": "space",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 420,
+      "face": "scared",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "blackhole",
+      "x": 800,
+      "y": 700,
+      "scale": 0.8
+     },
+     {
+      "type": "down",
+      "x": 180,
+      "y": 1060,
+      "scale": 0.8,
+      "on": "pieds"
+     },
+     {
+      "type": "cross",
+      "x": 800,
+      "y": 700,
+      "scale": 0.9,
+      "on": "bord",
+      "off": "gravité"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Ton corps s'étire comme un spaghetti. Les physiciens appellent vraiment ça la spaghettification.",
+   "shot": {
+    "bg": "space",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 280,
+      "face": "shock",
+      "scale": 0.9,
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "blackhole",
+      "x": 830,
+      "y": 1080,
+      "scale": 1.0
+     },
+     {
+      "type": "ray",
+      "x": 560,
+      "y": 1080,
+      "scale": 1.5,
+      "on": "étire"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 560,
+      "text": "SPAGHETTI",
+      "scale": 0.8,
+      "on": "spaghetti"
+     }
+    ],
+    "titles": [
+     {
+      "text": "AÏE",
+      "on": "étire",
+      "y": 300,
+      "color": "#fff"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Alors prenons un géant, comme celui qui dort au centre de notre galaxie. Quatre millions de fois la masse du Soleil.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "blackhole",
+      "x": 540,
+      "y": 720,
+      "scale": 2.2,
+      "anim": "grow"
+     },
+     {
+      "type": "sun",
+      "x": 880,
+      "y": 1240,
+      "scale": 0.3,
+      "on": "soleil"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 1240,
+      "text": "x 4 000 000",
+      "scale": 0.75,
+      "on": "quatre"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Tu t'approches du bord, l'horizon. C'est la limite après laquelle plus rien ne ressort. Même pas la lumière.",
+   "shot": {
+    "bg": "space",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 260,
+      "face": "scared",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "blackhole",
+      "x": 760,
+      "y": 820,
+      "scale": 1.45
+     },
+     {
+      "type": "ray",
+      "x": 470,
+      "y": 560,
+      "scale": 0.9,
+      "on": "lumière"
+     },
+     {
+      "type": "cross",
+      "x": 470,
+      "y": 560,
+      "scale": 0.8,
+      "on": "lumière"
+     }
+    ],
+    "titles": [
+     {
+      "text": "L'HORIZON",
+      "on": "horizon",
+      "y": 260,
+      "color": "#fff"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Un ami qui te regarde de loin te voit ralentir. Ton image rougit, se fige au bord, puis s'efface. Pour lui, tu n'entres jamais.",
+   "shot": {
+    "bg": "space",
+    "cast": [
+     {
+      "look": "friend",
+      "x": 240,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "fige",
+        "face": "shock"
+       },
+       {
+        "on": "jamais",
+        "face": "sad"
+       }
+      ]
+     },
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "neutral",
+      "y": 1160,
+      "scale": 0.7,
+      "off": "efface"
+     }
+    ],
+    "items": [
+     {
+      "type": "blackhole",
+      "x": 830,
+      "y": 900,
+      "scale": 1.15
+     },
+     {
+      "type": "eye",
+      "x": 240,
+      "y": 560,
+      "scale": 0.8,
+      "on": "regarde",
+      "off": "rougit"
+     },
+     {
+      "type": "label",
+      "x": 560,
+      "y": 560,
+      "text": "STOP",
+      "scale": 0.8,
+      "on": "fige",
+      "off": "efface"
+     },
+     {
+      "type": "question",
+      "x": 540,
+      "y": 1000,
+      "on": "efface"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Mais pour toi, rien de spécial. Aucun mur, aucun choc. Tu franchis l'horizon sans même t'en apercevoir.",
+   "shot": {
+    "bg": "space",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 360,
+      "face": "neutral",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "franchis",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "blackhole",
+      "x": 790,
+      "y": 700,
+      "scale": 1.2
+     },
+     {
+      "type": "check",
+      "x": 790,
+      "y": 1060,
+      "scale": 0.8,
+      "on": "franchis"
+     }
+    ],
+    "titles": [
+     {
+      "text": "RIEN",
+      "on": "rien",
+      "y": 280,
+      "color": "#fff"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Sauf que maintenant, c'est trop tard. À l'intérieur, toutes les directions mènent au centre. Reculer est aussi impossible que retourner à hier.",
+   "shot": {
+    "bg": "space",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "shock",
+      "faces": [
+       {
+        "on": "reculer",
+        "face": "scared"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "blackhole",
+      "x": 540,
+      "y": 500,
+      "scale": 0.85
+     },
+     {
+      "type": "down",
+      "x": 200,
+      "y": 500,
+      "scale": 0.7,
+      "rot": -90,
+      "on": "directions"
+     },
+     {
+      "type": "down",
+      "x": 880,
+      "y": 500,
+      "scale": 0.7,
+      "rot": 90,
+      "on": "directions"
+     },
+     {
+      "type": "calendar",
+      "x": 850,
+      "y": 1040,
+      "text": "HIER",
+      "scale": 0.8,
+      "on": "hier"
+     },
+     {
+      "type": "cross",
+      "x": 850,
+      "y": 1040,
+      "scale": 0.9,
+      "on": "hier"
+     }
+    ],
+    "titles": [
+     {
+      "text": "TROP TARD",
+      "on": "tard",
+      "y": 250,
+      "color": "#fff"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Il te reste environ une minute. Puis la gravité finit par t'étirer, toi aussi.",
+   "shot": {
+    "bg": "space",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 400,
+      "face": "scared",
+      "lookDir": 1
+     }
+    ],
+    "items": [
+     {
+      "type": "clock",
+      "x": 770,
+      "y": 620,
+      "scale": 1.4,
+      "on": "minute"
+     },
+     {
+      "type": "label",
+      "x": 770,
+      "y": 940,
+      "text": "1:00",
+      "on": "minute"
+     },
+     {
+      "type": "down",
+      "x": 170,
+      "y": 1060,
+      "scale": 0.8,
+      "on": "étirer"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Et au centre ? Personne ne sait. Les équations des physiciens s'arrêtent là. C'est l'un des plus grands mystères de la science.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "blackhole",
+      "x": 540,
+      "y": 800,
+      "scale": 2.4
+     },
+     {
+      "type": "question",
+      "x": 540,
+      "y": 790,
+      "scale": 1.2,
+      "on": "personne"
+     }
+    ],
+    "titles": [
+     {
+      "text": "MYSTÈRE",
+      "on": "mystères",
+      "y": 300,
+      "color": "#fff"
+     }
+    ],
+    "zoom": 1.08
+   }
+  },
+  {
+   "text": "Bon. Respire. Voilà la bonne nouvelle : le trou noir connu le plus proche est à plus de mille cinq cents années-lumière.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 290,
+      "face": "scared",
+      "lookDir": 1,
+      "faces": [
+       {
+        "on": "respire",
+        "face": "sad"
+       },
+       {
+        "on": "bonne",
+        "face": "happy"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "blackhole",
+      "x": 800,
+      "y": 640,
+      "scale": 0.5,
+      "on": "proche"
+     },
+     {
+      "type": "label",
+      "x": 730,
+      "y": 960,
+      "text": "1 500 AL",
+      "scale": 0.75,
+      "on": "mille"
+     }
+    ],
+    "titles": [
+     {
+      "text": "TRÈS LOIN",
+      "on": "proche",
+      "y": 250
+     }
+    ]
+   }
+  },
+  {
+   "text": "Et un trou noir n'aspire pas tout comme un aspirateur. De loin, il attire comme n'importe quelle étoile de même masse.",
+   "shot": {
+    "bg": "space",
+    "items": [
+     {
+      "type": "blackhole",
+      "x": 320,
+      "y": 700,
+      "scale": 1.3
+     },
+     {
+      "type": "sun",
+      "x": 780,
+      "y": 700,
+      "scale": 1.0,
+      "on": "étoile"
+     },
+     {
+      "type": "label",
+      "x": 540,
+      "y": 1100,
+      "text": "=",
+      "on": "même"
+     },
+     {
+      "type": "earth",
+      "x": 540,
+      "y": 330,
+      "scale": 0.5,
+      "anim": "drift"
+     }
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "text": "Le seul vrai danger, ce serait de t'en approcher. Et personne n'a prévu le voyage.",
+   "shot": {
+    "bg": "park",
+    "cast": [
+     {
+      "look": "hero",
+      "x": 540,
+      "face": "happy",
+      "scale": 1.35,
+      "faces": [
+       {
+        "on": "personne",
+        "face": "smug"
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "type": "sun",
+      "x": 860,
+      "y": 330,
+      "scale": 0.8
+     },
+     {
+      "type": "blackhole",
+      "x": 300,
+      "y": 520,
+      "scale": 0.6,
+      "on": "danger"
+     },
+     {
+      "type": "cross",
+      "x": 300,
+      "y": 520,
+      "scale": 0.9,
+      "on": "voyage"
+     }
+    ]
+   }
+  }
+ ],
+ "post": {
+  "title": "Que se passerait-il si tu tombais dans un trou noir ?",
+  "tiktok": "Si tu tombais dans un trou noir, tu ne sentirais rien au début. Tu sauterais, toi ?",
+  "description": "Plus le trou noir est gros, plus la chute est douce. Et une fois le bord franchi, il te reste une minute. Tu sauterais, toi ?",
+  "hashtags": [
+   "trounoir",
+   "espace",
+   "science",
+   "astronomie",
+   "etsi"
+  ]
+ },
+ "music": "banque/Synthwave goose - Blade Runner 2049.mp3",
+ "youtube_music": "libre/tension-1.mp3"
+}
