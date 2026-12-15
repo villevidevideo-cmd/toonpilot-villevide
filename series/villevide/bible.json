@@ -15,7 +15,7 @@
   "voice_style": 0.05,
   "voice_stability": 0.7,
   "voice_tempo": 1.0,
-  "auto": false,
+  "auto": true,
   "slots": [
     "18:00"
   ],

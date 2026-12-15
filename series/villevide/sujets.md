@@ -94,3 +94,4 @@ Cocher [x] quand la vidéo est écrite. Varier les familles d'un jour à l'autre
 - [ ] La télé de la maison s'allume toute seule à 3 h du matin
 - [ ] Tu dois traverser la Grand-Rue sans faire un seul bruit
 - [ ] La dernière fois que tu as vu ta famille, c'était sur ce toit
+- [x] Jour 1 : un survivant amnésique se réveille seul dans un hôpital, avec une photo de sa sœur et un mot (jour-1-de-l-histoire-un)
