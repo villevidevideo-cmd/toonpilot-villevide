@@ -51,8 +51,15 @@
    "video": "episodes/jour-1-te-cacher/out/jour-1-te-cacher.mp4"
   },
   "repondre-voix": {
-   "state": "rendered",
-   "posted": {},
+   "state": "posted",
+   "posted": {
+    "youtube": {
+     "url": "",
+     "date": "2026-12-15",
+     "privacy": "public",
+     "via": "manuel"
+    }
+   },
    "series": "villevide",
    "part": 3,
    "title": "Tu réponds à la voix. C'était une erreur ?",
