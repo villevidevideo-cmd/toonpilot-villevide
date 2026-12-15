@@ -20,13 +20,13 @@
 {"text":"Des mois que tu n'as pas entendu une sonnerie.","plans":[
 {"lieu":"couloir","cam":"serre","persos":[{"qui":"toi","u":0.5,"d":0.03,"vue":"face","expr":"surpris"}]},
 {"on":"sonnerie","insert":"telephone:Inconnu|Appel entrant"}]},
-{"text":"Il sonne au bout du couloir. Le chien grogne.","plans":[
+{"text":"Il sonne au bout du couloir. Le chien grogne. Il fixe le fond du couloir sans bouger.","plans":[
 {"insert":"telephone:Inconnu|Appel entrant","cam":"tremble"},
 {"on":"couloir","cam":"large","persos":[{"qui":"toi","u":0.35,"d":0.04,"vue":"dos","expr":"peur"},{"qui":"chien","u":0.55,"d":0.06,"vue":"droite"}]},
 {"on":"grogne","cam":"serre:1","persos":[{"qui":"toi","u":0.35,"d":0.04,"vue":"dos"},{"qui":"chien","u":0.55,"d":0.04,"vue":"face"}]}]},
 {"text":"Tu avances quand même. Une porte. Deux. Dix.","plans":[
 {"cam":"pousse","persos":[{"qui":"toi","u":0.4,"d":0.05,"vue":"dos","vers":[0.5,0.3],"pose":"marche","expr":"peur"},{"qui":"chien","u":0.65,"d":0.08,"vue":"gauche"}]}]},
-{"text":"Le couloir sent la poussière et le froid. Les lampes sont mortes.","plans":[
+{"text":"Le couloir sent la poussière et le froid. Les lampes sont mortes. Ton souffle fait de la buée devant toi.","plans":[
 {"insert":"lampe"},
 {"on":"Les","lieu":"couloir","cam":"large","persos":[{"qui":"toi","u":0.4,"d":0.05,"vue":"dos","expr":"peur"}]}]},
 {"text":"Tu le prends. Tu ne dis rien.","plans":[

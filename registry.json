@@ -1,13 +1,22 @@
 {
  "episodes": {
   "le-telephone-sonne-dans-l-immeuble": {
-   "state": "rendered",
-   "posted": {},
+   "state": "posted",
+   "posted": {
+    "youtube": {
+     "url": null,
+     "date": "2026-12-15",
+     "privacy": "public",
+     "scheduled": "2026-12-15T17:00:00.000Z",
+     "via": "upload-post",
+     "job_id": "e066af8960574c6b890ff520dbe901d1"
+    }
+   },
    "series": "villevide",
    "part": 1,
    "title": "Le téléphone sonne dans l'immeuble vide",
    "updated": "2026-12-15",
-   "seconds": 60.2,
+   "seconds": 64.3,
    "video": "episodes/le-telephone-sonne-dans-l-immeuble/out/le-telephone-sonne-dans-l-immeuble.mp4"
   },
   "jour-1-de-l-histoire-un": {
