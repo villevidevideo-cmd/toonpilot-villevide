@@ -60,6 +60,12 @@
      "scheduled": null,
      "via": "upload-post",
      "job_id": "fc273966d58d4290be10db5c774848f9"
+    },
+    "tiktok": {
+     "url": "",
+     "date": "2026-12-15",
+     "privacy": "public",
+     "via": "manuel"
     }
    },
    "series": "villevide",
