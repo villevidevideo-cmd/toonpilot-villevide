@@ -76,8 +76,17 @@
    "video": "episodes/repondre-voix/out/repondre-voix.mp4"
   },
   "partie-4": {
-   "state": "rendered",
-   "posted": {},
+   "state": "posted",
+   "posted": {
+    "youtube": {
+     "url": "https://www.youtube.com/watch?v=lHqgSwAKtRg",
+     "date": "2026-12-16",
+     "privacy": "public",
+     "scheduled": null,
+     "via": "upload-post",
+     "job_id": "a9cd89304dc44aaf8562d686e3602317"
+    }
+   },
    "series": "villevide",
    "part": 4,
    "title": "Tu descends au sous-sol. Elle t'a menti",
