@@ -1,0 +1,80 @@
+{
+ "releve": "2026-12-16T07:06:16.889432+00:00",
+ "serie": "villevide",
+ "mediane_vues": null,
+ "agents": {},
+ "videos": [
+  {
+   "nom": "jour-1-te-cacher",
+   "titre": "Tu te caches. Mais ils t'ont entendu",
+   "publiee": "2026-12-15T17:00:00+00:00",
+   "age_h": 14,
+   "vues": 1053,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1053,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 24,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "jour-1-de-l-histoire-un",
+   "titre": "Tu te réveilles sans mémoire",
+   "publiee": "2026-12-15T00:00:00+00:00",
+   "age_h": 31,
+   "vues": 1001,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1001,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 13,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "repondre-voix",
+   "titre": "Tu réponds à la voix. C'était une erreur ?",
+   "publiee": "2026-12-15T00:00:00+00:00",
+   "age_h": 31,
+   "vues": 687,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 687,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 12,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  }
+ ]
+}
