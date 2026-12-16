@@ -17,5 +17,10 @@ Jour 1, 6 h 41. Tu murmures « Léa ? » ; une inconnue (capuchon, sac, veste ve
 **Règle n°3** · Ne fais confiance à personne.
 Choix : 1. La suivre dehors · 2. Aller au sous-sol · 3. La questionner.
 
+## Partie 4 : Tu descends au sous-sol (choix 2 de la partie 3, tirage au sort)
+Jour 1, 6 h 46 à 7 h 01. Le héros s'appelle Lucas. Inès (l'inconnue) l'entraîne par l'escalier de service jusqu'à la salle 14 : vide, juste un lit défait et une radio. La voix de Léa : « Ne fais pas confiance à Inès. » Inès sourit, ferme la porte à clé : Lucas est enfermé.
+**Règle n°4** · Vérifie tout deux fois.
+Choix : 1. Briser la porte · 2. Parler à Inès · 3. Une autre sortie.
+
 ---
 *Ancienne histoire (abandonnée) : partie 1 « Le téléphone sonne dans l'immeuble vide », jour 14, immeuble de 12 étages, chien roux, règle n°3 · Ne parle jamais le premier.*

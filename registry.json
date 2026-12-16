@@ -74,6 +74,16 @@
    "updated": "2026-12-15",
    "seconds": 65.0,
    "video": "episodes/repondre-voix/out/repondre-voix.mp4"
+  },
+  "partie-4": {
+   "state": "rendered",
+   "posted": {},
+   "series": "villevide",
+   "part": 4,
+   "title": "Tu descends au sous-sol. Elle t'a menti",
+   "updated": "2026-12-16",
+   "seconds": 64.5,
+   "video": "episodes/partie-4/out/partie-4.mp4"
   }
  }
 }
