@@ -93,6 +93,25 @@
    "updated": "2026-12-16",
    "seconds": 64.5,
    "video": "episodes/partie-4/out/partie-4.mp4"
+  },
+  "partie-5": {
+   "state": "posted",
+   "posted": {
+    "youtube": {
+     "url": null,
+     "date": "2026-12-16",
+     "privacy": "public",
+     "scheduled": "2026-12-17T17:00:00.000Z",
+     "via": "upload-post",
+     "job_id": "0a4c5a21f68d48d7a34a391b74b98cfa"
+    }
+   },
+   "series": "villevide",
+   "part": 5,
+   "title": "Tu parles à Inès. Elle pleure",
+   "updated": "2026-12-16",
+   "seconds": 61.5,
+   "video": "episodes/partie-5/out/partie-5.mp4"
   }
  }
 }

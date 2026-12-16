@@ -1,0 +1,569 @@
+{
+ "series_slug": "villevide",
+ "title": "Tu parles à Inès. Elle pleure",
+ "characters": {
+  "HERO": ""
+ },
+ "scenes": [
+  {
+   "text": "Inès te tend la clé. Et elle pleure.",
+   "plans": [
+    {
+     "insert": "cles"
+    },
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "on": "Et",
+     "cam": "serre:1",
+     "flash": true,
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "surpris"
+      },
+      {
+       "qui": "ines",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Une minute plus tôt. La clé tourne dans la serrure. Tu es enfermé.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "carton": "1 minute plus tôt",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:02",
+      "lieu": "Salle 14"
+     },
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "ines",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "neutre",
+       "u": 0.9
+      }
+     ]
+    },
+    {
+     "on": "Tu",
+     "insert": "poignee"
+    }
+   ]
+  },
+  {
+   "text": "Tu ne cognes pas. Tu ne cries pas. Tu demandes juste, d'une voix basse : Inès, pourquoi ?",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "bouche",
+       "expr": "colere"
+      }
+     ]
+    },
+    {
+     "on": "Inès",
+     "cam": "serre:1",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "neutre"
+      },
+      {
+       "qui": "ines",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Elle ne sourit plus. Elle sort une feuille de son sac.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "surpris"
+      },
+      {
+       "qui": "ines",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    },
+    {
+     "on": "feuille",
+     "insert": "feuille:LISTE/1. Lucas/2. Léa/3. Inès"
+    }
+   ]
+  },
+  {
+   "text": "Une liste. Lucas, en haut. Léa juste dessous. Et trois lignes rayées.",
+   "plans": [
+    {
+     "insert": "feuille:LISTE/1. Lucas/2. Léa/3. Inès"
+    },
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "on": "rayées",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Inès murmure. J'étais infirmière ici. Léa m'a confié cette clé. Elle m'a fait jurer.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "serre:1",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "surpris"
+      },
+      {
+       "qui": "ines",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    },
+    {
+     "on": "clé",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Si tu descends, je dois t'enfermer. Pour te protéger.",
+   "plans": [
+    {
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "neutre"
+      },
+      {
+       "qui": "ines",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    },
+    {
+     "on": "protéger",
+     "insert": "cles"
+    }
+   ]
+  },
+  {
+   "text": "Pour te protéger. Ceux de la porte enchaînée cherchent une seule personne. Toi.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "fond": "chaines",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:04",
+      "lieu": "Sous-sol"
+     },
+     "cam": "large",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "peur",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos"
+      }
+     ],
+     "foule": 6
+    },
+    {
+     "on": "Toi",
+     "cam": "tremble",
+     "foule": 10
+    }
+   ]
+  },
+  {
+   "text": "La voix à la radio ? Un test. Léa voulait voir si tu te méfiais de tout le monde. Tu as réussi, presque trop bien.",
+   "plans": [
+    {
+     "insert": "radio"
+    },
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "on": "méfiais",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "surpris"
+      },
+      {
+       "qui": "ines",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    },
+    {
+     "on": "réussi",
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Alors Léa n'est pas blessée ? Inès hésite. Elle regarde la porte.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "serre:1",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "neutre"
+      },
+      {
+       "qui": "ines",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "Elle",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Elle ne l'a pas dit. Mais tu comprends. Un mensonge peut aussi te sauver la vie.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "moyen",
+     "regle": "Règle n°5 · Un mensonge peut te sauver",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      },
+      {
+       "qui": "ines",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    },
+    {
+     "on": "Un",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Au-dessus, des pas. Des dizaines. Les silhouettes ont entendu le bruit.",
+   "plans": [
+    {
+     "insert": "lampe"
+    },
+    {
+     "lieu": "couloir",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:06",
+      "lieu": "Sous-sol"
+     },
+     "on": "silhouettes",
+     "cam": "tremble",
+     "foule": {
+      "n": 8,
+      "de": 0.7,
+      "a": 0.3,
+      "avance": 0.15
+     },
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "bouche",
+       "expr": "peur",
+       "u": 0.5,
+       "d": 0.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Puis la poignée tourne. Doucement. Dehors, quelqu'un respire.",
+   "plans": [
+    {
+     "insert": "poignee"
+    },
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "on": "respire",
+     "cam": "serre",
+     "flash": true,
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "bouche",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Inès te tend la clé. Et elle pleure.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "serre:1",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "surpris"
+      },
+      {
+       "qui": "ines",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    },
+    {
+     "on": "Et",
+     "insert": "cles"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "Tu parles à Inès. Elle pleure (partie 5)",
+  "description": "Tu fais quoi ? 1, 2 ou 3 ?",
+  "hashtags": [
+   "#histoire",
+   "#survie",
+   "#zombie",
+   "#tufaisquoi"
+  ]
+ },
+ "part": 5,
+ "accroche": {
+  "haut": "Inès te tend la clé",
+  "bas": "et elle pleure",
+  "sous": "Elle t'a enfermé pour te sauver ?"
+ },
+ "acteurs": {
+  "toi": {
+   "look": "heros"
+  },
+  "ines": {
+   "look": {
+    "peau": "#e8b890",
+    "cheveux": "#2a1a12",
+    "coiffure": "long",
+    "tenue": "veste",
+    "haut": "#3a5a3a",
+    "bas": "#222a38",
+    "sac": "#7a5a30"
+   }
+  }
+ },
+ "choix": {
+  "options": [
+   {
+    "titre": "Prendre la clé",
+    "sous": "Et si c'était un piège"
+   },
+   {
+    "titre": "Appeler Léa",
+    "sous": "Ça attire les silhouettes"
+   },
+   {
+    "titre": "Monter au toit",
+    "sous": "Inès dit que Léa y est"
+   }
+  ]
+ },
+ "jaune": [
+  "Salle 14",
+  "Léa",
+  "une seule personne"
+ ],
+ "rouge": [
+  "enfermé",
+  "rayées",
+  "Dehors, quelqu'un respire"
+ ]
+}

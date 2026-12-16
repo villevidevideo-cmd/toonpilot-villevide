@@ -22,5 +22,10 @@ Jour 1, 6 h 46 à 7 h 01. Le héros s'appelle Lucas. Inès (l'inconnue) l'entra�
 **Règle n°4** · Vérifie tout deux fois.
 Choix : 1. Briser la porte · 2. Parler à Inès · 3. Une autre sortie.
 
+## Partie 5 : Tu parles à Inès (choix 2 de la partie 4, tirage au sort)
+Jour 1, 7 h 02 à 7 h 06. Enfermé, Lucas demande pourquoi. Inès, ancienne infirmière, montre une liste (Lucas, Léa, Inès, trois lignes rayées) : Léa lui a confié la clé pour enfermer Lucas et le protéger, car ceux de la porte enchaînée le cherchent, lui. La voix à la radio était un test de Léa. Des pas montent au-dessus, la poignée tourne, Inès pleure en tendant la clé.
+**Règle n°5** · Un mensonge peut te sauver.
+Choix : 1. Prendre la clé · 2. Appeler Léa · 3. Monter au toit.
+
 ---
 *Ancienne histoire (abandonnée) : partie 1 « Le téléphone sonne dans l'immeuble vide », jour 14, immeuble de 12 étages, chien roux, règle n°3 · Ne parle jamais le premier.*
