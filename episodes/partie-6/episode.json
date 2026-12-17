@@ -1,0 +1,679 @@
+{
+ "series_slug": "villevide",
+ "title": "Tu montes au toit. Léa est là",
+ "scenes": [
+  {
+   "text": "Tu ouvres la porte du toit. Et Léa est là.",
+   "plans": [
+    {
+     "lieu": "toit",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "lea",
+       "u": 0.65,
+       "d": 0.3,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "neutre"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    },
+    {
+     "on": "Et",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "lea",
+       "u": 0.65,
+       "d": 0.2,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Un peu plus tôt. Tu prends la clé. La porte s'ouvre enfin.",
+   "plans": [
+    {
+     "insert": "cles",
+     "carton": "Un peu plus tôt"
+    },
+    {
+     "on": "porte",
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:08",
+      "lieu": "Salle 14"
+     },
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "neutre"
+      },
+      {
+       "qui": "ines",
+       "x": 780,
+       "y": 1385,
+       "s": 1.25,
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Inès murmure : monte. Léa t'attend au toit. Aucun bruit.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "cam": "serre:1",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:10",
+      "lieu": "Escalier de service"
+     },
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.1,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "ines",
+       "u": 0.7,
+       "d": 0.1,
+       "vue": "gauche",
+       "pose": "bouche",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "Aucun",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.1,
+       "vue": "face",
+       "pose": "bouche",
+       "expr": "peur"
+      },
+      {
+       "qui": "ines",
+       "u": 0.7,
+       "d": 0.1,
+       "vue": "gauche",
+       "pose": "bouche",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Les marches sont étroites. Chaque pas résonne. Tu retiens ton souffle.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "cam": "pousse",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "marche",
+       "expr": "peur",
+       "vers": [
+        0.4,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "on": "retiens",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "bouche",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "En bas, une porte claque. Des pas montent derrière vous.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "fond": "chaines",
+     "cam": "large",
+     "flash": true,
+     "persos": [
+      {
+       "look": "zombie",
+       "u": 0.5,
+       "d": 0.6,
+       "vue": "face",
+       "pose": "marche",
+       "vers": [
+        0.5,
+        0.35
+       ]
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ],
+     "foule": 4
+    },
+    {
+     "on": "Des",
+     "cam": "tremble",
+     "persos": [
+      {
+       "look": "zombie",
+       "u": 0.4,
+       "d": 0.4,
+       "vue": "face"
+      },
+      {
+       "look": "zombie2",
+       "u": 0.6,
+       "d": 0.5,
+       "vue": "face"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ],
+     "foule": 6
+    }
+   ]
+  },
+  {
+   "text": "Inès te pousse. Vite. Plus vite. Les pas se rapprochent. Ils sont trois, peut-être quatre.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.6,
+       "d": 0.08,
+       "vue": "gauche",
+       "pose": "court",
+       "expr": "peur"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.06,
+       "vue": "droite",
+       "pose": "court",
+       "expr": "peur",
+       "vers": [
+        0.45,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "on": "Les",
+     "cam": "tremble",
+     "persos": [
+      {
+       "look": "zombie",
+       "u": 0.5,
+       "d": 0.45,
+       "vue": "face",
+       "pose": "marche",
+       "vers": [
+        0.5,
+        0.25
+       ]
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ],
+     "foule": 5
+    }
+   ]
+  },
+  {
+   "text": "Tu arrives en haut. La porte rouillée grince.",
+   "plans": [
+    {
+     "insert": "poignee"
+    },
+    {
+     "on": "grince",
+     "lieu": "toit",
+     "cam": "large",
+     "flash": true,
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Le vent. La ville vide, à perte de vue. Aucune voiture. Aucun bruit. Pas même un oiseau. Seulement ton cœur.",
+   "plans": [
+    {
+     "lieu": "toit",
+     "cam": "recule",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:14",
+      "lieu": "Toit de l'hôpital"
+     },
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    },
+    {
+     "on": "Pas",
+     "cam": "large",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    },
+    {
+     "on": "Seulement",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Une silhouette, près du bord. Elle te tourne le dos. C'est Léa ?",
+   "plans": [
+    {
+     "lieu": "toit",
+     "cam": "pousse",
+     "persos": [
+      {
+       "qui": "lea",
+       "u": 0.7,
+       "d": 0.35,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "neutre"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    },
+    {
+     "on": "Léa",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tu l'appelles doucement. Léa ? Elle ne bouge pas. Elle ne respire presque pas.",
+   "plans": [
+    {
+     "lieu": "toit",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "lea",
+       "u": 0.7,
+       "d": 0.35,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "neutre"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.05,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "triste",
+       "vers": [
+        0.4,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "on": "Elle#2",
+     "cam": "serre:0",
+     "persos": [
+      {
+       "qui": "lea",
+       "u": 0.7,
+       "d": 0.2,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "neutre"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Un pas. Deux. Tu vois ses mains. Elles serrent une radio.",
+   "plans": [
+    {
+     "lieu": "toit",
+     "cam": "serre:0",
+     "persos": [
+      {
+       "qui": "lea",
+       "u": 0.7,
+       "d": 0.3,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "neutre"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "marche",
+       "expr": "peur",
+       "vers": [
+        0.5,
+        0.1
+       ]
+      }
+     ]
+    },
+    {
+     "on": "radio",
+     "insert": "radio"
+    }
+   ]
+  },
+  {
+   "text": "La radio grésille. C'est ta voix. Elle dit : ne te retourne pas.",
+   "plans": [
+    {
+     "insert": "radio"
+    },
+    {
+     "on": "ne",
+     "lieu": "toit",
+     "cam": "tremble",
+     "regle": "Règle n°6 · Ne te retourne jamais",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "lea",
+       "u": 0.7,
+       "d": 0.3,
+       "vue": "dos",
+       "pose": "debout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Derrière toi, la porte se referme. Inès n'est plus là. Tu es seul avec elle.",
+   "plans": [
+    {
+     "lieu": "toit",
+     "cam": "large",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "lea",
+       "u": 0.7,
+       "d": 0.3,
+       "vue": "dos",
+       "pose": "debout"
+      }
+     ]
+    },
+    {
+     "on": "Inès",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.4,
+       "d": 0.04,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tu ouvres la porte du toit. Et Léa se retourne.",
+   "plans": [
+    {
+     "lieu": "toit",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "lea",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    },
+    {
+     "on": "Et",
+     "cam": "tremble",
+     "flash": true,
+     "persos": [
+      {
+       "qui": "lea",
+       "u": 0.65,
+       "d": 0.3,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "Tu montes au toit. Léa est là (partie 6)",
+  "description": "Tu fais quoi ? 1, 2 ou 3 ?",
+  "hashtags": [
+   "#histoire",
+   "#survie",
+   "#zombie",
+   "#tufaisquoi"
+  ]
+ },
+ "part": 6,
+ "accroche": {
+  "haut": "Tu ouvres la porte",
+  "bas": "Léa est là",
+  "sous": "Mais elle ne se retourne pas"
+ },
+ "acteurs": {
+  "toi": {
+   "look": "heros"
+  },
+  "ines": {
+   "look": {
+    "peau": "#e8b890",
+    "cheveux": "#2a1a12",
+    "coiffure": "long",
+    "tenue": "veste",
+    "haut": "#3a5a3a",
+    "bas": "#222a38",
+    "sac": "#7a5a30"
+   }
+  },
+  "lea": {
+   "look": {
+    "peau": "#f0c39b",
+    "cheveux": "#5a3420",
+    "coiffure": "long",
+    "tenue": "tshirt",
+    "haut": "#d9534f",
+    "bas": "#33415c"
+   }
+  }
+ },
+ "choix": {
+  "options": [
+   {
+    "titre": "Parler à Léa",
+    "sous": "Elle ne répond pas"
+   },
+   {
+    "titre": "Redescendre",
+    "sous": "Des pas montent"
+   },
+   {
+    "titre": "L'autre toit",
+    "sous": "Le vide fait trois mètres"
+   }
+  ]
+ },
+ "jaune": [
+  "Léa",
+  "la ville vide",
+  "une radio"
+ ],
+ "rouge": [
+  "Des pas montent",
+  "Inès n'est plus là",
+  "ne se retourne pas"
+ ]
+}

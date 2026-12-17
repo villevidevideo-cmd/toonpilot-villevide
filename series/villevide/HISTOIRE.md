@@ -27,5 +27,10 @@ Jour 1, 7 h 02 à 7 h 06. Enfermé, Lucas demande pourquoi. Inès, ancienne infi
 **Règle n°5** · Un mensonge peut te sauver.
 Choix : 1. Prendre la clé · 2. Appeler Léa · 3. Monter au toit.
 
+## Partie 6 : Tu montes au toit (choix 3 de la partie 5, tirage au sort)
+Jour 1, 7 h 08 à 7 h 14. Inès pousse Lucas dans l'escalier de service, des pas montent derrière eux. Au toit, une silhouette en veste rouge, Léa, de dos, serre une radio qui rejoue la voix de Lucas : « Ne te retourne pas. » La porte se referme, Inès a disparu. Léa se retourne, effrayée.
+**Règle n°6** · Ne te retourne jamais.
+Choix : 1. Parler à Léa · 2. Redescendre · 3. L'autre toit.
+
 ---
 *Ancienne histoire (abandonnée) : partie 1 « Le téléphone sonne dans l'immeuble vide », jour 14, immeuble de 12 étages, chien roux, règle n°3 · Ne parle jamais le premier.*
