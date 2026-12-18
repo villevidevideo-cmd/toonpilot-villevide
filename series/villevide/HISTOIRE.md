@@ -32,5 +32,10 @@ Jour 1, 7 h 08 à 7 h 14. Inès pousse Lucas dans l'escalier de service, des pas
 **Règle n°6** · Ne te retourne jamais.
 Choix : 1. Parler à Léa · 2. Redescendre · 3. L'autre toit.
 
+## Partie 7 : Tu redescends (choix 2 de la partie 6, tirage au sort)
+Jour 1, 7 h 15 à 7 h 19. Léa crie « Pas par là ! » ; Lucas redescend l'escalier, des silhouettes montent, il est coincé. Une feuille : étage 3, issue condamnée. Il se cache dans une chambre, les pas passent, puis une poignée tourne : Inès, la clé à la main, « tu n'aurais jamais dû monter ».
+**Règle n°7** · Garde toujours une sortie.
+Choix : 1. Suivre Inès · 2. Retourner au toit · 3. Prendre la clé.
+
 ---
 *Ancienne histoire (abandonnée) : partie 1 « Le téléphone sonne dans l'immeuble vide », jour 14, immeuble de 12 étages, chien roux, règle n°3 · Ne parle jamais le premier.*

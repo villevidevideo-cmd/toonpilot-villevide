@@ -1,0 +1,563 @@
+{
+ "series_slug": "villevide",
+ "title": "Tu redescends. Inès t'attend",
+ "part": 7,
+ "scenes": [
+  {
+   "text": "Tu redescends. Et Inès t'attend en bas.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.6,
+       "d": 0.3,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "triste"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    },
+    {
+     "on": "Et",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Un peu plus tôt. Léa se retourne. Ses yeux sont rouges. Elle crie : Lucas ! Ne t'approche pas !",
+   "plans": [
+    {
+     "lieu": "toit",
+     "cam": "serre",
+     "carton": "Un peu plus tôt",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:15",
+      "lieu": "Toit de l'hôpital"
+     },
+     "persos": [
+      {
+       "qui": "lea",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "Lucas",
+     "cam": "tremble",
+     "flash": true,
+     "persos": [
+      {
+       "qui": "lea",
+       "u": 0.65,
+       "d": 0.3,
+       "vue": "face",
+       "pose": "bras",
+       "expr": "peur"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Elle tremble. Pas par là. Il y a quelque chose derrière toi. Redescends. Maintenant.",
+   "plans": [
+    {
+     "lieu": "toit",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "lea",
+       "u": 0.7,
+       "d": 0.2,
+       "vue": "face",
+       "pose": "bras",
+       "expr": "peur"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "Maintenant",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tu n'as pas le temps de comprendre. Tu cours vers la porte. Tu redescends l'escalier, trois marches à la fois.",
+   "plans": [
+    {
+     "insert": "poignee"
+    },
+    {
+     "on": "Tu#2",
+     "lieu": "couloir",
+     "cam": "pousse",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:16",
+      "lieu": "Escalier de service"
+     },
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.4,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "court",
+       "expr": "peur",
+       "vers": [
+        0.5,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "on": "trois",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "court",
+       "expr": "surpris"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Des pas, plus bas. Lents. Lourds. Une silhouette. Puis deux. Puis trop.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "cam": "large",
+     "flash": true,
+     "foule": 5,
+     "persos": [
+      {
+       "look": "zombie",
+       "u": 0.5,
+       "d": 0.6,
+       "vue": "face",
+       "pose": "marche",
+       "vers": [
+        0.5,
+        0.35
+       ]
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    },
+    {
+     "on": "Puis",
+     "cam": "tremble",
+     "foule": 7,
+     "persos": [
+      {
+       "look": "zombie",
+       "u": 0.4,
+       "d": 0.4,
+       "vue": "face"
+      },
+      {
+       "look": "zombie3",
+       "u": 0.6,
+       "d": 0.5,
+       "vue": "face"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Au-dessus, Léa. En dessous, eux. Tu ne peux ni monter, ni descendre. Tu es coincé.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "coincé",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Sur le mur, une feuille. Étage trois. Issue condamnée. Garde toujours une autre sortie.",
+   "plans": [
+    {
+     "insert": "feuille:ÉTAGE 3/Issue condamnée",
+     "regle": "Règle n°7 · Garde toujours une sortie"
+    },
+    {
+     "on": "Garde",
+     "lieu": "couloir",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "colere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Une porte entrouverte. Une lampe, au fond. Tu entres sans un bruit.",
+   "plans": [
+    {
+     "insert": "lampe"
+    },
+    {
+     "on": "Tu",
+     "lieu": "chambre",
+     "fond": "jour:30",
+     "cam": "pousse",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:19",
+      "lieu": "Étage 3"
+     },
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.05,
+       "vue": "dos",
+       "pose": "marche",
+       "expr": "peur",
+       "vers": [
+        0.45,
+        0.1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Les pas passent devant la porte. Un. Deux. Trois. Tu retiens ton souffle. Presque.",
+   "plans": [
+    {
+     "lieu": "chambre",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "bouche",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "Presque",
+     "lieu": "couloir",
+     "cam": "tremble",
+     "foule": 6,
+     "persos": [
+      {
+       "look": "zombie2",
+       "u": 0.5,
+       "d": 0.35,
+       "vue": "face",
+       "pose": "marche",
+       "vers": [
+        0.5,
+        0.2
+       ]
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Mais derrière toi, une autre poignée tourne. Doucement. Dans la pièce, tu n'es pas seul.",
+   "plans": [
+    {
+     "insert": "poignee"
+    },
+    {
+     "on": "Doucement",
+     "lieu": "chambre",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "colere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Une main sur ton épaule. C'est Inès. Elle sourit, la clé à la main. Elle murmure : tu n'aurais jamais dû monter.",
+   "plans": [
+    {
+     "insert": "cles"
+    },
+    {
+     "on": "Inès",
+     "lieu": "chambre",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.6,
+       "d": 0.1,
+       "vue": "gauche",
+       "pose": "debout",
+       "expr": "triste"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    },
+    {
+     "on": "jamais",
+     "cam": "serre:1",
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.6,
+       "d": 0.1,
+       "vue": "gauche",
+       "pose": "debout",
+       "expr": "colere"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tu redescends. Et Inès t'attend en bas.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    },
+    {
+     "on": "Et",
+     "cam": "tremble",
+     "flash": true,
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.65,
+       "d": 0.3,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "triste"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "Tu redescends. Inès t'attend (partie 7)",
+  "description": "Tu fais quoi ? 1, 2 ou 3 ?",
+  "hashtags": [
+   "#histoire",
+   "#survie",
+   "#zombie",
+   "#tufaisquoi"
+  ]
+ },
+ "accroche": {
+  "haut": "Tu redescends",
+  "bas": "Inès t'attend",
+  "sous": "La clé à la main"
+ },
+ "acteurs": {
+  "toi": {
+   "look": "heros"
+  },
+  "ines": {
+   "look": {
+    "peau": "#e8b890",
+    "cheveux": "#2a1a12",
+    "coiffure": "long",
+    "tenue": "veste",
+    "haut": "#3a5a3a",
+    "bas": "#222a38",
+    "sac": "#7a5a30"
+   }
+  },
+  "lea": {
+   "look": {
+    "peau": "#f0c39b",
+    "cheveux": "#5a3420",
+    "coiffure": "long",
+    "tenue": "tshirt",
+    "haut": "#d9534f",
+    "bas": "#33415c"
+   }
+  }
+ },
+ "choix": {
+  "options": [
+   {
+    "titre": "Suivre Inès",
+    "sous": "Elle a menti avant"
+   },
+   {
+    "titre": "Retourner au toit",
+    "sous": "Léa t'a crié de fuir"
+   },
+   {
+    "titre": "Prendre la clé",
+    "sous": "Elle ouvre peut-être l'issue"
+   }
+  ]
+ },
+ "jaune": [
+  "Inès",
+  "la clé",
+  "Étage trois"
+ ],
+ "rouge": [
+  "Pas par là",
+  "coincé",
+  "la poignée tourne"
+ ]
+}
