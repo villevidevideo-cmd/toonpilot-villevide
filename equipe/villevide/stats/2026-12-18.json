@@ -1,0 +1,152 @@
+{
+ "releve": "2026-12-18T07:09:09.288042+00:00",
+ "serie": "villevide",
+ "mediane_vues": null,
+ "agents": {},
+ "videos": [
+  {
+   "nom": "jour-1-te-cacher",
+   "titre": "Tu te caches. Mais ils t'ont entendu",
+   "publiee": "2026-12-15T17:00:00+00:00",
+   "age_h": 62,
+   "vues": 1183,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1183,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 30,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "repondre-voix",
+   "titre": "Tu réponds à la voix. C'était une erreur ?",
+   "publiee": "2026-12-15T00:00:00+00:00",
+   "age_h": 79,
+   "vues": 1166,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1166,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 23,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "jour-1-de-l-histoire-un",
+   "titre": "Tu te réveilles sans mémoire",
+   "publiee": "2026-12-15T00:00:00+00:00",
+   "age_h": 79,
+   "vues": 1148,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1148,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 19,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "partie-4",
+   "titre": "Tu descends au sous-sol. Elle t'a menti",
+   "publiee": "2026-12-16T00:00:00+00:00",
+   "age_h": 55,
+   "vues": 1054,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1054,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 17,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "partie-6",
+   "titre": "Tu montes au toit. Léa est là",
+   "publiee": "2026-12-17T00:00:00+00:00",
+   "age_h": 31,
+   "vues": 260,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 260,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 4,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "partie-5",
+   "titre": "Tu parles à Inès. Elle pleure",
+   "publiee": "2026-12-16T00:00:00+00:00",
+   "age_h": 55,
+   "vues": 184,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 184,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 5,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  }
+ ]
+}
