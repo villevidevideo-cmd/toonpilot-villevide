@@ -37,5 +37,10 @@ Jour 1, 7 h 15 à 7 h 19. Léa crie « Pas par là ! » ; Lucas redescend l'esca
 **Règle n°7** · Garde toujours une sortie.
 Choix : 1. Suivre Inès · 2. Retourner au toit · 3. Prendre la clé.
 
+## Partie 8 : Tu suis Inès (choix 1 de la partie 7, tirage au sort)
+Jour 1, 7 h 20 à 7 h 24. Lucas suit Inès par une porte de service cachée jusqu'au parking du sous-sol. Un mot de Léa : « Ne sors pas avant la nuit. » Inès ne répond pas quand il demande où est Léa. Derrière la porte rouillée, des dizaines de respirations ; derrière eux, les pas descendent.
+**Règle n°8** · Écoute avant d'ouvrir.
+Choix : 1. Ouvrir la porte · 2. Se cacher ici · 3. Interroger Inès.
+
 ---
 *Ancienne histoire (abandonnée) : partie 1 « Le téléphone sonne dans l'immeuble vide », jour 14, immeuble de 12 étages, chien roux, règle n°3 · Ne parle jamais le premier.*

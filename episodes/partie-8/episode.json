@@ -1,0 +1,580 @@
+{
+ "series_slug": "villevide",
+ "title": "Tu suis Inès. Dehors, ils attendent",
+ "part": 8,
+ "scenes": [
+  {
+   "text": "Une porte qui s'ouvre. Et dehors, ils sont des centaines.",
+   "plans": [
+    {
+     "lieu": "rue",
+     "cam": "large",
+     "flash": true,
+     "foule": 12,
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "ines",
+       "u": 0.6,
+       "d": 0.06,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    },
+    {
+     "on": "Et",
+     "cam": "tremble",
+     "foule": 16,
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Dix minutes plus tôt. Tu suis Inès. Elle ne dit rien. Elle marche vite.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "cam": "moyen",
+     "carton": "Dix minutes plus tôt",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:20",
+      "lieu": "Étage 3"
+     },
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.6,
+       "d": 0.2,
+       "vue": "dos",
+       "pose": "marche",
+       "expr": "neutre",
+       "vers": [
+        0.6,
+        0.5
+       ]
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "marche",
+       "expr": "surpris"
+      }
+     ]
+    },
+    {
+     "on": "Elle#2",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "gauche",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tu hésites. Elle t'a menti. Mais derrière vous, les pas montent. Tu n'as pas le choix.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    },
+    {
+     "on": "pas",
+     "cam": "tremble",
+     "foule": 6,
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "ines",
+       "u": 0.7,
+       "d": 0.2,
+       "vue": "dos",
+       "pose": "marche",
+       "expr": "neutre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Elle sort la clé. Une porte de service, cachée derrière un chariot. Un escalier qui descend, dans le noir.",
+   "plans": [
+    {
+     "insert": "cles"
+    },
+    {
+     "on": "porte",
+     "lieu": "couloir",
+     "cam": "moyen",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:22",
+      "lieu": "Escalier de service"
+     },
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.6,
+       "d": 0.15,
+       "vue": "gauche",
+       "pose": "marche",
+       "expr": "neutre"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "noir",
+     "insert": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Tu descends. Chaque pas résonne. Inès pose un doigt sur sa bouche.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "amb": "nuit",
+     "cam": "pousse",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.4,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "marche",
+       "expr": "peur",
+       "vers": [
+        0.5,
+        0.3
+       ]
+      }
+     ]
+    },
+    {
+     "on": "Inès",
+     "cam": "serre:1",
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.6,
+       "d": 0.1,
+       "vue": "face",
+       "pose": "bouche",
+       "expr": "peur"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Au sous-sol, un parking sombre. Sur une porte rouillée, un mot écrit à la main.",
+   "plans": [
+    {
+     "lieu": "rue-nuit",
+     "cam": "large",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:24",
+      "lieu": "Parking, sous-sol"
+     },
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      },
+      {
+       "qui": "ines",
+       "u": 0.6,
+       "d": 0.1,
+       "vue": "dos",
+       "pose": "marche",
+       "expr": "neutre"
+      }
+     ]
+    },
+    {
+     "on": "mot",
+     "insert": "note:Ne sors pas/avant la nuit"
+    }
+   ]
+  },
+  {
+   "text": "Inès chuchote : Léa a écrit ça. Dehors, ils attendent la lumière du jour. Ils ne dorment jamais.",
+   "plans": [
+    {
+     "lieu": "rue-nuit",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.6,
+       "d": 0.1,
+       "vue": "gauche",
+       "pose": "debout",
+       "expr": "triste"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    },
+    {
+     "on": "Ils",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "colere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tu poses la question qui te brûle. Où est Léa ? Inès baisse les yeux. Elle ne répond pas.",
+   "plans": [
+    {
+     "lieu": "rue-nuit",
+     "cam": "serre:1",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "colere"
+      },
+      {
+       "qui": "ines",
+       "u": 0.6,
+       "d": 0.1,
+       "vue": "gauche",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    },
+    {
+     "on": "baisse",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Puis un bruit. Un coup, derrière la porte rouillée. Un deuxième. Quelqu'un, ou quelque chose, veut entrer.",
+   "plans": [
+    {
+     "insert": "porte:keep out"
+    },
+    {
+     "on": "Un#2",
+     "lieu": "rue-nuit",
+     "cam": "tremble",
+     "flash": true,
+     "foule": 5,
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "ines",
+       "u": 0.65,
+       "d": 0.1,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Inès te tend la clé. Ouvre. Vite. Tu tiens la poignée. Ta main tremble.",
+   "plans": [
+    {
+     "insert": "cles"
+    },
+    {
+     "on": "poignée",
+     "insert": "poignee"
+    }
+   ]
+  },
+  {
+   "text": "Règle numéro huit. Écoute toujours, avant d'ouvrir.",
+   "plans": [
+    {
+     "lieu": "rue-nuit",
+     "cam": "moyen",
+     "regle": "Règle n°8 · Écoute avant d'ouvrir",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tu poses l'oreille contre le métal. Des respirations. Des dizaines. Elles sont déjà là, de l'autre côté.",
+   "plans": [
+    {
+     "lieu": "rue-nuit",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "Des#2",
+     "cam": "tremble",
+     "foule": 14,
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Derrière vous, la porte claque. Les pas descendent. Tu ouvres, ou tu attends ?",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "cam": "tremble",
+     "flash": true,
+     "foule": 7,
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "ines",
+       "u": 0.65,
+       "d": 0.1,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "Les",
+     "cam": "moyen",
+     "foule": 9,
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.6,
+       "d": 0.1,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "ouvres",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "Tu suis Inès. Dehors, ils attendent (partie 8)",
+  "description": "Tu fais quoi ? 1, 2 ou 3 ?",
+  "hashtags": [
+   "#histoire",
+   "#survie",
+   "#zombie",
+   "#tufaisquoi"
+  ]
+ },
+ "accroche": {
+  "haut": "Dehors, ils sont",
+  "bas": "des centaines",
+  "sous": "Et Inès te tient la clé"
+ },
+ "acteurs": {
+  "toi": {
+   "look": "heros"
+  },
+  "ines": {
+   "look": {
+    "peau": "#e8b890",
+    "cheveux": "#2a1a12",
+    "coiffure": "long",
+    "tenue": "veste",
+    "haut": "#3a5a3a",
+    "bas": "#222a38",
+    "sac": "#7a5a30"
+   }
+  },
+  "lea": {
+   "look": {
+    "peau": "#f0c39b",
+    "cheveux": "#5a3420",
+    "coiffure": "long",
+    "tenue": "tshirt",
+    "haut": "#d9534f",
+    "bas": "#33415c"
+   }
+  }
+ },
+ "choix": {
+  "options": [
+   {
+    "titre": "Ouvrir la porte",
+    "sous": "Ils sont peut-être là"
+   },
+   {
+    "titre": "Se cacher ici",
+    "sous": "Les pas descendent"
+   },
+   {
+    "titre": "Interroger Inès",
+    "sous": "Elle cache quelque chose"
+   }
+  ]
+ },
+ "jaune": [
+  "Léa",
+  "la clé",
+  "Règle numéro huit"
+ ],
+ "rouge": [
+  "des centaines",
+  "Ils ne dorment jamais",
+  "claque"
+ ]
+}
