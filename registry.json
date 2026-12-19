@@ -46,8 +46,8 @@
    "series": "villevide",
    "part": 2,
    "title": "Tu te caches. Mais ils t'ont entendu",
-   "updated": "2026-12-18",
-   "seconds": 63.8,
+   "updated": "2026-12-19",
+   "seconds": 63.5,
    "video": "episodes/jour-1-te-cacher/out/jour-1-te-cacher.mp4"
   },
   "repondre-voix": {
@@ -90,7 +90,7 @@
    "series": "villevide",
    "part": 4,
    "title": "Tu descends au sous-sol. Elle t'a menti",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "seconds": 64.5,
    "video": "episodes/partie-4/out/partie-4.mp4"
   },
@@ -109,8 +109,8 @@
    "series": "villevide",
    "part": 5,
    "title": "Tu parles à Inès. Elle pleure",
-   "updated": "2026-12-18",
-   "seconds": 61.8,
+   "updated": "2026-12-19",
+   "seconds": 62.2,
    "video": "episodes/partie-5/out/partie-5.mp4"
   },
   "partie-6": {
@@ -128,15 +128,15 @@
    "series": "villevide",
    "part": 6,
    "title": "Tu montes au toit. Léa est là",
-   "updated": "2026-12-18",
-   "seconds": 62.9,
+   "updated": "2026-12-19",
+   "seconds": 62.6,
    "video": "episodes/partie-6/out/partie-6.mp4"
   },
   "partie-7": {
    "state": "posted",
    "posted": {
     "youtube": {
-     "url": null,
+     "url": "https://www.youtube.com/watch?v=7xYp8br0328",
      "date": "2026-12-18",
      "privacy": "public",
      "scheduled": "2026-12-18T17:00:00.000Z",
@@ -147,8 +147,8 @@
    "series": "villevide",
    "part": 7,
    "title": "Tu redescends. Inès t'attend",
-   "updated": "2026-12-18",
-   "seconds": 63.8,
+   "updated": "2026-12-19",
+   "seconds": 63.9,
    "video": "episodes/partie-7/out/partie-7.mp4"
   }
  }
