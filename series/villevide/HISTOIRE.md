@@ -42,5 +42,10 @@ Jour 1, 7 h 20 à 7 h 24. Lucas suit Inès par une porte de service cachée jusq
 **Règle n°8** · Écoute avant d'ouvrir.
 Choix : 1. Ouvrir la porte · 2. Se cacher ici · 3. Interroger Inès.
 
+## Partie 9 : Tu ouvres la porte (choix 1 de la partie 8, tirage au sort)
+Jour 1, 7 h 27 à 7 h 28. Derrière la porte rouillée : un abri, des dizaines de survivants endormis (les respirations). Inès referme la porte et garde la clé. Léa, en veste rouge, est vivante mais recule : « Regarde ton bandage, il a changé de couleur. » Quarante lits, trente-neuf respirations, un lit vide encore chaud. Une main se pose sur l'épaule de Lucas.
+**Règle n°9** · Compte ceux qui respirent.
+Choix : 1. Te retourner · 2. Écouter Léa · 3. Fuir par le parking.
+
 ---
 *Ancienne histoire (abandonnée) : partie 1 « Le téléphone sonne dans l'immeuble vide », jour 14, immeuble de 12 étages, chien roux, règle n°3 · Ne parle jamais le premier.*

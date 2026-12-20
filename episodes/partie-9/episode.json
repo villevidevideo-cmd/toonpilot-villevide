@@ -1,0 +1,481 @@
+{
+ "series_slug": "villevide",
+ "title": "Tu ouvres la porte. Quelqu'un t'attend",
+ "part": 9,
+ "scenes": [
+  {
+   "text": "Tu ouvres la porte. Et dans le noir, quelqu'un te regarde.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "amb": "nuit",
+     "cam": "serre",
+     "flash": true,
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "quelqu'un",
+     "cam": "tremble",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "lea",
+       "u": 0.7,
+       "d": 0.5,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Trois minutes plus tôt. Tu tournes la poignée. Le métal grince. Tu retiens ton souffle.",
+   "plans": [
+    {
+     "insert": "poignee"
+    },
+    {
+     "on": "retiens",
+     "lieu": "rue-nuit",
+     "cam": "moyen",
+     "carton": "Trois minutes plus tôt",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:27",
+      "lieu": "Parking, sous-sol"
+     },
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "bouche",
+       "expr": "peur"
+      },
+      {
+       "qui": "ines",
+       "u": 0.65,
+       "d": 0.1,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Pas de foule. Pas de bruit. Juste une grande pièce sombre, et un silence lourd. Des lits de camp, des couvertures, des dizaines de visages endormis.",
+   "plans": [
+    {
+     "lieu": "maison",
+     "cam": "large",
+     "hud": {
+      "jour": "JOUR 1",
+      "heure": "7:28",
+      "lieu": "Abri, sous-sol"
+     },
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 300,
+       "y": 1500,
+       "s": 1.1,
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    },
+    {
+     "on": "lits",
+     "cam": "pousse",
+     "foule": 8,
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Ces respirations, ce sont des survivants. Ils dorment, la peur au ventre, depuis des jours.",
+   "plans": [
+    {
+     "lieu": "maison",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 300,
+       "y": 1500,
+       "s": 1.1,
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    },
+    {
+     "on": "survivants",
+     "lieu": "rue-nuit",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "triste"
+      },
+      {
+       "qui": "ines",
+       "u": 0.65,
+       "d": 0.1,
+       "vue": "gauche",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Derrière vous, Inès referme la porte. Clic. Elle garde la clé dans sa poche. Elle ne dit rien. Ses mains tremblent.",
+   "plans": [
+    {
+     "lieu": "couloir",
+     "amb": "nuit",
+     "cam": "moyen",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "surpris"
+      },
+      {
+       "qui": "ines",
+       "u": 0.65,
+       "d": 0.1,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    },
+    {
+     "on": "clé",
+     "insert": "cles"
+    },
+    {
+     "on": "tremblent",
+     "lieu": "couloir",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "ines",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Au fond, une lampe s'allume. Une silhouette en veste rouge. Léa. Elle est vivante.",
+   "plans": [
+    {
+     "insert": "lampe"
+    },
+    {
+     "on": "Léa",
+     "lieu": "maison",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "lea",
+       "x": 540,
+       "y": 1500,
+       "s": 1.3,
+       "pose": "debout",
+       "expr": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tu cours vers elle. Elle recule. Non, Lucas ! Ne t'approche pas !",
+   "plans": [
+    {
+     "lieu": "maison",
+     "cam": "large",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 250,
+       "y": 1500,
+       "s": 1.1,
+       "pose": "court",
+       "expr": "surpris"
+      },
+      {
+       "qui": "lea",
+       "x": 800,
+       "y": 1500,
+       "s": 1.1,
+       "pose": "bras",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "Non",
+     "cam": "serre",
+     "flash": true,
+     "persos": [
+      {
+       "qui": "lea",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "bras",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Regarde ton bandage, souffle-t-elle. Il a changé de couleur.",
+   "plans": [
+    {
+     "lieu": "maison",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 300,
+       "y": 1500,
+       "s": 1.4,
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "changé",
+     "cam": "tremble",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Règle numéro neuf. Avant de te fier à un lieu, tu dois savoir combien de personnes y respirent.",
+   "plans": [
+    {
+     "lieu": "maison",
+     "cam": "moyen",
+     "regle": "Règle n°9 · Compte ceux qui respirent",
+     "persos": [
+      {
+       "qui": "toi",
+       "x": 300,
+       "y": 1500,
+       "s": 1.1,
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tu comptes. Quarante lits. Trente-neuf respirations. Un seul lit est vide. Les draps sont défaits. Et ils sont encore chauds.",
+   "plans": [
+    {
+     "lieu": "maison",
+     "cam": "pousse",
+     "foule": 6,
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    },
+    {
+     "on": "seul",
+     "insert": "lampe"
+    },
+    {
+     "on": "défaits",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Une main se pose sur ton épaule. Tu te retournes, ou tu écoutes Léa ?",
+   "plans": [
+    {
+     "lieu": "maison",
+     "cam": "tremble",
+     "flash": true,
+     "foule": 5,
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.3,
+       "d": 0.04,
+       "vue": "dos",
+       "pose": "debout",
+       "expr": "peur"
+      },
+      {
+       "qui": "ines",
+       "u": 0.65,
+       "d": 0.1,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "neutre"
+      }
+     ]
+    },
+    {
+     "on": "retournes",
+     "cam": "serre",
+     "persos": [
+      {
+       "qui": "toi",
+       "u": 0.5,
+       "d": 0.05,
+       "vue": "face",
+       "pose": "debout",
+       "expr": "peur"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": {
+  "title": "Tu ouvres la porte. Quelqu'un t'attend (partie 9)",
+  "description": "Tu fais quoi ? 1, 2 ou 3 ?",
+  "hashtags": [
+   "#histoire",
+   "#survie",
+   "#zombie",
+   "#tufaisquoi"
+  ]
+ },
+ "accroche": {
+  "haut": "Dans le noir,",
+  "bas": "on te regarde",
+  "sous": "Derrière la porte rouillée"
+ },
+ "acteurs": {
+  "toi": {
+   "look": "heros"
+  },
+  "ines": {
+   "look": {
+    "peau": "#e8b890",
+    "cheveux": "#2a1a12",
+    "coiffure": "long",
+    "tenue": "veste",
+    "haut": "#3a5a3a",
+    "bas": "#222a38",
+    "sac": "#7a5a30"
+   }
+  },
+  "lea": {
+   "look": {
+    "peau": "#f0c39b",
+    "cheveux": "#5a3420",
+    "coiffure": "long",
+    "tenue": "tshirt",
+    "haut": "#d9534f",
+    "bas": "#33415c"
+   }
+  }
+ },
+ "choix": {
+  "options": [
+   {
+    "titre": "Te retourner",
+    "sous": "Une main sur ton épaule"
+   },
+   {
+    "titre": "Écouter Léa",
+    "sous": "Elle te fuit du regard"
+   },
+   {
+    "titre": "Fuir par le parking",
+    "sous": "Les pas descendent"
+   }
+  ]
+ },
+ "jaune": [
+  "Léa",
+  "Règle numéro neuf",
+  "Quarante lits"
+ ],
+ "rouge": [
+  "quelqu'un te regarde",
+  "changé de couleur",
+  "encore chaud"
+ ]
+}
