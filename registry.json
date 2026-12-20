@@ -46,8 +46,8 @@
    "series": "villevide",
    "part": 2,
    "title": "Tu te caches. Mais ils t'ont entendu",
-   "updated": "2026-12-19",
-   "seconds": 63.6,
+   "updated": "2026-12-20",
+   "seconds": 64.2,
    "video": "episodes/jour-1-te-cacher/out/jour-1-te-cacher.mp4"
   },
   "repondre-voix": {
@@ -90,7 +90,7 @@
    "series": "villevide",
    "part": 4,
    "title": "Tu descends au sous-sol. Elle t'a menti",
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "seconds": 64.5,
    "video": "episodes/partie-4/out/partie-4.mp4"
   },
@@ -109,8 +109,8 @@
    "series": "villevide",
    "part": 5,
    "title": "Tu parles à Inès. Elle pleure",
-   "updated": "2026-12-19",
-   "seconds": 61.5,
+   "updated": "2026-12-20",
+   "seconds": 61.8,
    "video": "episodes/partie-5/out/partie-5.mp4"
   },
   "partie-6": {
@@ -155,7 +155,7 @@
    "state": "posted",
    "posted": {
     "youtube": {
-     "url": null,
+     "url": "https://www.youtube.com/watch?v=zMwTBUOK4Pk",
      "date": "2026-12-19",
      "privacy": "public",
      "scheduled": "2026-12-19T17:00:00.000Z",
