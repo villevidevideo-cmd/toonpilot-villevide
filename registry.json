@@ -47,7 +47,7 @@
    "part": 2,
    "title": "Tu te caches. Mais ils t'ont entendu",
    "updated": "2026-12-21",
-   "seconds": 63.6,
+   "seconds": 63.9,
    "video": "episodes/jour-1-te-cacher/out/jour-1-te-cacher.mp4"
   },
   "repondre-voix": {
@@ -128,8 +128,8 @@
    "series": "villevide",
    "part": 6,
    "title": "Tu montes au toit. Léa est là",
-   "updated": "2026-12-20",
-   "seconds": 63.0,
+   "updated": "2026-12-21",
+   "seconds": 62.8,
    "video": "episodes/partie-6/out/partie-6.mp4"
   },
   "partie-7": {
@@ -147,7 +147,7 @@
    "series": "villevide",
    "part": 7,
    "title": "Tu redescends. Inès t'attend",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "seconds": 63.7,
    "video": "episodes/partie-7/out/partie-7.mp4"
   },
@@ -166,8 +166,8 @@
    "series": "villevide",
    "part": 8,
    "title": "Tu suis Inès. Dehors, ils attendent",
-   "updated": "2026-12-20",
-   "seconds": 68.0,
+   "updated": "2026-12-21",
+   "seconds": 67.3,
    "video": "episodes/partie-8/out/partie-8.mp4"
   },
   "partie-9": {
@@ -185,7 +185,7 @@
    "series": "villevide",
    "part": 9,
    "title": "Tu ouvres la porte. Quelqu'un t'attend",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "seconds": 62.6,
    "video": "episodes/partie-9/out/partie-9.mp4"
   }
