@@ -1,5 +1,5 @@
 {
- "releve": "2026-12-22T07:09:13.703218+00:00",
+ "releve": "2026-12-22T15:06:44.939314+00:00",
  "serie": "villevide",
  "mediane_vues": 1141.5,
  "agents": {
@@ -11,7 +11,7 @@
    "nom": "partie-7",
    "titre": "Tu redescends. Inès t'attend",
    "publiee": "2026-12-18T17:00:00+00:00",
-   "age_h": 86,
+   "age_h": 94,
    "vues": 1199,
    "commentaires": 0,
    "partages": 0,
@@ -35,7 +35,7 @@
    "nom": "jour-1-te-cacher",
    "titre": "Tu te caches. Mais ils t'ont entendu",
    "publiee": "2026-12-15T17:00:00+00:00",
-   "age_h": 158,
+   "age_h": 166,
    "vues": 1189,
    "commentaires": 0,
    "partages": 0,
@@ -59,7 +59,7 @@
    "nom": "repondre-voix",
    "titre": "Tu réponds à la voix. C'était une erreur ?",
    "publiee": "2026-12-15T00:00:00+00:00",
-   "age_h": 175,
+   "age_h": 183,
    "vues": 1170,
    "commentaires": 0,
    "partages": 0,
@@ -83,7 +83,7 @@
    "nom": "jour-1-de-l-histoire-un",
    "titre": "Tu te réveilles sans mémoire",
    "publiee": "2026-12-15T00:00:00+00:00",
-   "age_h": 175,
+   "age_h": 183,
    "vues": 1150,
    "commentaires": 0,
    "partages": 0,
@@ -107,7 +107,7 @@
    "nom": "partie-8",
    "titre": "Tu suis Inès. Dehors, ils attendent",
    "publiee": "2026-12-19T17:00:00+00:00",
-   "age_h": 62,
+   "age_h": 70,
    "vues": 1133,
    "commentaires": 1,
    "partages": 0,
@@ -128,42 +128,18 @@
    }
   },
   {
-   "nom": "partie-4",
-   "titre": "Tu descends au sous-sol. Elle t'a menti",
-   "publiee": "2026-12-16T00:00:00+00:00",
-   "age_h": 151,
-   "vues": 1084,
-   "commentaires": 0,
-   "partages": 0,
-   "enregistrements": 0,
-   "temps_moyen_s": null,
-   "plateformes": {
-    "youtube": {
-     "vues": 1084,
-     "commentaires": 0,
-     "partages": 0,
-     "enregistrements": 0,
-     "likes": 17,
-     "temps_moyen_s": null,
-     "vue_en_entier": null,
-     "abonnes_gagnes": null,
-     "part_pour_toi": null
-    }
-   }
-  },
-  {
    "nom": "partie-9",
    "titre": "Tu ouvres la porte. Quelqu'un t'attend",
    "publiee": "2026-12-20T17:00:00+00:00",
-   "age_h": 38,
-   "vues": 1040,
+   "age_h": 46,
+   "vues": 1110,
    "commentaires": 1,
    "partages": 0,
    "enregistrements": 0,
    "temps_moyen_s": null,
    "plateformes": {
     "youtube": {
-     "vues": 1040,
+     "vues": 1110,
      "commentaires": 1,
      "partages": 0,
      "enregistrements": 0,
@@ -176,10 +152,34 @@
    }
   },
   {
+   "nom": "partie-4",
+   "titre": "Tu descends au sous-sol. Elle t'a menti",
+   "publiee": "2026-12-16T00:00:00+00:00",
+   "age_h": 159,
+   "vues": 1085,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1085,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 17,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
    "nom": "partie-6",
    "titre": "Tu montes au toit. Léa est là",
    "publiee": "2026-12-17T00:00:00+00:00",
-   "age_h": 127,
+   "age_h": 135,
    "vues": 270,
    "commentaires": 0,
    "partages": 0,
@@ -203,7 +203,7 @@
    "nom": "partie-5",
    "titre": "Tu parles à Inès. Elle pleure",
    "publiee": "2026-12-16T00:00:00+00:00",
-   "age_h": 151,
+   "age_h": 159,
    "vues": 191,
    "commentaires": 0,
    "partages": 0,
