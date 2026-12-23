@@ -1,0 +1,227 @@
+{
+ "releve": "2026-12-23T07:09:10.082873+00:00",
+ "serie": "villevide",
+ "mediane_vues": 1132,
+ "agents": {
+  "RADAR": "le relevé des chiffres",
+  "CHEF": "le verdict et le CAP"
+ },
+ "videos": [
+  {
+   "nom": "partie-7",
+   "titre": "Tu redescends. Inès t'attend",
+   "publiee": "2026-12-18T17:00:00+00:00",
+   "age_h": 110,
+   "vues": 1199,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1199,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 26,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "jour-1-te-cacher",
+   "titre": "Tu te caches. Mais ils t'ont entendu",
+   "publiee": "2026-12-15T17:00:00+00:00",
+   "age_h": 182,
+   "vues": 1189,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1189,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 30,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "repondre-voix",
+   "titre": "Tu réponds à la voix. C'était une erreur ?",
+   "publiee": "2026-12-15T00:00:00+00:00",
+   "age_h": 199,
+   "vues": 1171,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1171,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 23,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "jour-1-de-l-histoire-un",
+   "titre": "Tu te réveilles sans mémoire",
+   "publiee": "2026-12-15T00:00:00+00:00",
+   "age_h": 199,
+   "vues": 1150,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1150,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 19,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "partie-8",
+   "titre": "Tu suis Inès. Dehors, ils attendent",
+   "publiee": "2026-12-19T17:00:00+00:00",
+   "age_h": 86,
+   "vues": 1132,
+   "commentaires": 1,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1132,
+     "commentaires": 1,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 28,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "partie-9",
+   "titre": "Tu ouvres la porte. Quelqu'un t'attend",
+   "publiee": "2026-12-20T17:00:00+00:00",
+   "age_h": 62,
+   "vues": 1129,
+   "commentaires": 1,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1129,
+     "commentaires": 1,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 15,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "partie-4",
+   "titre": "Tu descends au sous-sol. Elle t'a menti",
+   "publiee": "2026-12-16T00:00:00+00:00",
+   "age_h": 175,
+   "vues": 1085,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 1085,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 17,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "partie-6",
+   "titre": "Tu montes au toit. Léa est là",
+   "publiee": "2026-12-17T00:00:00+00:00",
+   "age_h": 151,
+   "vues": 270,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 270,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 3,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  },
+  {
+   "nom": "partie-5",
+   "titre": "Tu parles à Inès. Elle pleure",
+   "publiee": "2026-12-16T00:00:00+00:00",
+   "age_h": 175,
+   "vues": 193,
+   "commentaires": 0,
+   "partages": 0,
+   "enregistrements": 0,
+   "temps_moyen_s": null,
+   "plateformes": {
+    "youtube": {
+     "vues": 193,
+     "commentaires": 0,
+     "partages": 0,
+     "enregistrements": 0,
+     "likes": 5,
+     "temps_moyen_s": null,
+     "vue_en_entier": null,
+     "abonnes_gagnes": null,
+     "part_pour_toi": null
+    }
+   }
+  }
+ ]
+}
